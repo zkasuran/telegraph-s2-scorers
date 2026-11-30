@@ -1,0 +1,3 @@
+Full saved node lists (kept local, they hold other wallets' records):
+pre-update-wasm-all.json  sha256 0e9b054a3f28837d2fe0cd4cdf052ab8a0cdf56fd450204ac85b34c4a4dd6464
+wasm-all-2026-11-28T0020Z.json  sha256 62e4baf4e89694f437439f8b2fd61588a8d8b61fc804ca7cccde977b9eeb29fe

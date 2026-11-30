@@ -1,0 +1,132 @@
+verify.py run on 2026-11-30 17:16:30 UTC against https://devnode.telegraphprotocol.com
+
+$ python3 verify.py
+#326 KEYWORD_EXTRACTION
+  ok    author is 0x8b22...5287
+  ok    intent is KEYWORD_EXTRACTION
+  ok    registered package hash is 206aa0db6430...
+  ok    node decision is first_canonical
+  ok    node result is 19 of 23 pairs (82.61%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is canonical and active today
+#89 TASK_EXECUTION_QUALITY
+  ok    author is 0x8b22...5287
+  ok    intent is TASK_EXECUTION_QUALITY
+  ok    registered package hash is 970df318aae5...
+  ok    node decision is first_canonical
+  ok    node result is 29 of 30 pairs (96.67%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced by the foundation change (it was canonical until then)
+#90 CODE_REVIEW
+  ok    author is 0x8b22...5287
+  ok    intent is CODE_REVIEW
+  ok    registered package hash is 4e4c0a355b15...
+  ok    node decision is first_canonical
+  ok    node result is 25 of 26 pairs (96.15%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced by the foundation change (it was canonical until then)
+#91 URL_SCAN
+  ok    author is 0x8b22...5287
+  ok    intent is URL_SCAN
+  ok    registered package hash is b976c04307d6...
+  ok    node decision is first_canonical
+  ok    node result is 29 of 29 pairs (100.00%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced by the foundation change (it was canonical until then)
+#96 SANCTIONS_SCREENING_MATCH
+  ok    author is 0x8b22...5287
+  ok    intent is SANCTIONS_SCREENING_MATCH
+  ok    registered package hash is 6b4790822a2d...
+  ok    node decision is won
+  ok    node result is 23 of 29 pairs (79.31%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced by the foundation change (it was canonical until then)
+#97 WASH_TRADING_DETECTION
+  ok    author is 0x8b22...5287
+  ok    intent is WASH_TRADING_DETECTION
+  ok    registered package hash is 9a3a392d304e...
+  ok    node decision is first_canonical
+  ok    node result is 24 of 29 pairs (82.76%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced by the foundation change (it was canonical until then)
+#100 THREAT_INTELLIGENCE
+  ok    author is 0x8b22...5287
+  ok    intent is THREAT_INTELLIGENCE
+  ok    registered package hash is 7de3a4f23d80...
+  ok    node decision is first_canonical
+  ok    node result is 30 of 30 pairs (100.00%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced by the foundation change (it was canonical until then)
+#254 TEXT_SUMMARIZATION
+  ok    author is 0x8b22...5287
+  ok    intent is TEXT_SUMMARIZATION
+  ok    registered package hash is 10c266f79c91...
+  ok    node decision is won
+  ok    node result is 21 of 23 pairs (91.30%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced by the foundation change (it was canonical until then)
+#256 KEYWORD_EXTRACTION
+  ok    author is 0x8b22...5287
+  ok    intent is KEYWORD_EXTRACTION
+  ok    registered package hash is a3e3e4928f09...
+  ok    node decision is first_canonical
+  ok    node result is 23 of 23 pairs (100.00%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced by the foundation change (it was canonical until then)
+#266 LANGUAGE_TRANSLATION
+  ok    author is 0x8b22...5287
+  ok    intent is LANGUAGE_TRANSLATION
+  ok    registered package hash is edfeeb333de3...
+  ok    node decision is first_canonical
+  ok    node result is 23 of 27 pairs (85.19%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced by the foundation change (it was canonical until then)
+#269 SENTIMENT_ANALYSIS
+  ok    author is 0x8b22...5287
+  ok    intent is SENTIMENT_ANALYSIS
+  ok    registered package hash is bfcac2bc799e...
+  ok    node decision is won
+  ok    node result is 27 of 30 pairs (90.00%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced by the foundation change (it was canonical until then)
+#272 RESEARCH_QUERY
+  ok    author is 0x8b22...5287
+  ok    intent is RESEARCH_QUERY
+  ok    registered package hash is c743b17de79b...
+  ok    node decision is first_canonical
+  ok    node result is 21 of 30 pairs (70.00%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced by the foundation change (it was canonical until then)
+#93 SECURITY_REVIEW
+  ok    author is 0x8b22...5287
+  ok    intent is SECURITY_REVIEW
+  ok    registered package hash is 013d7a97a78b...
+  ok    node decision is first_canonical
+  ok    node result is 23 of 28 pairs (82.14%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced (it lost its place before the foundation change)
+#98 CUSTOMER_TICKET_RESOLUTION
+  ok    author is 0x8b22...5287
+  ok    intent is CUSTOMER_TICKET_RESOLUTION
+  ok    registered package hash is ee31e6939f15...
+  ok    node decision is first_canonical
+  ok    node result is 30 of 30 pairs (100.00%)
+  ok    node reason starts with 'promoted:'
+  ok    stage is replaced (it lost its place before the foundation change)
+
+all checks passed
+
+$ python3 verify.py --dominance
+dominance: reading the whole list from the node
+   0x8b2247...5287   11   <- this wallet
+   0xb3fb14...2b53    8
+   0x71ca4d...84d0    5
+   0xcd0a23...3c02    2
+   0xf18d71...2628    1
+   0xdad201...a39e    1
+   0xd38e50...3190    1
+   total canonical scorers just before 2026-11-27T18:42:32Z: 29
+  ok    counts match the saved lists
+   today: 14 canonical scorers on the node, 1 of them from this wallet
+
+all checks passed

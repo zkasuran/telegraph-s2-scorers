@@ -1,0 +1,43 @@
+{
+ "wasm": {
+  "registration_id": 93,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "SECURITY_REVIEW",
+  "wasm_url": "https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2775ce344b867b6f9294adb2b98835822be39d3c/verification/packages/SECURITY_REVIEW-recovery-013d7a97.safetensors",
+  "wasm_runnable_url": "https://tga8.zkasuran.dev/_restore2/runnable",
+  "wasm_hash": "013d7a97a78b6be013e05d6aaf2c71b06811f7f3212e3d569c9bde4546756a49",
+  "activation_status": "superseded",
+  "stage": "replaced",
+  "bond_amount": 0,
+  "is_champion": false,
+  "eval_score": 0.8214286,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for SECURITY_REVIEW at 82.14% on 28 pairs (floor 70%, corpus 921f13d2cc51)",
+   "corpus_version": "921f13d2cc512d482424c9bb9728bc49ab93ce6bd06326866ddc4194b7cba6e0",
+   "sample_root": "6df382c496240ba877f1c7bbddaf06829e8e772daddde2ee0bc6a70d3a2ba4ce",
+   "seed": {
+    "epoch_id": 7,
+    "block_hash": "92d74674a57ad6dac6096e754c72d048593475126eab54384d0d0ad3605fa7f6",
+    "intent_id": "SECURITY_REVIEW",
+    "corpus_version": "921f13d2cc512d482424c9bb9728bc49ab93ce6bd06326866ddc4194b7cba6e0",
+    "seed": "c0117874ac2d2c8c8163d8e2a7691a39c8d8f1ed310943df955d8632dded2f36"
+   },
+   "candidate_win_rate": 0.8214285714285714,
+   "candidate_pairs": 28,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6",
+   "engine_hash": "77643d6e1176ab8744801cef93ccb844d0136ed32b8daa865d541f37d13292de",
+   "tokenizer_hash": "67bc76f8b9386efba1a761c1c8e5ad439fd0eaf1c2826e9dd1a205c7af4dc456",
+   "precision": "wasm-f32",
+   "input_root": "c647be1ed7e0e8bc72f9bdfab74c910a935e329cdba1860e200e6676c7be3c58"
+  },
+  "rejection_reason": "foundation_updated: superseded before the Foundation Model changed (was 0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6@modernbert-base-lora16-v1); not a rollback candidate",
+  "registered_at": "2026-11-18T03:58:26Z",
+  "updated_at": "2026-11-27T18:42:32Z"
+ }
+}

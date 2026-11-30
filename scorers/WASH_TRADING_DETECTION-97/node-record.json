@@ -1,0 +1,43 @@
+{
+ "wasm": {
+  "registration_id": 97,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "WASH_TRADING_DETECTION",
+  "wasm_url": "https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2775ce344b867b6f9294adb2b98835822be39d3c/verification/packages/WASH_TRADING_DETECTION-recovery-9a3a392d.safetensors",
+  "wasm_runnable_url": "https://tga13.zkasuran.dev/_restore2/runnable",
+  "wasm_hash": "9a3a392d304e8049959e621d4e71494adcc0ca4254cc5e9658c2e36663b90fc7",
+  "activation_status": "superseded",
+  "stage": "replaced",
+  "bond_amount": 0,
+  "is_champion": false,
+  "eval_score": 0.82758623,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for WASH_TRADING_DETECTION at 82.76% on 29 pairs (floor 70%, corpus a7f6b9e6f833)",
+   "corpus_version": "a7f6b9e6f833155c74c2a5a544e7762f49dca7e38e37259f79544ae1fb4a0d77",
+   "sample_root": "c8c1ac6d837b7b88450964ea5d32867c71f4002c177a49ec3d2f7a22ef53ccd3",
+   "seed": {
+    "epoch_id": 7,
+    "block_hash": "92d74674a57ad6dac6096e754c72d048593475126eab54384d0d0ad3605fa7f6",
+    "intent_id": "WASH_TRADING_DETECTION",
+    "corpus_version": "a7f6b9e6f833155c74c2a5a544e7762f49dca7e38e37259f79544ae1fb4a0d77",
+    "seed": "3f6badad891bd84543021702acf6fc09d98cfa04123fa02f18cb4847c62b63d3"
+   },
+   "candidate_win_rate": 0.8275862068965517,
+   "candidate_pairs": 29,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6",
+   "engine_hash": "77643d6e1176ab8744801cef93ccb844d0136ed32b8daa865d541f37d13292de",
+   "tokenizer_hash": "67bc76f8b9386efba1a761c1c8e5ad439fd0eaf1c2826e9dd1a205c7af4dc456",
+   "precision": "wasm-f32",
+   "input_root": "f4a5e27741b6f0b1d706deac7297f929480e4849a4006fbf149c139f2024c04c"
+  },
+  "rejection_reason": "foundation_updated: built for foundation 0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6, this node runs 675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+  "registered_at": "2026-11-18T04:11:14Z",
+  "updated_at": "2026-11-27T18:42:32Z"
+ }
+}

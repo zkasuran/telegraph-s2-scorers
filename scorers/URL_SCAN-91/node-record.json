@@ -1,0 +1,43 @@
+{
+ "wasm": {
+  "registration_id": 91,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "URL_SCAN",
+  "wasm_url": "https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2775ce344b867b6f9294adb2b98835822be39d3c/verification/packages/URL_SCAN-recovery-b976c043.safetensors",
+  "wasm_runnable_url": "https://tga11.zkasuran.dev/_restore2/runnable",
+  "wasm_hash": "b976c04307d62976555df9d659f99b672ba0da61952cf724693fca1b7a536fbc",
+  "activation_status": "superseded",
+  "stage": "replaced",
+  "bond_amount": 0,
+  "is_champion": false,
+  "eval_score": 1,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for URL_SCAN at 100.00% on 29 pairs (floor 70%, corpus 625d29842024)",
+   "corpus_version": "625d29842024e97685fd5b6e4f08eb0287fbd373bc2df18bf391aabd9e710317",
+   "sample_root": "e9efd85ba73e3960b56d49c00072acbfa3f9275ef53892a6e8b8e5796fce45b5",
+   "seed": {
+    "epoch_id": 7,
+    "block_hash": "92d74674a57ad6dac6096e754c72d048593475126eab54384d0d0ad3605fa7f6",
+    "intent_id": "URL_SCAN",
+    "corpus_version": "625d29842024e97685fd5b6e4f08eb0287fbd373bc2df18bf391aabd9e710317",
+    "seed": "cf71e8248fc1b0f11cd4e18d212646b38090ba70b0e20e02b85bf1491ee6fdef"
+   },
+   "candidate_win_rate": 1,
+   "candidate_pairs": 29,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6",
+   "engine_hash": "77643d6e1176ab8744801cef93ccb844d0136ed32b8daa865d541f37d13292de",
+   "tokenizer_hash": "67bc76f8b9386efba1a761c1c8e5ad439fd0eaf1c2826e9dd1a205c7af4dc456",
+   "precision": "wasm-f32",
+   "input_root": "94297b03a034618876ef4f06cd90526f9d9fbb92b54e687c6708928fb9bf0331"
+  },
+  "rejection_reason": "foundation_updated: built for foundation 0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6, this node runs 675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+  "registered_at": "2026-11-18T03:58:26Z",
+  "updated_at": "2026-11-27T18:42:32Z"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "wasm": {
+  "registration_id": 90,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "CODE_REVIEW",
+  "wasm_url": "https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2775ce344b867b6f9294adb2b98835822be39d3c/verification/packages/CODE_REVIEW-recovery-4e4c0a35.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_restore2/runnable",
+  "wasm_hash": "4e4c0a355b154bd2e309e758826293b32a6772eb561bef8c386e631920b5cfeb",
+  "activation_status": "superseded",
+  "stage": "replaced",
+  "bond_amount": 0,
+  "is_champion": false,
+  "eval_score": 0.96153843,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for CODE_REVIEW at 96.15% on 26 pairs (floor 70%, corpus e3fd1b731aed)",
+   "corpus_version": "e3fd1b731aed8a1b5a93777ade69861119c9d96e77e4e05f41b8c7b5d56a5010",
+   "sample_root": "bf4380e7d0c7af1f423f96da4fcd94589436752e2443c0e23ad7da65abdd2dc6",
+   "seed": {
+    "epoch_id": 7,
+    "block_hash": "92d74674a57ad6dac6096e754c72d048593475126eab54384d0d0ad3605fa7f6",
+    "intent_id": "CODE_REVIEW",
+    "corpus_version": "e3fd1b731aed8a1b5a93777ade69861119c9d96e77e4e05f41b8c7b5d56a5010",
+    "seed": "6b68a949407ca243d0f79097aaeffceea8667b79158e15b6e4d488c4e7cbc66e"
+   },
+   "candidate_win_rate": 0.9615384615384616,
+   "candidate_pairs": 26,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6",
+   "engine_hash": "77643d6e1176ab8744801cef93ccb844d0136ed32b8daa865d541f37d13292de",
+   "tokenizer_hash": "67bc76f8b9386efba1a761c1c8e5ad439fd0eaf1c2826e9dd1a205c7af4dc456",
+   "precision": "wasm-f32",
+   "input_root": "f3765f5b8fd62e2e6f1a5903ef2ce67fc9ecaa4d51ba72e55055e903ef8c5e15"
+  },
+  "rejection_reason": "foundation_updated: built for foundation 0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6, this node runs 675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+  "registered_at": "2026-11-18T03:58:26Z",
+  "updated_at": "2026-11-27T18:42:32Z"
+ }
+}

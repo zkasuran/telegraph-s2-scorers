@@ -1,0 +1,43 @@
+{
+ "wasm": {
+  "registration_id": 266,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "LANGUAGE_TRANSLATION",
+  "wasm_url": "https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/4485785fb1be66c4d2c084986a8171b091d63406/verification/owners/sp5/published/language_translation-edfeeb33/LANGUAGE_TRANSLATION.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_language_translation_edfeeb33/runnable",
+  "wasm_hash": "edfeeb333de3d6c5f05ffe443c3fe4965e982678e6c9a5f29f9937cf97d0f89b",
+  "activation_status": "superseded",
+  "stage": "replaced",
+  "bond_amount": 0,
+  "is_champion": false,
+  "eval_score": 0.8518519,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for LANGUAGE_TRANSLATION at 85.19% on 27 pairs (floor 70%, corpus 7739ae24db53)",
+   "corpus_version": "7739ae24db53785b98624abafd2d4d3d24d01eecb9080c60eb6cf81bbca1c8e1",
+   "sample_root": "5f284d3020bdd4493e651a41b381bfd55bbe0d6b090a088a57ea98caba08c5df",
+   "seed": {
+    "epoch_id": 61,
+    "block_hash": "b67b38129d604b2e699b17a51f0d3657c815c21cc3d17a61c15765bd1582daaf",
+    "intent_id": "LANGUAGE_TRANSLATION",
+    "corpus_version": "7739ae24db53785b98624abafd2d4d3d24d01eecb9080c60eb6cf81bbca1c8e1",
+    "seed": "aea0122b372bbdacd23aad0fbd3c59b36ab71432d28cde10c1e8c3c8b6cb4d2c"
+   },
+   "candidate_win_rate": 0.8518518518518519,
+   "candidate_pairs": 27,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6",
+   "engine_hash": "77643d6e1176ab8744801cef93ccb844d0136ed32b8daa865d541f37d13292de",
+   "tokenizer_hash": "67bc76f8b9386efba1a761c1c8e5ad439fd0eaf1c2826e9dd1a205c7af4dc456",
+   "precision": "wasm-f32",
+   "input_root": "18ae681eb21cfa08189bd63cc67745dfc2ec2231e9d67fa9482f41b4815e1d48"
+  },
+  "rejection_reason": "foundation_updated: built for foundation 0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6, this node runs 675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+  "registered_at": "2026-11-26T18:09:38Z",
+  "updated_at": "2026-11-27T18:42:32Z"
+ }
+}

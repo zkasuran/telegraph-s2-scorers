@@ -1,0 +1,65 @@
+[
+ {
+  "registration_id": 900112,
+  "wallet": "0x71ca4df7a1931609c9060058b899ffdf79f384d0",
+  "intent": "GENERIC",
+  "eval_score": null,
+  "decision": "manual_seed",
+  "wasm_hash": "2d70a84881dd80bc1346969c7b3b96c0c21d450e47828ef71de281f9728cb8c8",
+  "registered_at": "2026-11-27T20:15:34Z"
+ },
+ {
+  "registration_id": 146,
+  "wallet": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+  "intent": "CRYPTO_PRICE",
+  "eval_score": 1,
+  "decision": null,
+  "wasm_hash": "1c30329e83bad549e4155262b44239d6fe01782cf12d5ac6c026c7c0ceeb7da9",
+  "registered_at": "2026-11-19T20:17:36Z"
+ },
+ {
+  "registration_id": 147,
+  "wallet": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+  "intent": "CURRENCY_EXCHANGE",
+  "eval_score": 1,
+  "decision": null,
+  "wasm_hash": "fff551eb4299d108d75c978c4c781867421ed0f4c0721412f216ff0d73e75734",
+  "registered_at": "2026-11-19T20:17:36Z"
+ },
+ {
+  "registration_id": 148,
+  "wallet": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+  "intent": "FX_NOW",
+  "eval_score": 1,
+  "decision": null,
+  "wasm_hash": "0f5fb3b1647aa434d3900487c4cc8af1a5153a43a053e6dc4e8ecc869d65eef8",
+  "registered_at": "2026-11-19T20:17:36Z"
+ },
+ {
+  "registration_id": 145,
+  "wallet": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+  "intent": "SSL_VERIFICATION",
+  "eval_score": 1,
+  "decision": null,
+  "wasm_hash": "a3ee866d2b2eec17ca7b2c6f75a58472353b26524dc104894112fcfd1e373563",
+  "registered_at": "2026-11-19T20:11:12Z"
+ },
+ {
+  "registration_id": 149,
+  "wallet": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+  "intent": "STOCK_PRICE",
+  "eval_score": 1,
+  "decision": null,
+  "wasm_hash": "2a3ec5bb7011efad408d401a578f5373a1541cd7e965fe6ae1bf821518776048",
+  "registered_at": "2026-11-19T20:17:36Z"
+ },
+ {
+  "registration_id": 150,
+  "wallet": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+  "intent": "WEATHER_CHECK",
+  "eval_score": 1,
+  "decision": null,
+  "wasm_hash": "55d85f29edc0636bb4d107e8904243cf6478fb0a6f2da5cdd82b808c442c996b",
+  "registered_at": "2026-11-19T20:17:36Z"
+ }
+]

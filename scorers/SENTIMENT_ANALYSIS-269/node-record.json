@@ -1,0 +1,46 @@
+{
+ "wasm": {
+  "registration_id": 269,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "SENTIMENT_ANALYSIS",
+  "wasm_url": "https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/55fda952d61e3a94d937bb0621ace9d94b20255f/verification/owners/sp5/published/sentiment_analysis-bfcac2bc/SENTIMENT_ANALYSIS.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_sentiment_analysis_bfcac2bc/runnable",
+  "wasm_hash": "bfcac2bc799e41f2c6b8285d9c0df9f424d19d5a1fa891e1e8dba69ea9a126d5",
+  "activation_status": "superseded",
+  "stage": "replaced",
+  "bond_amount": 0,
+  "is_champion": false,
+  "eval_score": 0.9,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for SENTIMENT_ANALYSIS at 90.00% vs incumbent 216 at 86.67% (margin 2.00 points, 30 pairs, corpus 96e0faf81ea7)",
+   "corpus_version": "96e0faf81ea7852bbd2220a25b751a415a0b5c156e43b3222673597cc4f8fd30",
+   "sample_root": "8f2b40a575ab203a9180846ae89ea828b5d058b278775dfb3363ca368b29b872",
+   "seed": {
+    "epoch_id": 62,
+    "block_hash": "cfb6d94c74f7a3bc772b2397f8ed28e0f7f22c7281a464c56a846aa2c564ee72",
+    "intent_id": "SENTIMENT_ANALYSIS",
+    "corpus_version": "96e0faf81ea7852bbd2220a25b751a415a0b5c156e43b3222673597cc4f8fd30",
+    "seed": "a07e5616d74b5e82f7ab5389dd8a28a234b44e4262c93e0957b0306b5e8027d1"
+   },
+   "candidate_win_rate": 0.9,
+   "candidate_pairs": 30,
+   "incumbent_registration_id": "216",
+   "incumbent_win_rate": 0.8666666666666667,
+   "incumbent_pairs": 30,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6",
+   "engine_hash": "77643d6e1176ab8744801cef93ccb844d0136ed32b8daa865d541f37d13292de",
+   "tokenizer_hash": "67bc76f8b9386efba1a761c1c8e5ad439fd0eaf1c2826e9dd1a205c7af4dc456",
+   "precision": "wasm-f32",
+   "input_root": "83a89236876e58ce0b91b0656b27a9c25d30416cf54178f2d6b18f589ce8ebc0"
+  },
+  "rejection_reason": "foundation_updated: built for foundation 0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6, this node runs 675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+  "registered_at": "2026-11-26T19:39:14Z",
+  "updated_at": "2026-11-27T18:42:32Z"
+ }
+}
