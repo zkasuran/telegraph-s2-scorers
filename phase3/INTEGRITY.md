@@ -1,32 +1,32 @@
 # Integrity: training rows we uploaded ourselves
 
-Written 2026-12-02 22:26 UTC.
+Written 2026-12-02 23:44 UTC.
 
 ## The rule and what broke it
 
 Our rule for the training lab: no adapter is trained on rows we uploaded to the node's evaluation pools. On 2 December the training lab compared the public-check pairs it had stored
 (the pairs the node sends to our endpoint when it checks a candidate) with the upload files on its own disk. The comparison is by normalized prompt text.
 
-Result: 269 of 2658 stored pairs are rows we uploaded. They had been used as training rows because they arrived as public-check pairs and nothing marked them as ours.
+Result: 353 of 3238 stored pairs are rows we uploaded. They had been used as training rows because they arrived as public-check pairs and nothing marked them as ours.
 
 | Intent | Stored pairs that are our uploads |
 |---|---|
-| RESEARCH_SYNTHESIS | 33 of 40 |
-| AI_TEXT_DETECTION | 26 of 29 |
-| GRAMMAR_SPELL_CHECK | 25 of 27 |
+| RESEARCH_SYNTHESIS | 43 of 51 |
+| AI_TEXT_DETECTION | 36 of 41 |
+| GRAMMAR_SPELL_CHECK | 35 of 39 |
+| AIR_QUALITY_INDEX | 33 of 52 |
 | TEXT_CLASSIFICATION | 22 of 25 |
 | SATELLITE_IMAGERY_ANALYSIS | 20 of 26 |
-| AIR_QUALITY_INDEX | 18 of 28 |
-| TWITTER_SEARCH | 17 of 28 |
+| TWITTER_SEARCH | 20 of 32 |
+| WEB_SEARCH | 19 of 53 |
 | CONTENT_EXTRACTION | 16 of 28 |
-| CODE_GENERATION | 12 of 41 |
-| FINANCIAL_DATA | 11 of 36 |
-| WEB_SEARCH | 11 of 28 |
-| CRYPTO_TRANSFER_VERIFY | 9 of 34 |
-| ONCHAIN_METRIC_VERIFY | 8 of 27 |
-| LOAN_INTEREST_RATE_QUOTE | 7 of 27 |
+| CODE_GENERATION | 14 of 47 |
+| FINANCIAL_DATA | 13 of 40 |
+| ONCHAIN_METRIC_VERIFY | 12 of 37 |
+| CRYPTO_TRANSFER_VERIFY | 11 of 46 |
+| MINING_HASHPRICE_VERIFY | 10 of 38 |
+| LOAN_INTEREST_RATE_QUOTE | 9 of 37 |
 | EVENT_OUTCOME_RESOLUTION | 6 of 42 |
-| VULNERABILITY_TRIAGE | 6 of 30 |
 
 ## Which adapters saw them
 
