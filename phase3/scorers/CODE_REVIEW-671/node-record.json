@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 671,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "CODE_REVIEW",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/eb4d999f7dd7b1b12399231b810f9e3797cd9c7fa07558a5dde8e4008445ecb0.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_code_review_eb4d999f/runnable",
+  "wasm_hash": "eb4d999f7dd7b1b12399231b810f9e3797cd9c7fa07558a5dde8e4008445ecb0",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.9285714,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for CODE_REVIEW at 92.86% on 28 pairs (floor 70%, corpus 85e7b1dfdc50)",
+   "corpus_version": "85e7b1dfdc501679a61aebf301a40846bbc2a9da12ce6c654898e6781e4202bf",
+   "sample_root": "7061f32077d0a60190d4db16ac0947fe0e5bbf400cf54d1be448fa27059665ea",
+   "seed": {
+    "epoch_id": 100,
+    "block_hash": "3f774ce7830ca91a33e20423f0423829995aa776ae103b45525109e9cfec423a",
+    "intent_id": "CODE_REVIEW",
+    "corpus_version": "85e7b1dfdc501679a61aebf301a40846bbc2a9da12ce6c654898e6781e4202bf",
+    "seed": "fc72236ce656ee26deef7c5a18bb3a4090968abd259baa56769d174dc1dea64e"
+   },
+   "candidate_win_rate": 0.9285714285714286,
+   "candidate_pairs": 28,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "50179b46b7aaabf98cf0bc784d6e0b331b32d26eea9532d27dd7ecdc4504d397"
+  },
+  "registered_at": "2026-12-02T10:28:51Z",
+  "updated_at": "2026-12-02T16:26:52Z"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 673,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "WEATHER_FORECAST_VERIFY",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/b9904cb5a46a8d75cff47cd6fedf23e2901e9b4e112cd551740fb31ff52c3642.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_weather_forecast_verify_b9904cb5/runnable",
+  "wasm_hash": "b9904cb5a46a8d75cff47cd6fedf23e2901e9b4e112cd551740fb31ff52c3642",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.8333333,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for WEATHER_FORECAST_VERIFY at 83.33% on 30 pairs (floor 70%, corpus c4b05ac99895)",
+   "corpus_version": "c4b05ac99895dc3d2ff38cbebc37c6170243f82ff1c0daf7c9ee96e7383fc7f5",
+   "sample_root": "67d419d5596a7239e0fb7235e3ae5698fa00638d1856351b7da3720db927b93f",
+   "seed": {
+    "epoch_id": 100,
+    "block_hash": "3f774ce7830ca91a33e20423f0423829995aa776ae103b45525109e9cfec423a",
+    "intent_id": "WEATHER_FORECAST_VERIFY",
+    "corpus_version": "c4b05ac99895dc3d2ff38cbebc37c6170243f82ff1c0daf7c9ee96e7383fc7f5",
+    "seed": "4b9d9638a1d12a0125d2c272cf48ae2aa8c8e2d7f82cbf29ff858e6b56d01b6e"
+   },
+   "candidate_win_rate": 0.8333333333333334,
+   "candidate_pairs": 30,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "e9afc70d11344efd3708718d24504e3564f1ba8fd5600e746653a7d3c8ad6e4d"
+  },
+  "registered_at": "2026-12-02T10:28:51Z",
+  "updated_at": "2026-12-02T16:30:50Z"
+ }
+}

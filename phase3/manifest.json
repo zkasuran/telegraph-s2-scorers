@@ -1,13 +1,13 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-02 16:25 UTC",
- "stamp": "20261202T162535Z",
+ "generated_at": "2026-12-02 17:20 UTC",
+ "stamp": "20261202T172031Z",
  "snapshot": {
-  "champions_total": 61,
-  "ours": 47,
+  "champions_total": 65,
+  "ours": 51,
   "next": 8,
-  "file": "phase3/evidence/champions-20261202T162535Z.json"
+  "file": "phase3/evidence/champions-20261202T172031Z.json"
  },
  "also_in_main_packet": [
   326
@@ -324,6 +324,70 @@
    ],
    "missions_kind": "closest",
    "missions_why": "CHAT_COMPLETION is not in any mission list. Closest fit: answers an assistant buys to finish a task",
+   "ledger_keccak_matches": true
+  },
+  {
+   "registration_id": 671,
+   "intent": "CODE_REVIEW",
+   "class": "judgment",
+   "description": "Query supplies source code, a diff or a pull request and asks for a review of design, maintainability, readability or architectural fit. The output is an opinion, not a build result. Example: \"Review this pull request for maintainability and whether it fits our service architecture: <diff>.\" \u2192 CODE_REVIEW_GENERAL. Not: \"Does this patch compile and pass the test suite?\" (a mechanical build/test verdict) \u2192 CODE_PATCH_VERIFY_GENERAL. Not: \"Does this code leak secrets or pull vulnerable dependencies?\" (a security scan) \u2192 SECURITY_REVIEW_GENERAL.",
+   "keccak256": "eb4d999f7dd7b1b12399231b810f9e3797cd9c7fa07558a5dde8e4008445ecb0",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/eb4d999f7dd7b1b12399231b810f9e3797cd9c7fa07558a5dde8e4008445ecb0.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_code_review_eb4d999f/runnable",
+   "registered_at": "2026-12-02T10:28:51Z",
+   "promoted_at": "2026-12-02T16:26:52Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for CODE_REVIEW at 92.86% on 28 pairs (floor 70%, corpus 85e7b1dfdc50)",
+   "win_rate": 0.9285714285714286,
+   "pairs": 28,
+   "wins": 26,
+   "wilson95": [
+    0.774,
+    0.98
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": null,
+   "seed_epoch": 100,
+   "corpus_version": "85e7b1dfdc501679a61aebf301a40846bbc2a9da12ce6c654898e6781e4202bf",
+   "sample_root": "7061f32077d0a60190d4db16ac0947fe0e5bbf400cf54d1be448fa27059665ea",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "r1000938-real-c5-CODE_REVIEW.safetensors",
+    "bytes": 12608752,
+    "sha256": "91ffa40019440f2a13e820e28a5b95a6de059e6e4b0e580763f3cb3e504bc84b",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "CODE_REVIEW",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "real-c5",
+    "kind": null,
+    "chain": [
+     "real-c5"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "real-c5",
+     "pairs": 4943,
+     "epochs": 1,
+     "lr": 0.0006
+    }
+   },
+   "missions": [
+    "exchange",
+    "model-economy"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists CODE_REVIEW",
    "ledger_keccak_matches": true
   },
   {
@@ -1478,6 +1542,69 @@
    "ledger_keccak_matches": true
   },
   {
+   "registration_id": 687,
+   "intent": "MINING_HASHPRICE_VERIFY",
+   "class": "judgment",
+   "description": "Query asks what a unit of hashing power currently earns on a proof-of-work network, derived from block reward, fees and network difficulty. Example: \"What is Bitcoin hashprice per PH/s per day at current difficulty and fee levels?\" \u2192 MINING_HASHPRICE_VERIFY_GENERAL. Not: \"What is Bitcoin trading at?\" (an asset quote) \u2192 CRYPTO_PRICE_USD. Not: \"What is power costing at that hub?\" (electricity prices) \u2192 GRID_POWER_PRICE_GENERAL.",
+   "keccak256": "b92ae8ac4ab85b87ff2ab1717a39bc9bdcd01a5f58129361e0e9c7bd57a85565",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/b92ae8ac4ab85b87ff2ab1717a39bc9bdcd01a5f58129361e0e9c7bd57a85565.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_mining_hashprice_verify_b92ae8ac/runnable",
+   "registered_at": "2026-12-02T11:07:15Z",
+   "promoted_at": "2026-12-02T17:09:33Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for MINING_HASHPRICE_VERIFY at 70.00% on 30 pairs (floor 70%, corpus fb46f7b56028)",
+   "win_rate": 0.7,
+   "pairs": 30,
+   "wins": 21,
+   "wilson95": [
+    0.521,
+    0.833
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": null,
+   "seed_epoch": 100,
+   "corpus_version": "fb46f7b56028c7f988e18f8bcdba0e5d31796ef70a7e46cd9a65f1ca6311c5f0",
+   "sample_root": "1520467a729e092cd61c195436a99c62d21bb0e7359789a739a12a3d67202c52",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "r1000938-real-c5-MINING_HASHPRICE_VERIFY.safetensors",
+    "bytes": 12608760,
+    "sha256": "2dcda438c044819d6ecc70b0348efd8e46e05948266248f4c9550402f854af43",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "MINING_HASHPRICE_VERIFY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "real-c5",
+    "kind": null,
+    "chain": [
+     "real-c5"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "real-c5",
+     "pairs": 4943,
+     "epochs": 1,
+     "lr": 0.0006
+    }
+   },
+   "missions": [
+    "mining-and-power"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists MINING_HASHPRICE_VERIFY",
+   "ledger_keccak_matches": true
+  },
+  {
    "registration_id": 483,
    "intent": "NEWS_HEADLINES",
    "class": "judgment",
@@ -1885,6 +2012,69 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists REGRESSION_VERIFY",
+   "ledger_keccak_matches": true
+  },
+  {
+   "registration_id": 677,
+   "intent": "RESEARCH_QUERY",
+   "class": "judgment",
+   "description": "Query asks a research question and expects an answer supported by citations to sources. Example: \"What does the evidence say about the health effects of intermittent fasting? Cite your sources.\" \u2192 RESEARCH_QUERY_GENERAL. Not: \"Summarize everything known about intermittent fasting across all major studies.\" (wants a broad multi-source synthesis, not a cited answer to one question) \u2192 RESEARCH_SYNTHESIS_GENERAL.",
+   "keccak256": "77c8a0e572debe0dde2c9a093155fa2ee8cda3069919687d4e492001ba9357cc",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/77c8a0e572debe0dde2c9a093155fa2ee8cda3069919687d4e492001ba9357cc.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_research_query_77c8a0e5/runnable",
+   "registered_at": "2026-12-02T10:48:21Z",
+   "promoted_at": "2026-12-02T16:47:21Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for RESEARCH_QUERY at 86.67% on 30 pairs (floor 70%, corpus 7ea9e829b5c6)",
+   "win_rate": 0.8666666666666667,
+   "pairs": 30,
+   "wins": 26,
+   "wilson95": [
+    0.703,
+    0.947
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": null,
+   "seed_epoch": 100,
+   "corpus_version": "7ea9e829b5c6daab1a81d3070de22c2be6ffe4cda4821916204ab2016d86f8fa",
+   "sample_root": "5a9315a3b0b89d7c549a3a9e97e3ad3a598b6a783bf3a6e458ab920969c2aace",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "r1000938-real-c5-RESEARCH_QUERY.safetensors",
+    "bytes": 12608752,
+    "sha256": "a49acbefb64d904ef01f615536ddf7f460cfd4acbf9ab7462c2067fd7b540b21",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "RESEARCH_QUERY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "real-c5",
+    "kind": null,
+    "chain": [
+     "real-c5"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "real-c5",
+     "pairs": 4943,
+     "epochs": 1,
+     "lr": 0.0006
+    }
+   },
+   "missions": [
+    "model-economy"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists RESEARCH_QUERY",
    "ledger_keccak_matches": true
   },
   {
@@ -3094,6 +3284,71 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists WASH_TRADING_DETECTION",
+   "ledger_keccak_matches": true
+  },
+  {
+   "registration_id": 673,
+   "intent": "WEATHER_FORECAST_VERIFY",
+   "class": "judgment",
+   "description": "Query supplies a previously issued forecast and asks whether it verified against what was actually observed. Requires both a forecast claim and a past window to check it against. Example: \"Yesterday's forecast called for 12 mm of rain in Lisbon: what did stations actually record, and did the forecast verify?\" \u2192 WEATHER_FORECAST_VERIFY_GENERAL. Not: \"What is the forecast for Lisbon over the next 24 hours?\" (asking for a forecast, not scoring one) \u2192 WEATHER_FORECAST_GENERAL. Not: \"What is the temperature in Lisbon right now?\" (current conditions) \u2192 WEATHER_CHECK_TEMPERATURE.",
+   "keccak256": "b9904cb5a46a8d75cff47cd6fedf23e2901e9b4e112cd551740fb31ff52c3642",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/b9904cb5a46a8d75cff47cd6fedf23e2901e9b4e112cd551740fb31ff52c3642.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_weather_forecast_verify_b9904cb5/runnable",
+   "registered_at": "2026-12-02T10:28:51Z",
+   "promoted_at": "2026-12-02T16:30:50Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for WEATHER_FORECAST_VERIFY at 83.33% on 30 pairs (floor 70%, corpus c4b05ac99895)",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "wins": 25,
+   "wilson95": [
+    0.664,
+    0.927
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": null,
+   "seed_epoch": 100,
+   "corpus_version": "c4b05ac99895dc3d2ff38cbebc37c6170243f82ff1c0daf7c9ee96e7383fc7f5",
+   "sample_root": "67d419d5596a7239e0fb7235e3ae5698fa00638d1856351b7da3720db927b93f",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "r1000938-real-c5-WEATHER_FORECAST_VERIFY.safetensors",
+    "bytes": 12608760,
+    "sha256": "05391329bfcf2ad57cc9753d517db5ee74a0f595247ba2b019d8493cbbee151d",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "WEATHER_FORECAST_VERIFY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "real-c5",
+    "kind": null,
+    "chain": [
+     "real-c5"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "real-c5",
+     "pairs": 4943,
+     "epochs": 1,
+     "lr": 0.0006
+    }
+   },
+   "missions": [
+    "autonomous-systems",
+    "commodities",
+    "conflict-intelligence"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists WEATHER_FORECAST_VERIFY",
    "ledger_keccak_matches": true
   },
   {

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02 16:25 UTC",
- "canonical_total": 61,
+ "generated_at": "2026-12-02 17:20 UTC",
+ "canonical_total": 65,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 47,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 51,
   "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 8,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 2,
   "0xf18d716faca2b6bf2546e1a9086fe09089bb2628": 1,
@@ -64,6 +64,15 @@
    "win_rate": 0.84,
    "pairs": 25,
    "updated_at": "2026-11-30T16:27:03Z"
+  },
+  {
+   "family": "CODE_REVIEW",
+   "registration_id": 671,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "eb4d999f7dd7b1b12399231b810f9e3797cd9c7fa07558a5dde8e4008445ecb0",
+   "win_rate": 0.9285714285714286,
+   "pairs": 28,
+   "updated_at": "2026-12-02T16:26:52Z"
   },
   {
    "family": "CONTENT_EXTRACTION",
@@ -282,6 +291,15 @@
    "updated_at": "2026-12-01T20:25:18Z"
   },
   {
+   "family": "MINING_HASHPRICE_VERIFY",
+   "registration_id": 687,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "b92ae8ac4ab85b87ff2ab1717a39bc9bdcd01a5f58129361e0e9c7bd57a85565",
+   "win_rate": 0.7,
+   "pairs": 30,
+   "updated_at": "2026-12-02T17:09:33Z"
+  },
+  {
    "family": "NEWS_HEADLINES",
    "registration_id": 483,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -334,6 +352,15 @@
    "win_rate": 0.9545454545454546,
    "pairs": 22,
    "updated_at": "2026-12-02T05:01:08Z"
+  },
+  {
+   "family": "RESEARCH_QUERY",
+   "registration_id": 677,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "77c8a0e572debe0dde2c9a093155fa2ee8cda3069919687d4e492001ba9357cc",
+   "win_rate": 0.8666666666666667,
+   "pairs": 30,
+   "updated_at": "2026-12-02T16:47:21Z"
   },
   {
    "family": "SANCTIONS_SCREENING_MATCH",
@@ -550,6 +577,15 @@
    "win_rate": null,
    "pairs": null,
    "updated_at": "2026-11-19T22:10:54Z"
+  },
+  {
+   "family": "WEATHER_FORECAST_VERIFY",
+   "registration_id": 673,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "b9904cb5a46a8d75cff47cd6fedf23e2901e9b4e112cd551740fb31ff52c3642",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "updated_at": "2026-12-02T16:30:50Z"
   },
   {
    "family": "WEB_SEARCH",
