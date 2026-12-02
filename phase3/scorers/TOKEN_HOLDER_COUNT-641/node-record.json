@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 641,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "TOKEN_HOLDER_COUNT",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/30bc9fffe3866a641db82111ea9fdd14d804d38f4b88a2b3abcc5daee39c2b5c.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_token_holder_count_30bc9fff/runnable",
+  "wasm_hash": "30bc9fffe3866a641db82111ea9fdd14d804d38f4b88a2b3abcc5daee39c2b5c",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 1,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for TOKEN_HOLDER_COUNT at 100.00% on 22 pairs (floor 70%, corpus 160a48ba4679)",
+   "corpus_version": "160a48ba4679f781aa274d29c758067ba02570fcf935b9a1fd143f2589a24cd8",
+   "sample_root": "d123c0b6cbcded573e8be2ddaeab5fbcb671d7b2c8675a309849ad6aa5600f7d",
+   "seed": {
+    "epoch_id": 99,
+    "block_hash": "dbd6ca489861e2ce77a6587e0f0769df9215789b42271fc9c0498728d8257b9c",
+    "intent_id": "TOKEN_HOLDER_COUNT",
+    "corpus_version": "160a48ba4679f781aa274d29c758067ba02570fcf935b9a1fd143f2589a24cd8",
+    "seed": "e9e06a0a696e1249f5880f900394f236cf816ee1086fe2fcbdca9b02849b45d5"
+   },
+   "candidate_win_rate": 1,
+   "candidate_pairs": 22,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "e77f5830a8818cd973912be7d86f91a20d32e569f49291c9c26900de299f34e6"
+  },
+  "registered_at": "2026-12-02T03:32:52Z",
+  "updated_at": "2026-12-02T10:23:34Z"
+ }
+}

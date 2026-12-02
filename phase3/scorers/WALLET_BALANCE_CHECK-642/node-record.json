@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 642,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "WALLET_BALANCE_CHECK",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/44fc582d9f69e5cb81206864b660bec23499b136b72027da1efeebd54be283c8.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_wallet_balance_check_44fc582d/runnable",
+  "wasm_hash": "44fc582d9f69e5cb81206864b660bec23499b136b72027da1efeebd54be283c8",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.84,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for WALLET_BALANCE_CHECK at 84.00% on 25 pairs (floor 70%, corpus 490f5632372d)",
+   "corpus_version": "490f5632372dc7f0d4213b4ed1aac35c444faca01c91a173d7ca25445f3f5732",
+   "sample_root": "1276a0ca78b882ce389da32f22fa3c4ab9f4175a3e16f9b1ab88d9719f2fd108",
+   "seed": {
+    "epoch_id": 99,
+    "block_hash": "dbd6ca489861e2ce77a6587e0f0769df9215789b42271fc9c0498728d8257b9c",
+    "intent_id": "WALLET_BALANCE_CHECK",
+    "corpus_version": "490f5632372dc7f0d4213b4ed1aac35c444faca01c91a173d7ca25445f3f5732",
+    "seed": "a7ba11ac7e9da6fd270f84da687f4cebe1aef9b1fefa0deefc8a6ad71de41b4c"
+   },
+   "candidate_win_rate": 0.84,
+   "candidate_pairs": 25,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "51c23825c4b4ea5e3238ec61fb93d608bfa46b81bc0dcff72fb65602e999422f"
+  },
+  "registered_at": "2026-12-02T03:39:16Z",
+  "updated_at": "2026-12-02T10:16:02Z"
+ }
+}

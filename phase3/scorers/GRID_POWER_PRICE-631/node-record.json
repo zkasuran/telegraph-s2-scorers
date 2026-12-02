@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 631,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "GRID_POWER_PRICE",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/a6fcd70743082afd7f1426384c8bd0d3061f4682e34828273b5e27b933c6acbf.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_grid_power_price_a6fcd707/runnable",
+  "wasm_hash": "a6fcd70743082afd7f1426384c8bd0d3061f4682e34828273b5e27b933c6acbf",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.7826087,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for GRID_POWER_PRICE at 78.26% on 23 pairs (floor 70%, corpus d3c035bfd379)",
+   "corpus_version": "d3c035bfd379830991e2d0212b79c84e80abd707b190cb951f21a595b901cea4",
+   "sample_root": "85678405b3c4f5d85656a4c3997c12879cf327ba9597c6de33e75a07b8fdf7d4",
+   "seed": {
+    "epoch_id": 98,
+    "block_hash": "c3014ef395dfa65c7368d72243c46c1ccbf969fcbfd89b7804f172ee94a96a9b",
+    "intent_id": "GRID_POWER_PRICE",
+    "corpus_version": "d3c035bfd379830991e2d0212b79c84e80abd707b190cb951f21a595b901cea4",
+    "seed": "28708f2bdc8fb05274a55da2e3e93c6d8f843be37aa7a74a1657ac0db5c9f072"
+   },
+   "candidate_win_rate": 0.782608695652174,
+   "candidate_pairs": 23,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "c94da2444c993aefa673409d4a0140c0ae2316a46ac896a8dd4b4fb91ed57916"
+  },
+  "registered_at": "2026-12-02T02:41:46Z",
+  "updated_at": "2026-12-02T07:43:40Z"
+ }
+}

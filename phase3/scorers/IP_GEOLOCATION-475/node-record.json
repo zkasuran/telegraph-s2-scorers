@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 475,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "IP_GEOLOCATION",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/2f7a32b2ba287f96fc13b10c303aa1ac0c440141f30b3e75c8074af09c5a408b.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_ip_geolocation_2f7a32b2/runnable",
+  "wasm_hash": "2f7a32b2ba287f96fc13b10c303aa1ac0c440141f30b3e75c8074af09c5a408b",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.9285714,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for IP_GEOLOCATION at 92.86% on 14 pairs (floor 70%, corpus 267dc065a332)",
+   "corpus_version": "267dc065a332494119994331eadb5ed6b7d2c7e6c0e7313673bfde6ad15c8f0b",
+   "sample_root": "6e0976e430daabcdce30587f22316c643931bc703365809c1d5a3e28c0be240c",
+   "seed": {
+    "epoch_id": 93,
+    "block_hash": "88b512ff6cbe67d0ad3fc214993c1b100662fbdc2293a43a206c78dc865fa858",
+    "intent_id": "IP_GEOLOCATION",
+    "corpus_version": "267dc065a332494119994331eadb5ed6b7d2c7e6c0e7313673bfde6ad15c8f0b",
+    "seed": "f49676b05f66b6017d95096bdfa36a2c5e5aa00bd353d5f73d9fde0da406c6c1"
+   },
+   "candidate_win_rate": 0.9285714285714286,
+   "candidate_pairs": 14,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "2a20e8836576938aaed5b3c6dad6898b53b06815b4592724aea162aab2523a23"
+  },
+  "registered_at": "2026-12-01T10:16:01Z",
+  "updated_at": "2026-12-01T14:13:20Z"
+ }
+}

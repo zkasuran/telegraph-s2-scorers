@@ -1,0 +1,364 @@
+python3 verify_phase3.py   (run 2026-12-02 15:51 UTC, exit code 0)
+
+#597 ACADEMIC_SEARCH
+  ok    author is 0x8b22...5287
+  ok    intent is ACADEMIC_SEARCH
+  ok    registered package hash is 63ca28305254...
+  ok    node decision is first_canonical
+  ok    node result is 25 of 28 pairs (89.29%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#659 AI_TEXT_DETECTION
+  ok    author is 0x8b22...5287
+  ok    intent is AI_TEXT_DETECTION
+  ok    registered package hash is 7bf7778f8d31...
+  ok    node decision is won
+  ok    node result is 20 of 21 pairs (95.24%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#654 API_HEALTH_CHECK
+  ok    author is 0x8b22...5287
+  ok    intent is API_HEALTH_CHECK
+  ok    registered package hash is e59d28530ecc...
+  ok    node decision is won
+  ok    node result is 26 of 30 pairs (86.67%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#360 CHATBOT_CONVERSATION
+  ok    author is 0x8b22...5287
+  ok    intent is CHATBOT_CONVERSATION
+  ok    registered package hash is 74f8b9a80820...
+  ok    node decision is first_canonical
+  ok    node result is 20 of 24 pairs (83.33%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#411 CHAT_COMPLETION
+  ok    author is 0x8b22...5287
+  ok    intent is CHAT_COMPLETION
+  ok    registered package hash is c27d5b153a7d...
+  ok    node decision is first_canonical
+  ok    node result is 22 of 23 pairs (95.65%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#410 CONTENT_EXTRACTION
+  ok    author is 0x8b22...5287
+  ok    intent is CONTENT_EXTRACTION
+  ok    registered package hash is 3aeb577d5837...
+  ok    node decision is first_canonical
+  ok    node result is 19 of 22 pairs (86.36%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#354 CONTENT_MODERATION
+  ok    author is 0x8b22...5287
+  ok    intent is CONTENT_MODERATION
+  ok    registered package hash is 54663afc9539...
+  ok    node decision is first_canonical
+  ok    node result is 24 of 27 pairs (88.89%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#664 CONTRACT_OBLIGATION_AUDIT
+  ok    author is 0x8b22...5287
+  ok    intent is CONTRACT_OBLIGATION_AUDIT
+  ok    registered package hash is 35b6895dbf4a...
+  ok    node decision is won
+  ok    node result is 28 of 29 pairs (96.55%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#529 CRYPTO_YIELD_RATE
+  ok    author is 0x8b22...5287
+  ok    intent is CRYPTO_YIELD_RATE
+  ok    registered package hash is e46d2554fa6d...
+  ok    node decision is won
+  ok    node result is 22 of 30 pairs (73.33%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#656 DOCUMENT_AUTHENTICITY
+  ok    author is 0x8b22...5287
+  ok    intent is DOCUMENT_AUTHENTICITY
+  ok    registered package hash is ece88bca66c7...
+  ok    node decision is won
+  ok    node result is 22 of 28 pairs (78.57%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#630 EMAIL_SECURITY
+  ok    author is 0x8b22...5287
+  ok    intent is EMAIL_SECURITY
+  ok    registered package hash is aa65c7f54fed...
+  ok    node decision is first_canonical
+  ok    node result is 24 of 28 pairs (85.71%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#534 EVENT_OUTCOME_RESOLUTION
+  ok    author is 0x8b22...5287
+  ok    intent is EVENT_OUTCOME_RESOLUTION
+  ok    registered package hash is 6759fdf56b3a...
+  ok    node decision is first_canonical
+  ok    node result is 24 of 30 pairs (80.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#661 GAME_RESULT
+  ok    author is 0x8b22...5287
+  ok    intent is GAME_RESULT
+  ok    registered package hash is 869b03bbfc61...
+  ok    node decision is won
+  ok    node result is 21 of 30 pairs (70.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#631 GRID_POWER_PRICE
+  ok    author is 0x8b22...5287
+  ok    intent is GRID_POWER_PRICE
+  ok    registered package hash is a6fcd7074308...
+  ok    node decision is first_canonical
+  ok    node result is 18 of 23 pairs (78.26%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#653 IMAGE_CAPTIONING
+  ok    author is 0x8b22...5287
+  ok    intent is IMAGE_CAPTIONING
+  ok    registered package hash is eb0bb1b9245d...
+  ok    node decision is won
+  ok    node result is 17 of 24 pairs (70.83%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#599 INVOICE_LEDGER_RECONCILE
+  ok    author is 0x8b22...5287
+  ok    intent is INVOICE_LEDGER_RECONCILE
+  ok    registered package hash is 8836b126069d...
+  ok    node decision is first_canonical
+  ok    node result is 18 of 21 pairs (85.71%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#475 IP_GEOLOCATION
+  ok    author is 0x8b22...5287
+  ok    intent is IP_GEOLOCATION
+  ok    registered package hash is 2f7a32b2ba28...
+  ok    node decision is first_canonical
+  ok    node result is 13 of 14 pairs (92.86%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#326 KEYWORD_EXTRACTION
+  ok    author is 0x8b22...5287
+  ok    intent is KEYWORD_EXTRACTION
+  ok    registered package hash is 206aa0db6430...
+  ok    node decision is first_canonical
+  ok    node result is 19 of 23 pairs (82.61%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#530 LANGUAGE_TRANSLATION
+  ok    author is 0x8b22...5287
+  ok    intent is LANGUAGE_TRANSLATION
+  ok    registered package hash is 4614702fee24...
+  ok    node decision is won
+  ok    node result is 26 of 27 pairs (96.30%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#478 LLM_OUTPUT_EVALUATION
+  ok    author is 0x8b22...5287
+  ok    intent is LLM_OUTPUT_EVALUATION
+  ok    registered package hash is c8c6479cd500...
+  ok    node decision is won
+  ok    node result is 27 of 30 pairs (90.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#503 MALWARE_DETECTION
+  ok    author is 0x8b22...5287
+  ok    intent is MALWARE_DETECTION
+  ok    registered package hash is b2b376472776...
+  ok    node decision is first_canonical
+  ok    node result is 22 of 23 pairs (95.65%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#504 MEDIA_FORENSIC_VERIFY
+  ok    author is 0x8b22...5287
+  ok    intent is MEDIA_FORENSIC_VERIFY
+  ok    registered package hash is eb82a71f95a2...
+  ok    node decision is first_canonical
+  ok    node result is 20 of 25 pairs (80.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#483 NEWS_HEADLINES
+  ok    author is 0x8b22...5287
+  ok    intent is NEWS_HEADLINES
+  ok    registered package hash is c5662ab5b37c...
+  ok    node decision is first_canonical
+  ok    node result is 20 of 25 pairs (80.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#413 NEWS_SEARCH
+  ok    author is 0x8b22...5287
+  ok    intent is NEWS_SEARCH
+  ok    registered package hash is 3f7df081948f...
+  ok    node decision is first_canonical
+  ok    node result is 22 of 29 pairs (75.86%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#601 PLAGIARISM_DETECTION
+  ok    author is 0x8b22...5287
+  ok    intent is PLAGIARISM_DETECTION
+  ok    registered package hash is 5ab0ea727f3a...
+  ok    node decision is first_canonical
+  ok    node result is 19 of 25 pairs (76.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#663 PRODUCT_AUTHENTICITY
+  ok    author is 0x8b22...5287
+  ok    intent is PRODUCT_AUTHENTICITY
+  ok    registered package hash is b32c29b2ba47...
+  ok    node decision is won
+  ok    node result is 28 of 30 pairs (93.33%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#445 QUESTION_ANSWERING
+  ok    author is 0x8b22...5287
+  ok    intent is QUESTION_ANSWERING
+  ok    registered package hash is 54cff93ce8ba...
+  ok    node decision is first_canonical
+  ok    node result is 27 of 30 pairs (90.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#602 REGRESSION_VERIFY
+  ok    author is 0x8b22...5287
+  ok    intent is REGRESSION_VERIFY
+  ok    registered package hash is d897929a733e...
+  ok    node decision is won
+  ok    node result is 21 of 22 pairs (95.45%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#484 SATELLITE_IMAGERY_ANALYSIS
+  ok    author is 0x8b22...5287
+  ok    intent is SATELLITE_IMAGERY_ANALYSIS
+  ok    registered package hash is 60cb5f7a65d3...
+  ok    node decision is first_canonical
+  ok    node result is 18 of 23 pairs (78.26%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#409 SENTIMENT_ANALYSIS
+  ok    author is 0x8b22...5287
+  ok    intent is SENTIMENT_ANALYSIS
+  ok    registered package hash is f4e47fd28bcc...
+  ok    node decision is won
+  ok    node result is 28 of 30 pairs (93.33%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#472 SHIPMENT_DELAY_RISK
+  ok    author is 0x8b22...5287
+  ok    intent is SHIPMENT_DELAY_RISK
+  ok    registered package hash is eef7baeb0d3f...
+  ok    node decision is first_canonical
+  ok    node result is 21 of 21 pairs (100.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#616 SLA_COMPLIANCE
+  ok    author is 0x8b22...5287
+  ok    intent is SLA_COMPLIANCE
+  ok    registered package hash is 4b34ba53732a...
+  ok    node decision is first_canonical
+  ok    node result is 25 of 30 pairs (83.33%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#657 STORM_ALERT
+  ok    author is 0x8b22...5287
+  ok    intent is STORM_ALERT
+  ok    registered package hash is b0a213859e0c...
+  ok    node decision is won
+  ok    node result is 24 of 30 pairs (80.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#397 TASK_EXECUTION_QUALITY
+  ok    author is 0x8b22...5287
+  ok    intent is TASK_EXECUTION_QUALITY
+  ok    registered package hash is e279059820eb...
+  ok    node decision is first_canonical
+  ok    node result is 28 of 30 pairs (93.33%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#417 TEXT_CLASSIFICATION
+  ok    author is 0x8b22...5287
+  ok    intent is TEXT_CLASSIFICATION
+  ok    registered package hash is 81d158cef440...
+  ok    node decision is first_canonical
+  ok    node result is 19 of 23 pairs (82.61%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#399 THREAT_INTELLIGENCE
+  ok    author is 0x8b22...5287
+  ok    intent is THREAT_INTELLIGENCE
+  ok    registered package hash is 7e9313c23a3d...
+  ok    node decision is first_canonical
+  ok    node result is 29 of 30 pairs (96.67%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#465 THREAT_IP_REPUTATION
+  ok    author is 0x8b22...5287
+  ok    intent is THREAT_IP_REPUTATION
+  ok    registered package hash is 24be7d146a9d...
+  ok    node decision is first_canonical
+  ok    node result is 20 of 24 pairs (83.33%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#641 TOKEN_HOLDER_COUNT
+  ok    author is 0x8b22...5287
+  ok    intent is TOKEN_HOLDER_COUNT
+  ok    registered package hash is 30bc9fffe386...
+  ok    node decision is first_canonical
+  ok    node result is 22 of 22 pairs (100.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#590 TOKEN_TOTAL_SUPPLY_VERIFY
+  ok    author is 0x8b22...5287
+  ok    intent is TOKEN_TOTAL_SUPPLY_VERIFY
+  ok    registered package hash is ad4c03dfc9e4...
+  ok    node decision is first_canonical
+  ok    node result is 24 of 29 pairs (82.76%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#423 TRANSACTION_RISK
+  ok    author is 0x8b22...5287
+  ok    intent is TRANSACTION_RISK
+  ok    registered package hash is 7cfa79628096...
+  ok    node decision is won
+  ok    node result is 18 of 20 pairs (90.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#490 TWITTER_SEARCH
+  ok    author is 0x8b22...5287
+  ok    intent is TWITTER_SEARCH
+  ok    registered package hash is feb4ec61da93...
+  ok    node decision is first_canonical
+  ok    node result is 19 of 25 pairs (76.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#488 VESSEL_TELEMETRY_VERIFY
+  ok    author is 0x8b22...5287
+  ok    intent is VESSEL_TELEMETRY_VERIFY
+  ok    registered package hash is e18f2b2b0f28...
+  ok    node decision is first_canonical
+  ok    node result is 14 of 17 pairs (82.35%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#642 WALLET_BALANCE_CHECK
+  ok    author is 0x8b22...5287
+  ok    intent is WALLET_BALANCE_CHECK
+  ok    registered package hash is 44fc582d9f69...
+  ok    node decision is first_canonical
+  ok    node result is 21 of 25 pairs (84.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#596 WASH_TRADING_DETECTION
+  ok    author is 0x8b22...5287
+  ok    intent is WASH_TRADING_DETECTION
+  ok    registered package hash is 6da4bcdbd505...
+  ok    node decision is first_canonical
+  ok    node result is 30 of 30 pairs (100.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#645 WEB_SEARCH
+  ok    author is 0x8b22...5287
+  ok    intent is WEB_SEARCH
+  ok    registered package hash is 7a4be8e630c7...
+  ok    node decision is first_canonical
+  ok    node result is 22 of 30 pairs (73.33%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+
+all checks passed

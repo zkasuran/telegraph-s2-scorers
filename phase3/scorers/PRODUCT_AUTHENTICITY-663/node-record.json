@@ -1,0 +1,45 @@
+{
+ "wasm": {
+  "registration_id": 663,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "PRODUCT_AUTHENTICITY",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/b32c29b2ba47287cac48ef403f6ff19512f4813261efd6f6db4a71f7bfc070d3.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_product_authenticity_b32c29b2/runnable",
+  "wasm_hash": "b32c29b2ba47287cac48ef403f6ff19512f4813261efd6f6db4a71f7bfc070d3",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.93333334,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for PRODUCT_AUTHENTICITY at 93.33% vs incumbent 351 at 86.67% (margin 2.00 points, 30 pairs, corpus a94517a77dce)",
+   "corpus_version": "a94517a77dcef6de42623f5ba84aacc443d33e9bb03feb18c4ed1578dba76a64",
+   "sample_root": "2b2cf937a83246f5184c496032255994d12eb1be991b9e9477c6328dbd203002",
+   "seed": {
+    "epoch_id": 100,
+    "block_hash": "3f774ce7830ca91a33e20423f0423829995aa776ae103b45525109e9cfec423a",
+    "intent_id": "PRODUCT_AUTHENTICITY",
+    "corpus_version": "a94517a77dcef6de42623f5ba84aacc443d33e9bb03feb18c4ed1578dba76a64",
+    "seed": "b16c591921e9530e3f79e09ecc0cd7a1b34200eb568dc037eb590f25ff5370b8"
+   },
+   "candidate_win_rate": 0.9333333333333333,
+   "candidate_pairs": 30,
+   "incumbent_registration_id": "351",
+   "incumbent_win_rate": 0.8666666666666667,
+   "incumbent_pairs": 30,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "9f0367566dc9caa301416850a83d3494b99850087cf0db3a6f23e48068f1ebed"
+  },
+  "registered_at": "2026-12-02T10:09:39Z",
+  "updated_at": "2026-12-02T14:18:28Z"
+ }
+}

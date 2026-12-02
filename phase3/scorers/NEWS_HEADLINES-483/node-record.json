@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 483,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "NEWS_HEADLINES",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/c5662ab5b37c14d997b727ff6ea2d47b0d8a1a34dda3421b62083faa84d8e4aa.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_news_headlines_c5662ab5/runnable",
+  "wasm_hash": "c5662ab5b37c14d997b727ff6ea2d47b0d8a1a34dda3421b62083faa84d8e4aa",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.8,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for NEWS_HEADLINES at 80.00% on 25 pairs (floor 70%, corpus 55606b6355d8)",
+   "corpus_version": "55606b6355d8595c8a582ed3a5797a33ae1e4e4cccd2bdf31530a6fc50579b31",
+   "sample_root": "5571b588ab49a6a284517f4071b245a971d5139539eab53ff6f7ec626d6000de",
+   "seed": {
+    "epoch_id": 94,
+    "block_hash": "82458671eff564603f715ce058bcf9ff9f262aa9c767d4bd682c317376951ecf",
+    "intent_id": "NEWS_HEADLINES",
+    "corpus_version": "55606b6355d8595c8a582ed3a5797a33ae1e4e4cccd2bdf31530a6fc50579b31",
+    "seed": "dc1962c7c722209e252902dac7f57799db6ebccb13d891c828b91c73e44f728a"
+   },
+   "candidate_win_rate": 0.8,
+   "candidate_pairs": 25,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "d837f2910ef4f38732624ce556586fcfe5da666abd7d9014cd357ad4f350e0d2"
+  },
+  "registered_at": "2026-12-01T14:51:16Z",
+  "updated_at": "2026-12-01T17:00:01Z"
+ }
+}

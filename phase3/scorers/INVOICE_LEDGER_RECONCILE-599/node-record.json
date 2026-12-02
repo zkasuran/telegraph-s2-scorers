@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 599,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "INVOICE_LEDGER_RECONCILE",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/8836b126069d76e4de378dff9293ad93fb0a9694555e2c173f5b86767fe6fc90.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_invoice_ledger_reconcile_8836b126/runnable",
+  "wasm_hash": "8836b126069d76e4de378dff9293ad93fb0a9694555e2c173f5b86767fe6fc90",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.85714287,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for INVOICE_LEDGER_RECONCILE at 85.71% on 21 pairs (floor 70%, corpus a4061b871e9f)",
+   "corpus_version": "a4061b871e9ffb55e78d1e3fb918679ce8d71cffd3d54a01becb9551776fc280",
+   "sample_root": "fd188144624aa9ba15b20cabce1270a449e7c3b6b0599fcf14a319af9134e64e",
+   "seed": {
+    "epoch_id": 97,
+    "block_hash": "be163e1a4f6fb676ee9018b37d80eacac94b927c1bf56b003a31813e34c38ec3",
+    "intent_id": "INVOICE_LEDGER_RECONCILE",
+    "corpus_version": "a4061b871e9ffb55e78d1e3fb918679ce8d71cffd3d54a01becb9551776fc280",
+    "seed": "944ac21c5b9b46cb25ad37002b85115165e033e3fce14f22ece12cd8a5430bd4"
+   },
+   "candidate_win_rate": 0.8571428571428571,
+   "candidate_pairs": 21,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "05239295c69bdcc3eba3966aa1be04e951812bb5fc06384f7e49a521129d15fc"
+  },
+  "registered_at": "2026-12-01T23:36:04Z",
+  "updated_at": "2026-12-02T04:42:19Z"
+ }
+}

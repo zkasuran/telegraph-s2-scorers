@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 417,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "TEXT_CLASSIFICATION",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/81d158cef440666e38e1469465752127cd376ce15bc992ca7517d250cded72c6.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_text_classification_81d158ce/runnable",
+  "wasm_hash": "81d158cef440666e38e1469465752127cd376ce15bc992ca7517d250cded72c6",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.82608694,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for TEXT_CLASSIFICATION at 82.61% on 23 pairs (floor 70%, corpus 3e2781499c97)",
+   "corpus_version": "3e2781499c97f7f7fc8787e803b1eb4517a067c081b1bf9d66b1a9a1d5d9d285",
+   "sample_root": "0096a78a0ac7ec44101d4bd9901017a88d892a61113899c8f86a721d13cc98d8",
+   "seed": {
+    "epoch_id": 92,
+    "block_hash": "bd09d65d47e484eaf6b8ea222b5b726d90fbb7c949defbdc9b68ce058092fcad",
+    "intent_id": "TEXT_CLASSIFICATION",
+    "corpus_version": "3e2781499c97f7f7fc8787e803b1eb4517a067c081b1bf9d66b1a9a1d5d9d285",
+    "seed": "9a7e27b8fdbc589f8bca12aee168bee9cb8bea451c29ff17495b269ab493150c"
+   },
+   "candidate_win_rate": 0.8260869565217391,
+   "candidate_pairs": 23,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "0e64665fe16e80fc05b7cb1de08b6cdd8bab2ee86d6c3839c9074a3b5763ace3"
+  },
+  "registered_at": "2026-12-01T06:19:13Z",
+  "updated_at": "2026-12-01T08:46:58Z"
+ }
+}

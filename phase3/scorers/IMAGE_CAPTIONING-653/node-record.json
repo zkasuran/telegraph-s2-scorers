@@ -1,0 +1,45 @@
+{
+ "wasm": {
+  "registration_id": 653,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "IMAGE_CAPTIONING",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/eb0bb1b9245df65ac98f2bfb229f9efce20b851c66cb8a238d22b05461499905.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_image_captioning_eb0bb1b9/runnable",
+  "wasm_hash": "eb0bb1b9245df65ac98f2bfb229f9efce20b851c66cb8a238d22b05461499905",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.7083333,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for IMAGE_CAPTIONING at 70.83% vs incumbent 623 at 66.67% (margin 2.00 points, 24 pairs, corpus 2c207d8ce2ba)",
+   "corpus_version": "2c207d8ce2ba9f2c6613da760026f87d8b87484d0180d443ff23d1c67ea9ba70",
+   "sample_root": "2efbbca3ec7346e2cee205068fd6594510ff1668a2d9422412fcd46db6c2979c",
+   "seed": {
+    "epoch_id": 100,
+    "block_hash": "3f774ce7830ca91a33e20423f0423829995aa776ae103b45525109e9cfec423a",
+    "intent_id": "IMAGE_CAPTIONING",
+    "corpus_version": "2c207d8ce2ba9f2c6613da760026f87d8b87484d0180d443ff23d1c67ea9ba70",
+    "seed": "d23ba22aa644e916b0a8915d2d7e944589b8cb0b598a9b348ecc3a53ec684615"
+   },
+   "candidate_win_rate": 0.7083333333333334,
+   "candidate_pairs": 24,
+   "incumbent_registration_id": "623",
+   "incumbent_win_rate": 0.6666666666666666,
+   "incumbent_pairs": 24,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "eb05125a5edde780b526260093fd9dcf97c05bfd0230f31a7f223c7f80ff6772"
+  },
+  "registered_at": "2026-12-02T09:56:51Z",
+  "updated_at": "2026-12-02T12:59:00Z"
+ }
+}

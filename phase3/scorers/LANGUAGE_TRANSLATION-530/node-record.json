@@ -1,0 +1,45 @@
+{
+ "wasm": {
+  "registration_id": 530,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "LANGUAGE_TRANSLATION",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/4614702fee24127a765e009df236693aed6d5be0ff08bbaad39b9dff05ad664a.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_language_translation_4614702f/runnable",
+  "wasm_hash": "4614702fee24127a765e009df236693aed6d5be0ff08bbaad39b9dff05ad664a",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.962963,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for LANGUAGE_TRANSLATION at 96.30% vs incumbent 405 at 74.07% (margin 2.00 points, 27 pairs, corpus 7739ae24db53)",
+   "corpus_version": "7739ae24db53785b98624abafd2d4d3d24d01eecb9080c60eb6cf81bbca1c8e1",
+   "sample_root": "d81e1abdaf50b99ece6844745521355df04737a7bbd2b75b9ed71e826c262db9",
+   "seed": {
+    "epoch_id": 95,
+    "block_hash": "0e945a249a9c51bec2b5b5d19def52f2e36721d1c61dcfa0277018489be0fc27",
+    "intent_id": "LANGUAGE_TRANSLATION",
+    "corpus_version": "7739ae24db53785b98624abafd2d4d3d24d01eecb9080c60eb6cf81bbca1c8e1",
+    "seed": "a64c5045a2fe67197cbe840da1b05cb6ea7ccc7def04d66b331f6716322fd4cf"
+   },
+   "candidate_win_rate": 0.9629629629629629,
+   "candidate_pairs": 27,
+   "incumbent_registration_id": "405",
+   "incumbent_win_rate": 0.7407407407407407,
+   "incumbent_pairs": 27,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "dfdda548d03db9b97b25c3c1ab4c576632306deeffdb3796f07a416081934d0f"
+  },
+  "registered_at": "2026-12-01T17:56:52Z",
+  "updated_at": "2026-12-01T22:38:10Z"
+ }
+}

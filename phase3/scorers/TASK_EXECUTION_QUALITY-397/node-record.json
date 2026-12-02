@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 397,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "TASK_EXECUTION_QUALITY",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/e279059820eb0f2dd4fee34d86862e5ddcf33bce65c2418581d845246d1b82f8.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_task_execution_quality_e2790598/runnable",
+  "wasm_hash": "e279059820eb0f2dd4fee34d86862e5ddcf33bce65c2418581d845246d1b82f8",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.93333334,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for TASK_EXECUTION_QUALITY at 93.33% on 30 pairs (floor 70%, corpus 734d8870739f)",
+   "corpus_version": "734d8870739f55aac20f4b0068db1863034164d4f61b76532ca78df87d05a8bd",
+   "sample_root": "7aac50402dfb7dad24cced666d2501d5754f21d7711752e09c4e1f45ad1e460d",
+   "seed": {
+    "epoch_id": 92,
+    "block_hash": "bd09d65d47e484eaf6b8ea222b5b726d90fbb7c949defbdc9b68ce058092fcad",
+    "intent_id": "TASK_EXECUTION_QUALITY",
+    "corpus_version": "734d8870739f55aac20f4b0068db1863034164d4f61b76532ca78df87d05a8bd",
+    "seed": "caa21dd3b883a76d098e2007fb9dbb2c864ccffaba8f8f8e377543955cbd999c"
+   },
+   "candidate_win_rate": 0.9333333333333333,
+   "candidate_pairs": 30,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "383116d27b8bde608f2fb671e5e256dda071751817fc9d2aaca1cad35ca008fc"
+  },
+  "registered_at": "2026-12-01T04:36:50Z",
+  "updated_at": "2026-12-01T07:51:13Z"
+ }
+}

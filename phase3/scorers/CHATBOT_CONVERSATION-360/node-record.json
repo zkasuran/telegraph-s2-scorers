@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 360,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "CHATBOT_CONVERSATION",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/74f8b9a808206886bca03e59d46f4795d66942535a4ae7f5495240b6582c3662.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_chatbot_conversation_74f8b9a8/runnable",
+  "wasm_hash": "74f8b9a808206886bca03e59d46f4795d66942535a4ae7f5495240b6582c3662",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.8333333,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for CHATBOT_CONVERSATION at 83.33% on 24 pairs (floor 70%, corpus f7ac5233e5dc)",
+   "corpus_version": "f7ac5233e5dc4e02e465d3971cf9f3a719ec6a58cfbc58e6ffe3d291408819b5",
+   "sample_root": "8d05013e029cc2ac9aa2a03c85ac5dcec3d8c90e99bc537ab38f39cf0422d691",
+   "seed": {
+    "epoch_id": 91,
+    "block_hash": "08ee4d1480846cf599b6ab3cbf18f828d0943e85385f106d22921fda28f20655",
+    "intent_id": "CHATBOT_CONVERSATION",
+    "corpus_version": "f7ac5233e5dc4e02e465d3971cf9f3a719ec6a58cfbc58e6ffe3d291408819b5",
+    "seed": "cd72a372faac8ce11529e4e292d69b8fcdc03f17210f282d9043738beefc2314"
+   },
+   "candidate_win_rate": 0.8333333333333334,
+   "candidate_pairs": 24,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "adc7b044123bf35c04c71e37b3003b28085dd077a2fcc2a0125f186ff1415955"
+  },
+  "registered_at": "2026-12-01T02:22:25Z",
+  "updated_at": "2026-12-01T05:36:43Z"
+ }
+}

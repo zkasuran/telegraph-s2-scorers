@@ -1,0 +1,45 @@
+{
+ "wasm": {
+  "registration_id": 409,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "SENTIMENT_ANALYSIS",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/f4e47fd28bcc1bd7a0202e59dfd84137c2653803f4e38fe01479990e4c627b53.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_sentiment_analysis_f4e47fd2/runnable",
+  "wasm_hash": "f4e47fd28bcc1bd7a0202e59dfd84137c2653803f4e38fe01479990e4c627b53",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.93333334,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for SENTIMENT_ANALYSIS at 93.33% vs incumbent 346 at 90.00% (margin 2.00 points, 30 pairs, corpus 96e0faf81ea7)",
+   "corpus_version": "96e0faf81ea7852bbd2220a25b751a415a0b5c156e43b3222673597cc4f8fd30",
+   "sample_root": "509a3ea3e273704e0040d425b203c2cbc5c04efd1d6e3d186143e48e3bdd1f33",
+   "seed": {
+    "epoch_id": 92,
+    "block_hash": "bd09d65d47e484eaf6b8ea222b5b726d90fbb7c949defbdc9b68ce058092fcad",
+    "intent_id": "SENTIMENT_ANALYSIS",
+    "corpus_version": "96e0faf81ea7852bbd2220a25b751a415a0b5c156e43b3222673597cc4f8fd30",
+    "seed": "d376fea1b0168ef043aacb6dcd78bd1fe7a520c3c5e85a836d021445ed8007c1"
+   },
+   "candidate_win_rate": 0.9333333333333333,
+   "candidate_pairs": 30,
+   "incumbent_registration_id": "346",
+   "incumbent_win_rate": 0.9,
+   "incumbent_pairs": 30,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "18b00f0142a448c08398321b7828d6e8356f1ae888a46a4bb5c2c451cc438cf2"
+  },
+  "registered_at": "2026-12-01T05:21:37Z",
+  "updated_at": "2026-12-01T08:20:29Z"
+ }
+}

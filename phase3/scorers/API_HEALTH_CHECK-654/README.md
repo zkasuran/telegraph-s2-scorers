@@ -1,0 +1,32 @@
+# API_HEALTH_CHECK scorer, registration 654 (phase 3)
+
+Intent API_HEALTH_CHECK (class judgment). The node's own definition: https://devnode.telegraphprotocol.com/engine/v1/intents, family API_HEALTH_CHECK.
+
+Check it: `python3 verify_phase3.py --id 654` from the repository root. Add `--download` to fetch the package and compare its hash.
+
+## The node's result
+
+- Decision: promoted: won the competition for API_HEALTH_CHECK at 86.67% vs incumbent 500 at 63.33% (margin 2.00 points, 30 pairs, corpus c2489e4bcac4)
+- Result: 26 of 30 pairs = 86.67% on the node's hidden sample (95% interval 70% to 95%).
+- Won against the incumbent, registration 500 (our own earlier scorer for this Intent), which scored 63.33% on 30 pairs. This scorer reached 86.67% on 30 pairs. The node needs the incumbent's score plus 2 points.
+- Sample: seed epoch 100, corpus c2489e4bcac4, sample root cedf55f24031.
+- Registered 2026-12-02. Canonical and active since 2026-12-02 (13:14:20 UTC). Status when this folder was written (2026-12-02 15:51 UTC): canonical and active.
+- The node's own record: https://devnode.telegraphprotocol.com/api/wasm/654 (saved beside this file as `node-record.json`).
+
+## The package
+
+- File on our laptop: r1000938-real-c5-API_HEALTH_CHECK.safetensors, 12.6 MB.
+- Registered keccak256: e59d28530ecc8940a1f63a82d7873515580766ec248cf3e4cca577f06399225c.
+- Registered at https://tga1.zkasuran.dev/_pkg/e59d28530ecc8940a1f63a82d7873515580766ec248cf3e4cca577f06399225c.safetensors (runnable endpoint https://tga1.zkasuran.dev/_s2o_api_health_check_e59d2853/runnable).
+- Format header of the package: lora-v2, class judgment, LoRA rank 16, alpha 32, up to 512 tokens on minicheck-deberta-v3-large.
+
+## How it was made
+
+- Adapter real-c5. Rows of our own uploads found in its lineage for this Intent: 0 (found by prompt match, see INTEGRITY.md for what that can and cannot show).
+- The data and the training of the adapters are described in [GUIDE.md](../../GUIDE.md).
+
+## Limits
+
+- The node's sample is hidden and small (30 pairs), so the interval above is wide.
+- We kept no separate audit of this package that we would put next to the node's result. The node's decision is the evidence.
+- A newer scorer can replace this one at any time. `verify_phase3.py` says so when that happens.

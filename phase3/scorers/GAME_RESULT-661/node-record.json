@@ -1,0 +1,45 @@
+{
+ "wasm": {
+  "registration_id": 661,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "GAME_RESULT",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/869b03bbfc61b4788b8946804f70cfc6cc18e510aab51735f89ac5fa9dea445e.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_game_result_869b03bb/runnable",
+  "wasm_hash": "869b03bbfc61b4788b8946804f70cfc6cc18e510aab51735f89ac5fa9dea445e",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.7,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for GAME_RESULT at 70.00% vs incumbent 577 at 63.33% (margin 2.00 points, 30 pairs, corpus a9295f566c5a)",
+   "corpus_version": "a9295f566c5adfcdbf9aae9cf581f72b2a2a39b2ccea4d8fcd63d4e66b662a47",
+   "sample_root": "fc1eb588706d814d6a678b792031bf004faeab7b914ce536e2e789e07372bfa8",
+   "seed": {
+    "epoch_id": 100,
+    "block_hash": "3f774ce7830ca91a33e20423f0423829995aa776ae103b45525109e9cfec423a",
+    "intent_id": "GAME_RESULT",
+    "corpus_version": "a9295f566c5adfcdbf9aae9cf581f72b2a2a39b2ccea4d8fcd63d4e66b662a47",
+    "seed": "b720ff52265ff73c287df5a33abfbced1e9fa4c85fc38a858a39323c991f6355"
+   },
+   "candidate_win_rate": 0.7,
+   "candidate_pairs": 30,
+   "incumbent_registration_id": "577",
+   "incumbent_win_rate": 0.6333333333333333,
+   "incumbent_pairs": 30,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "214960d99589bad5135b89d8d38083819a6146f50b3bfcf987aa1bfbfd728a3c"
+  },
+  "registered_at": "2026-12-02T10:09:39Z",
+  "updated_at": "2026-12-02T14:01:49Z"
+ }
+}

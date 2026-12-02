@@ -2,6 +2,9 @@
 
 Entry for the Telegraph Season II hackathon, track Evaluators (the form calls it WASM). Wallet `0x8b22...5287`, Telegraph devnode on the Ethereum Sepolia testnet. Solo entry by zkasuran.
 
+
+Phase 3 (added on 2 December, refreshed once more before the end): the scorers this wallet holds today on the new foundation model are in [PHASE3.md](PHASE3.md). This README keeps phases 1 and 2.
+
 ## The result in four lines
 
 - This wallet held **11 of the 29 canonical scorers** on the node just before 27 November 2026, 18:42:32 UTC. The next wallet held 8. The other four wallets held 5, 2, 1 and 1.
