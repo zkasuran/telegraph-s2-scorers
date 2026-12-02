@@ -1,12 +1,12 @@
 # Phase 3: the scorers this wallet holds now
 
-Written 2026-12-02 17:38 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
+Written 2026-12-02 19:00 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
 This page is phase 3: the scorers held on the new foundation model today.
 
 ## The result in three lines
 
-- This wallet holds **51 of the 65 canonical scorers** on the node. The next wallet holds 8. Counted from the node's own list at the time above.
-- Every one of the 51 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
+- This wallet holds **52 of the 66 canonical scorers** on the node. The next wallet holds 8. Counted from the node's own list at the time above.
+- Every one of the 52 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
 - 2 of them were fitted on rows we uploaded ourselves, a breach of our own rule found on 2 December. [INTEGRITY.md](phase3/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
@@ -21,7 +21,7 @@ python3 verify_phase3.py --dominance     # canonical scorers per wallet, from th
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 51 scorers
+## The 52 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage |
 |---|---|---|---|---|---|
@@ -39,6 +39,7 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [EMAIL_SECURITY](phase3/scorers/EMAIL_SECURITY-630) | 630 | 24 of 28 = 85.71% | first Canonical | real-c1 | 0 |
 | [EVENT_OUTCOME_RESOLUTION](phase3/scorers/EVENT_OUTCOME_RESOLUTION-534) | 534 | 24 of 30 = 80.00% | first Canonical | real-v4b | 1 |
 | [GAME_RESULT](phase3/scorers/GAME_RESULT-661) | 661 | 21 of 30 = 70.00% | incumbent 577 at 63.33% (ours) | real-c5 | 0 |
+| [GAS_PRICE](phase3/scorers/GAS_PRICE-695) | 695 | 22 of 26 = 84.62% | first Canonical | real-c5 | 0 |
 | [GRID_POWER_PRICE](phase3/scorers/GRID_POWER_PRICE-631) | 631 | 18 of 23 = 78.26% | first Canonical | real-v8 | 0 |
 | [IMAGE_CAPTIONING](phase3/scorers/IMAGE_CAPTIONING-653) | 653 | 17 of 24 = 70.83% | incumbent 623 at 66.67% (ours) | real-c5 | 0 |
 | [INVOICE_LEDGER_RECONCILE](phase3/scorers/INVOICE_LEDGER_RECONCILE-599) | 599 | 18 of 21 = 85.71% | first Canonical | real-v7 | 0 |

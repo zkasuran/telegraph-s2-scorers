@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 695,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "GAS_PRICE",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/ee7a83e41a2991d30fb9f7ef4776c47a67140e088de9aebc7835845952ce95ff.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_gas_price_ee7a83e4/runnable",
+  "wasm_hash": "ee7a83e41a2991d30fb9f7ef4776c47a67140e088de9aebc7835845952ce95ff",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.84615386,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for GAS_PRICE at 84.62% on 26 pairs (floor 70%, corpus 4e9dbba8f9fc)",
+   "corpus_version": "4e9dbba8f9fc3dcd29e7045212f64a7298c823e7f9637a935b7aa7843c0cf4f5",
+   "sample_root": "7452fdab131a83679bde58c111be10c0d25c65dcc6c38ae40663c013863871f4",
+   "seed": {
+    "epoch_id": 101,
+    "block_hash": "4392a53251479b14a0b8cdab10ae5bcaff9214644cb2761bec08d9625ee7b4be",
+    "intent_id": "GAS_PRICE",
+    "corpus_version": "4e9dbba8f9fc3dcd29e7045212f64a7298c823e7f9637a935b7aa7843c0cf4f5",
+    "seed": "25e0f614d9f73ac004ff8dd23f3a0bc626b99c51da8c5e4112802cd690ed42c6"
+   },
+   "candidate_win_rate": 0.8461538461538461,
+   "candidate_pairs": 26,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "f2d32003fc1c929ac9dfca3c1f3ef58cd5372051d7adc7f640cc1d84d7987bd9"
+  },
+  "registered_at": "2026-12-02T11:26:27Z",
+  "updated_at": "2026-12-02T18:54:26Z"
+ }
+}

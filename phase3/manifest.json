@@ -1,13 +1,13 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-02 17:38 UTC",
- "stamp": "20261202T173810Z",
+ "generated_at": "2026-12-02 19:00 UTC",
+ "stamp": "20261202T190016Z",
  "snapshot": {
-  "champions_total": 65,
-  "ours": 51,
+  "champions_total": 66,
+  "ours": 52,
   "next": 8,
-  "file": "phase3/evidence/champions-20261202T173810Z.json"
+  "file": "phase3/evidence/champions-20261202T190016Z.json"
  },
  "also_in_main_packet": [
   326
@@ -928,6 +928,69 @@
    ],
    "missions_kind": "closest",
    "missions_why": "GAME_RESULT is not in any mission list. Closest fit: outcomes that settle conditional contracts",
+   "ledger_keccak_matches": true
+  },
+  {
+   "registration_id": 695,
+   "intent": "GAS_PRICE",
+   "class": "judgment",
+   "description": "Query asks for the current or recent transaction fee level on a named blockchain network. Distinct from the price of that chain's token, which is CRYPTO_PRICE_USD. Example: \"What is the current gas price in Gwei on the Ethereum network?\" or informally \"Polygon fees felt high yesterday, what are they at now?\" \u2192 GAS_PRICE_GENERAL. Not: a question with a similar 'it was X yesterday, what about now' shape but no blockchain network named \u2192 not GAS_PRICE_GENERAL (a network name like Polygon/Ethereum/Base is not a weather location, don't route this to WEATHER_FORECAST_GENERAL).",
+   "keccak256": "ee7a83e41a2991d30fb9f7ef4776c47a67140e088de9aebc7835845952ce95ff",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/ee7a83e41a2991d30fb9f7ef4776c47a67140e088de9aebc7835845952ce95ff.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_gas_price_ee7a83e4/runnable",
+   "registered_at": "2026-12-02T11:26:27Z",
+   "promoted_at": "2026-12-02T18:54:26Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for GAS_PRICE at 84.62% on 26 pairs (floor 70%, corpus 4e9dbba8f9fc)",
+   "win_rate": 0.8461538461538461,
+   "pairs": 26,
+   "wins": 22,
+   "wilson95": [
+    0.665,
+    0.939
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": null,
+   "seed_epoch": 101,
+   "corpus_version": "4e9dbba8f9fc3dcd29e7045212f64a7298c823e7f9637a935b7aa7843c0cf4f5",
+   "sample_root": "7452fdab131a83679bde58c111be10c0d25c65dcc6c38ae40663c013863871f4",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "r1000938-real-c5-GAS_PRICE.safetensors",
+    "bytes": 12608744,
+    "sha256": "768aaad649d4fbc1e4092d7fc3de85322c7b20977892a451c8abdd080bb97dd8",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "GAS_PRICE",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "real-c5",
+    "kind": null,
+    "chain": [
+     "real-c5"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "real-c5",
+     "pairs": 4943,
+     "epochs": 1,
+     "lr": 0.0006
+    }
+   },
+   "missions": [
+    "stablecoin"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists GAS_PRICE",
    "ledger_keccak_matches": true
   },
   {

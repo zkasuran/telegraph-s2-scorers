@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02 17:38 UTC",
- "canonical_total": 65,
+ "generated_at": "2026-12-02 19:00 UTC",
+ "canonical_total": 66,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 51,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 52,
   "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 8,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 2,
   "0xf18d716faca2b6bf2546e1a9086fe09089bb2628": 1,
@@ -199,6 +199,15 @@
    "win_rate": 0.7,
    "pairs": 30,
    "updated_at": "2026-12-02T14:01:49Z"
+  },
+  {
+   "family": "GAS_PRICE",
+   "registration_id": 695,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "ee7a83e41a2991d30fb9f7ef4776c47a67140e088de9aebc7835845952ce95ff",
+   "win_rate": 0.8461538461538461,
+   "pairs": 26,
+   "updated_at": "2026-12-02T18:54:26Z"
   },
   {
    "family": "GENERIC",
