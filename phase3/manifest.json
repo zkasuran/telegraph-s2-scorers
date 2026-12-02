@@ -1,13 +1,13 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-02 19:00 UTC",
- "stamp": "20261202T190016Z",
+ "generated_at": "2026-12-02 19:17 UTC",
+ "stamp": "20261202T191754Z",
  "snapshot": {
   "champions_total": 66,
-  "ours": 52,
+  "ours": 53,
   "next": 8,
-  "file": "phase3/evidence/champions-20261202T190016Z.json"
+  "file": "phase3/evidence/champions-20261202T191754Z.json"
  },
  "also_in_main_packet": [
   326
@@ -585,6 +585,76 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists CONTRACT_OBLIGATION_AUDIT",
+   "ledger_keccak_matches": true
+  },
+  {
+   "registration_id": 665,
+   "intent": "CORPORATE_REGISTRY_LOOKUP",
+   "class": "judgment",
+   "description": "Query names a company and asks for its official register record: incorporation status, company number, registered address or agent, directors, beneficial owners. Example: \"What is the incorporation status and registered agent for UK company number 12345678?\" \u2192 CORPORATE_REGISTRY_LOOKUP_GENERAL. Not: \"Fill out this company record with its tax ID, headcount and executive contacts.\" (commercial enrichment beyond the register) \u2192 B2B_IDENTITY_ENRICHMENT_GENERAL.",
+   "keccak256": "7336e68f2599f3870a2dd92bbbdef06282f5439b256a0933a7374adb324779ba",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/7336e68f2599f3870a2dd92bbbdef06282f5439b256a0933a7374adb324779ba.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_corporate_registry_lookup_7336e68f/runnable",
+   "registered_at": "2026-12-02T10:16:03Z",
+   "promoted_at": "2026-12-02T19:14:51Z",
+   "decision": "won",
+   "reason": "promoted: won the competition for CORPORATE_REGISTRY_LOOKUP at 83.33% vs incumbent 316 at 80.00% (margin 2.00 points, 30 pairs, corpus 4986cd1af03c)",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "wins": 25,
+   "wilson95": [
+    0.664,
+    0.927
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": {
+    "registration_id": "316",
+    "win_rate": 0.8,
+    "pairs": 30,
+    "ours": false
+   },
+   "seed_epoch": 100,
+   "corpus_version": "4986cd1af03c54a429069dfed6604710cb73f2176c7608185e8394333b1bdf4b",
+   "sample_root": "2d47cb01c427bf9fb52fdc03180937c92f08ca88e0ef66136ef0e20f7861ecff",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "r1000938-real-c5-CORPORATE_REGISTRY_LOOKUP.safetensors",
+    "bytes": 12608760,
+    "sha256": "f31b5fbdeeb3e0ca3657f14b29f6a414d367d771ae67e395aa9f1d40c9ca7172",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "CORPORATE_REGISTRY_LOOKUP",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "real-c5",
+    "kind": null,
+    "chain": [
+     "real-c5"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "real-c5",
+     "pairs": 4943,
+     "epochs": 1,
+     "lr": 0.0006
+    }
+   },
+   "missions": [
+    "asset-management",
+    "commodities",
+    "institutional-markets"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists CORPORATE_REGISTRY_LOOKUP",
    "ledger_keccak_matches": true
   },
   {

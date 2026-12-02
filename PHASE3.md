@@ -1,12 +1,12 @@
 # Phase 3: the scorers this wallet holds now
 
-Written 2026-12-02 19:00 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
+Written 2026-12-02 19:17 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
 This page is phase 3: the scorers held on the new foundation model today.
 
 ## The result in three lines
 
-- This wallet holds **52 of the 66 canonical scorers** on the node. The next wallet holds 8. Counted from the node's own list at the time above.
-- Every one of the 52 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
+- This wallet holds **53 of the 66 canonical scorers** on the node. The next wallet holds 8. Counted from the node's own list at the time above.
+- Every one of the 53 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
 - 2 of them were fitted on rows we uploaded ourselves, a breach of our own rule found on 2 December. [INTEGRITY.md](phase3/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
@@ -21,7 +21,7 @@ python3 verify_phase3.py --dominance     # canonical scorers per wallet, from th
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 52 scorers
+## The 53 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [CONTENT_EXTRACTION](phase3/scorers/CONTENT_EXTRACTION-410) | 410 | 19 of 22 = 86.36% | first Canonical | real-v1 | 0 |
 | [CONTENT_MODERATION](phase3/scorers/CONTENT_MODERATION-354) | 354 | 24 of 27 = 88.89% | first Canonical | mod-g3 | 0 |
 | [CONTRACT_OBLIGATION_AUDIT](phase3/scorers/CONTRACT_OBLIGATION_AUDIT-664) | 664 | 28 of 29 = 96.55% | incumbent 349 at 89.66% (other wallet) | real-c5 | 0 |
+| [CORPORATE_REGISTRY_LOOKUP](phase3/scorers/CORPORATE_REGISTRY_LOOKUP-665) | 665 | 25 of 30 = 83.33% | incumbent 316 at 80.00% (other wallet) | real-c5 | 0 |
 | [CRYPTO_YIELD_RATE](phase3/scorers/CRYPTO_YIELD_RATE-529) | 529 | 22 of 30 = 73.33% | incumbent 525 at 70.00% (ours) | real-v4b | 0 |
 | [DOCUMENT_AUTHENTICITY](phase3/scorers/DOCUMENT_AUTHENTICITY-656) | 656 | 22 of 28 = 78.57% | incumbent 544 at 71.43% (ours) | real-c5 | 0 |
 | [EMAIL_SECURITY](phase3/scorers/EMAIL_SECURITY-630) | 630 | 24 of 28 = 85.71% | first Canonical | real-c1 | 0 |

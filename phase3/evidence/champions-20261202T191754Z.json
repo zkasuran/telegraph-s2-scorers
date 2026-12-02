@@ -1,12 +1,11 @@
 {
- "generated_at": "2026-12-02 19:00 UTC",
+ "generated_at": "2026-12-02 19:17 UTC",
  "canonical_total": 66,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 52,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 53,
   "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 8,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 2,
   "0xf18d716faca2b6bf2546e1a9086fe09089bb2628": 1,
-  "0xcd0a2370f2dc12c1802707b7d9ab3fec891e3c02": 1,
   "0x71ca4df7a1931609c9060058b899ffdf79f384d0": 1,
   "0xc82e3a196d25841eab45fff5ce2a64f5d986370d": 1
  },
@@ -103,12 +102,12 @@
   },
   {
    "family": "CORPORATE_REGISTRY_LOOKUP",
-   "registration_id": 316,
-   "author": "0xcd0a2370f2dc12c1802707b7d9ab3fec891e3c02",
-   "wasm_hash": "bf8e8926b6696eea55e17ccdd9151620cd1180c802073a479d858a434fadf63a",
-   "win_rate": 0.7666666666666667,
+   "registration_id": 665,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "7336e68f2599f3870a2dd92bbbdef06282f5439b256a0933a7374adb324779ba",
+   "win_rate": 0.8333333333333334,
    "pairs": 30,
-   "updated_at": "2026-11-29T23:12:38Z"
+   "updated_at": "2026-12-02T19:14:51Z"
   },
   {
    "family": "CRYPTO_PRICE",
