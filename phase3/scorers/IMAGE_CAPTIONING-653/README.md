@@ -10,7 +10,7 @@ Check it: `python3 verify_phase3.py --id 653` from the repository root. Add `--d
 - Result: 17 of 24 pairs = 70.83% on the node's hidden sample (95% interval 51% to 85%).
 - Won against the incumbent, registration 623 (our own earlier scorer for this Intent), which scored 66.67% on 24 pairs. This scorer reached 70.83% on 24 pairs. The node needs the incumbent's score plus 2 points.
 - Sample: seed epoch 100, corpus 2c207d8ce2ba, sample root 2efbbca3ec73.
-- Registered 2026-12-02. Canonical and active since 2026-12-02 (12:59:00 UTC). Status when this folder was written (2026-12-02 16:09 UTC): canonical and active.
+- Registered 2026-12-02. Canonical and active since 2026-12-02 (12:59:00 UTC). Status when this folder was written (2026-12-02 16:21 UTC): canonical and active.
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/653 (saved beside this file as `node-record.json`).
 
 ## The package

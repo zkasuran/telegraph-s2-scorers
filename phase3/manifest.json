@@ -1,13 +1,13 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-02 16:09 UTC",
- "stamp": "20261202T160900Z",
+ "generated_at": "2026-12-02 16:21 UTC",
+ "stamp": "20261202T162138Z",
  "snapshot": {
-  "champions_total": 60,
-  "ours": 45,
+  "champions_total": 61,
+  "ours": 47,
   "next": 8,
-  "file": "phase3/evidence/champions-20261202T160900Z.json"
+  "file": "phase3/evidence/champions-20261202T162138Z.json"
  },
  "also_in_main_packet": [
   326
@@ -2160,6 +2160,75 @@
    "ledger_keccak_matches": true
   },
   {
+   "registration_id": 668,
+   "intent": "SMART_CONTRACT_AUDIT",
+   "class": "judgment",
+   "description": "Inspects bytecode and smart contract source code for reentrancy, access control, and integer overflows.",
+   "keccak256": "8217696fc3d6b007388a3881359d3516c409745a975dfe13d71851799d87a69e",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/8217696fc3d6b007388a3881359d3516c409745a975dfe13d71851799d87a69e.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_smart_contract_audit_8217696f/runnable",
+   "registered_at": "2026-12-02T10:22:28Z",
+   "promoted_at": "2026-12-02T16:16:06Z",
+   "decision": "won",
+   "reason": "promoted: won the competition for SMART_CONTRACT_AUDIT at 100.00% vs incumbent 312 at 75.86% (margin 2.00 points, 29 pairs, corpus 6a65ace8b284)",
+   "win_rate": 1,
+   "pairs": 29,
+   "wins": 29,
+   "wilson95": [
+    0.883,
+    1.0
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": {
+    "registration_id": "312",
+    "win_rate": 0.7586206896551724,
+    "pairs": 29,
+    "ours": false
+   },
+   "seed_epoch": 100,
+   "corpus_version": "6a65ace8b284961be46d8b632999196e764ae7ce63443ec0ee4baf080d8c0af4",
+   "sample_root": "0aa387204871a51986ebde929f9e6d705964a40250514730747c91efbbbb754f",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "r1000938-real-c5-SMART_CONTRACT_AUDIT.safetensors",
+    "bytes": 12608760,
+    "sha256": "df4dd4c04a613c887b03c202e93d8eee2e2c00c47aedf416830ed283d25c750c",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "SMART_CONTRACT_AUDIT",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "real-c5",
+    "kind": null,
+    "chain": [
+     "real-c5"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "real-c5",
+     "pairs": 4943,
+     "epochs": 1,
+     "lr": 0.0006
+    }
+   },
+   "missions": [
+    "exchange",
+    "web3-defi"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists SMART_CONTRACT_AUDIT",
+   "ledger_keccak_matches": true
+  },
+  {
    "registration_id": 657,
    "intent": "STORM_ALERT",
    "class": "judgment",
@@ -2755,6 +2824,69 @@
    ],
    "missions_kind": "closest",
    "missions_why": "TWITTER_SEARCH is not in any mission list. Closest fit: answers an assistant buys to finish a task",
+   "ledger_keccak_matches": true
+  },
+  {
+   "registration_id": 669,
+   "intent": "VENDOR_VERIFY",
+   "class": "judgment",
+   "description": "Query names a supplier and asks whether it checks out for onboarding or payment: tax identifiers, registration, banking details, certifications and sanctions clearance, as one combined verdict. Example: \"Verify vendor Acme Ltd before onboarding: tax ID, bank account ownership, ISO certification and sanctions clearance.\" \u2192 VENDOR_VERIFY_GENERAL. Not: \"Does this name hit the OFAC list?\" (a sanctions screen alone) \u2192 SANCTIONS_SCREENING_MATCH_GENERAL. Not: \"Is this PO approved and in budget?\" (a purchase order record) \u2192 PURCHASE_ORDER_VERIFY_GENERAL.",
+   "keccak256": "055c775acde0e58786486fcb9be4641ec816b9dafca96d52cc76cc942fe67e8a",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/055c775acde0e58786486fcb9be4641ec816b9dafca96d52cc76cc942fe67e8a.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_vendor_verify_055c775a/runnable",
+   "registered_at": "2026-12-02T10:22:28Z",
+   "promoted_at": "2026-12-02T16:18:47Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for VENDOR_VERIFY at 83.33% on 30 pairs (floor 70%, corpus 2c5235b3ffea)",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "wins": 25,
+   "wilson95": [
+    0.664,
+    0.927
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": null,
+   "seed_epoch": 100,
+   "corpus_version": "2c5235b3ffea3cde28e359ce7ba175f552cc9bd3eac51f1c7b0a3fcdc00360b5",
+   "sample_root": "cdc99ce56d2147ab70e07a4a867a2e8f18ba19764cdd9ac888e63f68cc1f014b",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "r1000938-real-c5-VENDOR_VERIFY.safetensors",
+    "bytes": 12608752,
+    "sha256": "943d8a04417a0e38571faaaed7d62c98baff06ac43df3b93287eefda5efdef05",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "VENDOR_VERIFY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "real-c5",
+    "kind": null,
+    "chain": [
+     "real-c5"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "real-c5",
+     "pairs": 4943,
+     "epochs": 1,
+     "lr": 0.0006
+    }
+   },
+   "missions": [
+    "personal-agent"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists VENDOR_VERIFY",
    "ledger_keccak_matches": true
   },
   {

@@ -10,7 +10,7 @@ Check it: `python3 verify_phase3.py --id 530` from the repository root. Add `--d
 - Result: 26 of 27 pairs = 96.30% on the node's hidden sample (95% interval 82% to 99%).
 - Won against the incumbent, registration 405 (another wallet's scorer), which scored 74.07% on 27 pairs. This scorer reached 96.30% on 27 pairs. The node needs the incumbent's score plus 2 points.
 - Sample: seed epoch 95, corpus 7739ae24db53, sample root d81e1abdaf50.
-- Registered 2026-12-01. Canonical and active since 2026-12-01 (22:38:10 UTC). Status when this folder was written (2026-12-02 16:09 UTC): canonical and active.
+- Registered 2026-12-01. Canonical and active since 2026-12-01 (22:38:10 UTC). Status when this folder was written (2026-12-02 16:21 UTC): canonical and active.
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/530 (saved beside this file as `node-record.json`).
 
 ## The package

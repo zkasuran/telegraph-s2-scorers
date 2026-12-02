@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-02 16:09 UTC",
- "canonical_total": 60,
+ "generated_at": "2026-12-02 16:21 UTC",
+ "canonical_total": 61,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 45,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 47,
   "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 8,
-  "0xcd0a2370f2dc12c1802707b7d9ab3fec891e3c02": 2,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 2,
   "0xf18d716faca2b6bf2546e1a9086fe09089bb2628": 1,
+  "0xcd0a2370f2dc12c1802707b7d9ab3fec891e3c02": 1,
   "0x71ca4df7a1931609c9060058b899ffdf79f384d0": 1,
   "0xc82e3a196d25841eab45fff5ce2a64f5d986370d": 1
  },
@@ -382,12 +382,12 @@
   },
   {
    "family": "SMART_CONTRACT_AUDIT",
-   "registration_id": 312,
-   "author": "0xcd0a2370f2dc12c1802707b7d9ab3fec891e3c02",
-   "wasm_hash": "7a6eb73d241b814386e77762741ad69d315b649393f5ba7cac60037f4bb20853",
-   "win_rate": 0.7931034482758621,
+   "registration_id": 668,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "8217696fc3d6b007388a3881359d3516c409745a975dfe13d71851799d87a69e",
+   "win_rate": 1,
    "pairs": 29,
-   "updated_at": "2026-11-29T19:07:43Z"
+   "updated_at": "2026-12-02T16:16:06Z"
   },
   {
    "family": "SSL_VERIFICATION",
@@ -505,6 +505,15 @@
    "win_rate": 0.9629629629629629,
    "pairs": 27,
    "updated_at": "2026-12-01T05:21:17Z"
+  },
+  {
+   "family": "VENDOR_VERIFY",
+   "registration_id": 669,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "055c775acde0e58786486fcb9be4641ec816b9dafca96d52cc76cc942fe67e8a",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "updated_at": "2026-12-02T16:18:47Z"
   },
   {
    "family": "VESSEL_TELEMETRY_VERIFY",

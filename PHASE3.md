@@ -1,12 +1,12 @@
 # Phase 3: the scorers this wallet holds now
 
-Written 2026-12-02 16:09 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
+Written 2026-12-02 16:21 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
 This page is phase 3: the scorers held on the new foundation model today.
 
 ## The result in three lines
 
-- This wallet holds **45 of the 60 canonical scorers** on the node. The next wallet holds 8. Counted from the node's own list at the time above.
-- Every one of the 45 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
+- This wallet holds **47 of the 61 canonical scorers** on the node. The next wallet holds 8. Counted from the node's own list at the time above.
+- Every one of the 47 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
 - 2 of them were fitted on rows we uploaded ourselves, a breach of our own rule found on 2 December. [INTEGRITY.md](phase3/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
@@ -21,7 +21,7 @@ python3 verify_phase3.py --dominance     # canonical scorers per wallet, from th
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 45 scorers
+## The 47 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [SENTIMENT_ANALYSIS](phase3/scorers/SENTIMENT_ANALYSIS-409) | 409 | 28 of 30 = 93.33% | incumbent 346 at 90.00% (other wallet) | sent-g4b | 0 |
 | [SHIPMENT_DELAY_RISK](phase3/scorers/SHIPMENT_DELAY_RISK-472) | 472 | 21 of 21 = 100.00% | first Canonical | real-v2 | 0 |
 | [SLA_COMPLIANCE](phase3/scorers/SLA_COMPLIANCE-616) | 616 | 25 of 30 = 83.33% | first Canonical | real-v8 | 0 |
+| [SMART_CONTRACT_AUDIT](phase3/scorers/SMART_CONTRACT_AUDIT-668) | 668 | 29 of 29 = 100.00% | incumbent 312 at 75.86% (other wallet) | real-c5 | 0 |
 | [STORM_ALERT](phase3/scorers/STORM_ALERT-657) | 657 | 24 of 30 = 80.00% | incumbent 607 at 70.00% (other wallet) | real-c5 | 0 |
 | [TASK_EXECUTION_QUALITY](phase3/scorers/TASK_EXECUTION_QUALITY-397) | 397 | 28 of 30 = 93.33% | first Canonical | real-v1 | 0 |
 | [TEXT_CLASSIFICATION](phase3/scorers/TEXT_CLASSIFICATION-417) | 417 | 19 of 23 = 82.61% | first Canonical | gen-v1 | 0 |
@@ -66,6 +67,7 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [TOKEN_TOTAL_SUPPLY_VERIFY](phase3/scorers/TOKEN_TOTAL_SUPPLY_VERIFY-590) | 590 | 24 of 29 = 82.76% | first Canonical | real-v6 | 0 |
 | [TRANSACTION_RISK](phase3/scorers/TRANSACTION_RISK-423) | 423 | 18 of 20 = 90.00% | incumbent 421 at 75.00% (ours) | real-v1 | 0 |
 | [TWITTER_SEARCH](phase3/scorers/TWITTER_SEARCH-490) | 490 | 19 of 25 = 76.00% | first Canonical | real-v3 | 8 |
+| [VENDOR_VERIFY](phase3/scorers/VENDOR_VERIFY-669) | 669 | 25 of 30 = 83.33% | first Canonical | real-c5 | 0 |
 | [VESSEL_TELEMETRY_VERIFY](phase3/scorers/VESSEL_TELEMETRY_VERIFY-488) | 488 | 14 of 17 = 82.35% | first Canonical | real-v3 | 0 |
 | [WALLET_BALANCE_CHECK](phase3/scorers/WALLET_BALANCE_CHECK-642) | 642 | 21 of 25 = 84.00% | first Canonical | real-v8 | 0 |
 | [WASH_TRADING_DETECTION](phase3/scorers/WASH_TRADING_DETECTION-596) | 596 | 30 of 30 = 100.00% | first Canonical | real-v6 | 0 |
