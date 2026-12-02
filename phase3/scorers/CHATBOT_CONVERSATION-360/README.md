@@ -10,7 +10,7 @@ Check it: `python3 verify_phase3.py --id 360` from the repository root. Add `--d
 - Result: 20 of 24 pairs = 83.33% on the node's hidden sample (95% interval 64% to 93%).
 - No incumbent existed for this Intent, so this is new coverage: the first Canonical. The baseline is the node's floor of 70%. This result is 13.3 points above it.
 - Sample: seed epoch 91, corpus f7ac5233e5dc, sample root 8d05013e029c.
-- Registered 2026-12-01. Canonical and active since 2026-12-01 (05:36:43 UTC). Status when this folder was written (2026-12-02 16:05 UTC): canonical and active.
+- Registered 2026-12-01. Canonical and active since 2026-12-01 (05:36:43 UTC). Status when this folder was written (2026-12-02 16:09 UTC): canonical and active.
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/360 (saved beside this file as `node-record.json`).
 
 ## The package
