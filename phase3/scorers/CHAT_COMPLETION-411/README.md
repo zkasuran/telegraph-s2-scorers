@@ -10,7 +10,7 @@ Check it: `python3 verify_phase3.py --id 411` from the repository root. Add `--d
 - Result: 22 of 23 pairs = 95.65% on the node's hidden sample (95% interval 79% to 99%).
 - No incumbent existed for this Intent, so this is new coverage: the first Canonical. The baseline is the node's floor of 70%. This result is 25.7 points above it.
 - Sample: seed epoch 92, corpus 71ca5c47dd0f, sample root 10a116cd3f71.
-- Registered 2026-12-01. Canonical and active since 2026-12-01 (08:26:13 UTC). Status when this folder was written (2026-12-02 17:20 UTC): canonical and active.
+- Registered 2026-12-01. Canonical and active since 2026-12-01 (08:26:13 UTC). Status when this folder was written (2026-12-02 17:38 UTC): canonical and active.
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/411 (saved beside this file as `node-record.json`).
 
 ## The package
