@@ -1,4 +1,4 @@
-python3 verify_phase3.py   (run 2026-12-02 16:02 UTC, exit code 0)
+python3 verify_phase3.py   (run 2026-12-02 16:05 UTC, exit code 0)
 
 #597 ACADEMIC_SEARCH
   ok    author is 0x8b22...5287
@@ -184,14 +184,14 @@ python3 verify_phase3.py   (run 2026-12-02 16:02 UTC, exit code 0)
   ok    node result is 20 of 25 pairs (80.00%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
-#413 NEWS_SEARCH
+#667 NEWS_SEARCH
   ok    author is 0x8b22...5287
   ok    intent is NEWS_SEARCH
-  ok    registered package hash is 3f7df081948f...
-  ok    node decision is first_canonical
-  ok    node result is 22 of 29 pairs (75.86%)
+  ok    registered package hash is eafec83480d1...
+  ok    node decision is won
+  ok    node result is 24 of 30 pairs (80.00%)
   ok    node reason starts with 'promoted:'
-  note  no longer canonical today: stage replaced, status superseded (it was canonical when the manifest was written)
+  ok    still canonical and active today
 #601 PLAGIARISM_DETECTION
   ok    author is 0x8b22...5287
   ok    intent is PLAGIARISM_DETECTION
@@ -361,4 +361,4 @@ python3 verify_phase3.py   (run 2026-12-02 16:02 UTC, exit code 0)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
 
-all checks passed (1 note(s))
+all checks passed

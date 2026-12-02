@@ -1,0 +1,45 @@
+{
+ "wasm": {
+  "registration_id": 667,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "NEWS_SEARCH",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/eafec83480d193a9f133376a4552ee8c0bffb122a1cc8ac7f4e0ddc723ac59f7.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_news_search_eafec834/runnable",
+  "wasm_hash": "eafec83480d193a9f133376a4552ee8c0bffb122a1cc8ac7f4e0ddc723ac59f7",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.8,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for NEWS_SEARCH at 80.00% vs incumbent 413 at 73.33% (margin 2.00 points, 30 pairs, corpus a61ebc347bae)",
+   "corpus_version": "a61ebc347bae2398f056e5aafe4b665d04a1b66074b24aa2a5bb4d5e88365ced",
+   "sample_root": "03863df2a0ba01b840de49819fba6b6bea3951723c7a9d8556233a26dcfc2ce7",
+   "seed": {
+    "epoch_id": 100,
+    "block_hash": "3f774ce7830ca91a33e20423f0423829995aa776ae103b45525109e9cfec423a",
+    "intent_id": "NEWS_SEARCH",
+    "corpus_version": "a61ebc347bae2398f056e5aafe4b665d04a1b66074b24aa2a5bb4d5e88365ced",
+    "seed": "af5a0f5f5275340ab2bdbe5d45eec2441428e572d952a8e78322b116416fba83"
+   },
+   "candidate_win_rate": 0.8,
+   "candidate_pairs": 30,
+   "incumbent_registration_id": "413",
+   "incumbent_win_rate": 0.7333333333333333,
+   "incumbent_pairs": 30,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "d1d49343785f04873bf4505480e9b4e2f1869c22497231500d13459fb3899856"
+  },
+  "registered_at": "2026-12-02T10:16:03Z",
+  "updated_at": "2026-12-02T16:03:31Z"
+ }
+}

@@ -1,13 +1,13 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-02 16:02 UTC",
- "stamp": "20261202T160234Z",
+ "generated_at": "2026-12-02 16:05 UTC",
+ "stamp": "20261202T160559Z",
  "snapshot": {
   "champions_total": 60,
   "ours": 45,
   "next": 8,
-  "file": "phase3/evidence/champions-20261202T160234Z.json"
+  "file": "phase3/evidence/champions-20261202T160559Z.json"
  },
  "also_in_main_packet": [
   326
@@ -1543,36 +1543,41 @@
    "ledger_keccak_matches": true
   },
   {
-   "registration_id": 413,
+   "registration_id": 667,
    "intent": "NEWS_SEARCH",
    "class": "judgment",
    "description": "Query asks for news articles or coverage matching a topic, entity or time period. Prefer NEWS_HEADLINES_GENERAL when the user wants a headline list rather than article results. Example: \"Find recent articles covering the merger between company X and company Y.\" \u2192 NEWS_SEARCH_GENERAL. Not: \"Just give me the top headlines about company X.\" (wants a headline list, not article coverage) \u2192 NEWS_HEADLINES_GENERAL.",
-   "keccak256": "3f7df081948f8d650bc03af86a5d9c1bdf3a8096579f44d8b038ade3a6988473",
-   "wasm_url": "https://tga1.zkasuran.dev/_pkg/3f7df081948f8d650bc03af86a5d9c1bdf3a8096579f44d8b038ade3a6988473.safetensors",
-   "runnable_url": "https://tga1.zkasuran.dev/_s2o_news_search_3f7df081/runnable",
-   "registered_at": "2026-12-01T06:00:19Z",
-   "promoted_at": "2026-12-01T08:29:01Z",
-   "decision": "first_canonical",
-   "reason": "promoted: first Canonical for NEWS_SEARCH at 75.86% on 29 pairs (floor 70%, corpus e160c4582a4d)",
-   "win_rate": 0.7586206896551724,
-   "pairs": 29,
-   "wins": 22,
+   "keccak256": "eafec83480d193a9f133376a4552ee8c0bffb122a1cc8ac7f4e0ddc723ac59f7",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/eafec83480d193a9f133376a4552ee8c0bffb122a1cc8ac7f4e0ddc723ac59f7.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_news_search_eafec834/runnable",
+   "registered_at": "2026-12-02T10:16:03Z",
+   "promoted_at": "2026-12-02T16:03:31Z",
+   "decision": "won",
+   "reason": "promoted: won the competition for NEWS_SEARCH at 80.00% vs incumbent 413 at 73.33% (margin 2.00 points, 30 pairs, corpus a61ebc347bae)",
+   "win_rate": 0.8,
+   "pairs": 30,
+   "wins": 24,
    "wilson95": [
-    0.579,
-    0.878
+    0.627,
+    0.905
    ],
    "min_win_rate": 0.7,
    "replacement_margin": 0.02,
-   "incumbent": null,
-   "seed_epoch": 92,
-   "corpus_version": "e160c4582a4d941e59050bf3150fec4d43f01e73a169d74735f37f877d359622",
-   "sample_root": "6905b0d260a5838063624d2c92bcecc7a70133a0744790be32813d0011624f54",
+   "incumbent": {
+    "registration_id": "413",
+    "win_rate": 0.7333333333333333,
+    "pairs": 30,
+    "ours": true
+   },
+   "seed_epoch": 100,
+   "corpus_version": "a61ebc347bae2398f056e5aafe4b665d04a1b66074b24aa2a5bb4d5e88365ced",
+   "sample_root": "03863df2a0ba01b840de49819fba6b6bea3951723c7a9d8556233a26dcfc2ce7",
    "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
    "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
    "package": {
-    "file": "r1-NEWS_SEARCH.safetensors",
+    "file": "r1000938-real-c5-NEWS_SEARCH.safetensors",
     "bytes": 12608752,
-    "sha256": "25dd179616a021a14ba3c89e0347f0081a5b592fbc7ed9df3efdd757402d3458",
+    "sha256": "d6f9cbbee72ba1d1e592ca9601a5e005e8acaeb6eb6ca163fb90fb89b7fd52e7",
     "header": {
      "abi": "lora-v2",
      "rank": "16",
@@ -1585,17 +1590,17 @@
     }
    },
    "lineage": {
-    "adapter": "real-v1",
+    "adapter": "real-c5",
     "kind": null,
     "chain": [
-     "real-v1"
+     "real-c5"
     ],
     "taint_rows_this_family": 0,
     "run": {
-     "run": "real-v1",
-     "pairs": 1724,
+     "run": "real-c5",
+     "pairs": 4943,
      "epochs": 1,
-     "lr": 0.0008
+     "lr": 0.0006
     }
    },
    "missions": [

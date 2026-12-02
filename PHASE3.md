@@ -1,6 +1,6 @@
 # Phase 3: the scorers this wallet holds now
 
-Written 2026-12-02 16:02 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
+Written 2026-12-02 16:05 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
 This page is phase 3: the scorers held on the new foundation model today.
 
 ## The result in three lines
@@ -48,7 +48,7 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [MALWARE_DETECTION](phase3/scorers/MALWARE_DETECTION-503) | 503 | 22 of 23 = 95.65% | first Canonical | real-v4 | 0 |
 | [MEDIA_FORENSIC_VERIFY](phase3/scorers/MEDIA_FORENSIC_VERIFY-504) | 504 | 20 of 25 = 80.00% | first Canonical | real-v4 | 0 |
 | [NEWS_HEADLINES](phase3/scorers/NEWS_HEADLINES-483) | 483 | 20 of 25 = 80.00% | first Canonical | real-v3 | 0 |
-| [NEWS_SEARCH](phase3/scorers/NEWS_SEARCH-413) | 413 | 22 of 29 = 75.86% | first Canonical | real-v1 | 0 |
+| [NEWS_SEARCH](phase3/scorers/NEWS_SEARCH-667) | 667 | 24 of 30 = 80.00% | incumbent 413 at 73.33% (ours) | real-c5 | 0 |
 | [PLAGIARISM_DETECTION](phase3/scorers/PLAGIARISM_DETECTION-601) | 601 | 19 of 25 = 76.00% | first Canonical | real-v7 | 0 |
 | [PRODUCT_AUTHENTICITY](phase3/scorers/PRODUCT_AUTHENTICITY-663) | 663 | 28 of 30 = 93.33% | incumbent 351 at 86.67% (other wallet) | real-c5 | 0 |
 | [QUESTION_ANSWERING](phase3/scorers/QUESTION_ANSWERING-445) | 445 | 27 of 30 = 90.00% | first Canonical | real-v1 | 0 |

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 16:02 UTC",
+ "generated_at": "2026-12-02 16:05 UTC",
  "canonical_total": 60,
  "by_wallet": {
   "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 45,
@@ -292,12 +292,12 @@
   },
   {
    "family": "NEWS_SEARCH",
-   "registration_id": 413,
+   "registration_id": 667,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
-   "wasm_hash": "3f7df081948f8d650bc03af86a5d9c1bdf3a8096579f44d8b038ade3a6988473",
-   "win_rate": 0.7586206896551724,
-   "pairs": 29,
-   "updated_at": "2026-12-01T08:29:01Z"
+   "wasm_hash": "eafec83480d193a9f133376a4552ee8c0bffb122a1cc8ac7f4e0ddc723ac59f7",
+   "win_rate": 0.8,
+   "pairs": 30,
+   "updated_at": "2026-12-02T16:03:31Z"
   },
   {
    "family": "PLAGIARISM_DETECTION",
