@@ -1,13 +1,13 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-03 03:41 UTC",
- "stamp": "20261203T034128Z",
+ "generated_at": "2026-12-03 10:24 UTC",
+ "stamp": "20261203T102435Z",
  "snapshot": {
-  "champions_total": 66,
-  "ours": 53,
+  "champions_total": 70,
+  "ours": 57,
   "next": 8,
-  "file": "phase3/evidence/champions-20261203T034128Z.json"
+  "file": "phase3/evidence/champions-20261203T102435Z.json"
  },
  "also_in_main_packet": [
   326
@@ -731,6 +731,74 @@
    "ledger_keccak_matches": true
   },
   {
+   "registration_id": 760,
+   "intent": "DNS_RECORD_LOOKUP",
+   "class": "judgment",
+   "description": "Resolves and validates authoritative DNS records (A, AAAA, CNAME, MX, TXT) across global resolvers.",
+   "keccak256": "e10c65dbab85f18404c3abdb9617b2aaa7ef5908dd76fdb69c9874c1f01f3b3f",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/e10c65dbab85f18404c3abdb9617b2aaa7ef5908dd76fdb69c9874c1f01f3b3f.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_dns_record_lookup_e10c65db/runnable",
+   "registered_at": "2026-12-03T03:58:27Z",
+   "promoted_at": "2026-12-03T08:18:00Z",
+   "decision": "won",
+   "reason": "promoted: won the competition for DNS_RECORD_LOOKUP at 82.76% vs incumbent 753 at 75.86% (margin 2.00 points, 29 pairs, corpus 0431a25e2f43)",
+   "win_rate": 0.8275862068965517,
+   "pairs": 29,
+   "wins": 24,
+   "wilson95": [
+    0.655,
+    0.924
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": {
+    "registration_id": "753",
+    "win_rate": 0.7586206896551724,
+    "pairs": 29,
+    "ours": true
+   },
+   "seed_epoch": 106,
+   "corpus_version": "0431a25e2f43ca5725f34221087a0bb70b1b223965a2d2e838d529a97680edd5",
+   "sample_root": "bb4e569b8b0f6052f2ba62bf2bc6000ed5f70d741965947c783a5a71a623fe2c",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "r1000830-real-c3-DNS_RECORD_LOOKUP.safetensors",
+    "bytes": 12608752,
+    "sha256": "db3169168a8498fc27891a788aba62a2c30801d98a32015024b98bb8485792ea",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "DNS_RECORD_LOOKUP",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "real-c3",
+    "kind": null,
+    "chain": [
+     "real-c3"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "real-c3",
+     "pairs": 4547,
+     "epochs": 1,
+     "lr": 0.0006
+    }
+   },
+   "missions": [
+    "model-economy"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "DNS_RECORD_LOOKUP is not in any mission list. Closest fit: supply-chain and code checks priced per request",
+   "ledger_keccak_matches": true
+  },
+  {
    "registration_id": 656,
    "intent": "DOCUMENT_AUTHENTICITY",
    "class": "judgment",
@@ -864,36 +932,41 @@
    "ledger_keccak_matches": true
   },
   {
-   "registration_id": 534,
+   "registration_id": 765,
    "intent": "EVENT_OUTCOME_RESOLUTION",
    "class": "judgment",
    "description": "Query names a specific real-world event with a settled or settleable outcome (an election, a fixture, a flight, a contract condition) and asks what the outcome actually was, for a prediction market or conditional contract to resolve against. Requires a named, checkable event. Example: \"Did flight UA328 on 2026-03-11 land before 18:00 local? Resolve this market.\" \u2192 EVENT_OUTCOME_RESOLUTION_GENERAL. Not: \"Who do you think will win the election?\" (asks for a prediction, not the resolution of a determinable event) \u2192 CHAT_COMPLETION_GENERAL. Not: \"Who won the Lakers vs Celtics game last night?\" (a plain sports result with no market to settle) \u2192 GAME_RESULT_GENERAL.",
-   "keccak256": "6759fdf56b3a286c2b60859aeceb48a4dbc494f381a47bb2731b903cfb98744c",
-   "wasm_url": "https://tga1.zkasuran.dev/_pkg/6759fdf56b3a286c2b60859aeceb48a4dbc494f381a47bb2731b903cfb98744c.safetensors",
-   "runnable_url": "https://tga1.zkasuran.dev/_s2o_event_outcome_resolution_6759fdf5/runnable",
-   "registered_at": "2026-12-01T18:09:40Z",
-   "promoted_at": "2026-12-01T23:00:29Z",
-   "decision": "first_canonical",
-   "reason": "promoted: first Canonical for EVENT_OUTCOME_RESOLUTION at 80.00% on 30 pairs (floor 70%, corpus b8124db4b27e)",
-   "win_rate": 0.8,
+   "keccak256": "d4648d39d6f09d00089b7688cd9bc64abf3248443e3ff12dff003c81f78ef4aa",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/d4648d39d6f09d00089b7688cd9bc64abf3248443e3ff12dff003c81f78ef4aa.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_event_outcome_resolution_d4648d39/runnable",
+   "registered_at": "2026-12-03T04:11:15Z",
+   "promoted_at": "2026-12-03T10:09:04Z",
+   "decision": "won",
+   "reason": "promoted: won the competition for EVENT_OUTCOME_RESOLUTION at 73.33% vs incumbent 534 at 53.33% (margin 2.00 points, 30 pairs, corpus b8124db4b27e)",
+   "win_rate": 0.7333333333333333,
    "pairs": 30,
-   "wins": 24,
+   "wins": 22,
    "wilson95": [
-    0.627,
-    0.905
+    0.556,
+    0.858
    ],
    "min_win_rate": 0.7,
    "replacement_margin": 0.02,
-   "incumbent": null,
-   "seed_epoch": 96,
+   "incumbent": {
+    "registration_id": "534",
+    "win_rate": 0.5333333333333333,
+    "pairs": 30,
+    "ours": true
+   },
+   "seed_epoch": 106,
    "corpus_version": "b8124db4b27ebb038a7263d24fd86d92fa8688026e569e7b44e53e4d9041fe89",
-   "sample_root": "d927fc87c6c07f459810e7159818aba305a3b49d4441363bb662fa4a2e985333",
+   "sample_root": "bbc268e4434d83dd40b5d56a9cf7d360d0b1535d6b39e225dde4eed3a2d0e3f4",
    "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
    "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
    "package": {
-    "file": "f4-real-v4b-EVENT_OUTCOME_RESOLUTION.safetensors",
+    "file": "r1060401-real-c6-EVENT_OUTCOME_RESOLUTION.safetensors",
     "bytes": 12608760,
-    "sha256": "8379887d073b1b4a5a7612480c70aea05cf76fb76fc37f77cd6a142b6fc64d5c",
+    "sha256": "861efa64dfa5a6fdf16696bc6c5d2aa7082eef512f3c90663b4b0d14db0f3a77",
     "header": {
      "abi": "lora-v2",
      "rank": "16",
@@ -906,20 +979,16 @@
     }
    },
    "lineage": {
-    "adapter": "real-v4b",
+    "adapter": "real-c6",
     "kind": null,
     "chain": [
-     "real-v4b",
-     "real-v4",
-     "real-v3",
-     "real-v2",
-     "real-v1"
+     "real-c6"
     ],
-    "taint_rows_this_family": 1,
+    "taint_rows_this_family": 0,
     "run": {
-     "run": "real-v4b",
-     "pairs": 2246,
-     "epochs": 2,
+     "run": "real-c6",
+     "pairs": 2400,
+     "epochs": 1,
      "lr": 0.0006
     }
    },
@@ -1542,6 +1611,64 @@
    "ledger_keccak_matches": true
   },
   {
+   "registration_id": 747,
+   "intent": "MACRO_ECONOMIC_INDICATOR",
+   "class": "judgment",
+   "description": "Query names a published macroeconomic statistic for a country or region - policy rate, CPI, unemployment, GDP - and asks for its released value or latest print. Example: \"What was the latest US CPI year-over-year print, and what is the current federal funds target range?\" \u2192 MACRO_ECONOMIC_INDICATOR_GENERAL. Not: \"What is EUR/USD right now?\" (a live market rate) \u2192 one of FX_NOW_EUR, FX_NOW_CAD, FX_NOW_SEK. Not: \"What is Apple's revenue growth this quarter?\" (company fundamentals) \u2192 FINANCIAL_DATA_GENERAL.",
+   "keccak256": "3c54eeb306a426ff967a7de62b9e96a8f59426b4a232cc2a9ff1c8d2ca5304c9",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/3c54eeb306a426ff967a7de62b9e96a8f59426b4a232cc2a9ff1c8d2ca5304c9.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_macro_economic_indicator_3c54eeb3/runnable",
+   "registered_at": "2026-12-03T03:52:03Z",
+   "promoted_at": "2026-12-03T07:39:16Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for MACRO_ECONOMIC_INDICATOR at 71.43% on 28 pairs (floor 70%, corpus ec58978e846e)",
+   "win_rate": 0.7142857142857143,
+   "pairs": 28,
+   "wins": 20,
+   "wilson95": [
+    0.529,
+    0.847
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": null,
+   "seed_epoch": 106,
+   "corpus_version": "ec58978e846e23943406d031533ee5ba51a4893e05d9ee5fad8da7ecef93c911",
+   "sample_root": "0e3dbfddb8b098c6d1cc6ca39b14036a91a738aac0e06c931d50c4fe44b56976",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": null,
+    "bytes": null,
+    "sha256": null,
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "MACRO_ECONOMIC_INDICATOR",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "asset-management",
+    "commodities",
+    "conflict-intelligence"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists MACRO_ECONOMIC_INDICATOR",
+   "ledger_keccak_matches": null
+  },
+  {
    "registration_id": 503,
    "intent": "MALWARE_DETECTION",
    "class": "hybrid",
@@ -1868,6 +1995,71 @@
    ],
    "missions_kind": "closest",
    "missions_why": "NEWS_SEARCH is not in any mission list. Closest fit: answers an assistant buys to finish a task",
+   "ledger_keccak_matches": true
+  },
+  {
+   "registration_id": 759,
+   "intent": "ONCHAIN_METRIC_VERIFY",
+   "class": "judgment",
+   "description": "Query asks for one address's native-coin balance (ETH, POL) or its transaction count (nonce) at a stated block on ethereum, polygon or arbitrum. The block number is what distinguishes it. Example: \"What was the ETH balance of 0xd8dA...6045 at block 23000000 on ethereum?\" \u2192 ONCHAIN_METRIC_VERIFY_GENERAL. Not: \"What was the status of transaction 0xabc...?\" (a transaction lookup) \u2192 ONCHAIN_TX_LOOKUP_GENERAL. Not: \"What is the balance of vitalik.eth?\" or \"How much USDC does 0xabc... hold?\" (a current or token balance, no block) \u2192 WALLET_BALANCE_CHECK_GENERAL.",
+   "keccak256": "70f6c7c6349cdea049b534afc5a99750f95c814c4cd2f65835de335bd0de8774",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/70f6c7c6349cdea049b534afc5a99750f95c814c4cd2f65835de335bd0de8774.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_onchain_metric_verify_70f6c7c6/runnable",
+   "registered_at": "2026-12-03T03:58:27Z",
+   "promoted_at": "2026-12-03T08:16:56Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for ONCHAIN_METRIC_VERIFY at 76.00% on 25 pairs (floor 70%, corpus e8c97ba5e577)",
+   "win_rate": 0.76,
+   "pairs": 25,
+   "wins": 19,
+   "wilson95": [
+    0.566,
+    0.885
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": null,
+   "seed_epoch": 106,
+   "corpus_version": "e8c97ba5e577032b6b6a6b0b60a07765c1f0869a8d5ee3b86fe734fbd9ef485c",
+   "sample_root": "fc3329d0fed1c7afa00935fbec3f23ef1e3c792f0944c7931109da3a8cdbea4f",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "r1052327-real-c3-ONCHAIN_METRIC_VERIFY.safetensors",
+    "bytes": 12608760,
+    "sha256": "cd6b727a30cad24fae578ad8d9406c6636d9da2f28217d9857138423edaffc8f",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "ONCHAIN_METRIC_VERIFY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "real-c3",
+    "kind": null,
+    "chain": [
+     "real-c3"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "real-c3",
+     "pairs": 4547,
+     "epochs": 1,
+     "lr": 0.0006
+    }
+   },
+   "missions": [
+    "asset-management",
+    "exchange",
+    "stablecoin"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists ONCHAIN_METRIC_VERIFY",
    "ledger_keccak_matches": true
   },
   {
@@ -3085,6 +3277,69 @@
    "ledger_keccak_matches": true
   },
   {
+   "registration_id": 755,
+   "intent": "TVL_LOOKUP",
+   "class": "judgment",
+   "description": "Query names a specific DeFi protocol, pool or chain and asks for the total value locked in it. Distinct from a token's market capitalisation. Example: \"For the token at contract 0x8335...913 on base, how deep is its own trading liquidity in DEX pools (e.g. Uniswap)? Give this token's pool liquidity in USD.\" \u2192 TVL_LOOKUP_GENERAL. Not: a question asking how many addresses hold a token \u2192 TOKEN_HOLDER_COUNT_GENERAL.",
+   "keccak256": "3d000c7711e83c423975d472cb3c569fd45b3989d3563f6bece8afe43cfae574",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/3d000c7711e83c423975d472cb3c569fd45b3989d3563f6bece8afe43cfae574.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_tvl_lookup_3d000c77/runnable",
+   "registered_at": "2026-12-03T03:58:27Z",
+   "promoted_at": "2026-12-03T08:07:35Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for TVL_LOOKUP at 80.00% on 20 pairs (floor 70%, corpus 306e777f0fd9)",
+   "win_rate": 0.8,
+   "pairs": 20,
+   "wins": 16,
+   "wilson95": [
+    0.584,
+    0.919
+   ],
+   "min_win_rate": 0.7,
+   "replacement_margin": 0.02,
+   "incumbent": null,
+   "seed_epoch": 106,
+   "corpus_version": "306e777f0fd90d1b82f268cf1c52117a414a55e7c5fcf231d7ed578cc61a2345",
+   "sample_root": "f0c761dd03fb6b6f30cad5c292f1d39f8f659f75c609b85012e0c58a5fb4594b",
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "r1011124-real-c4-TVL_LOOKUP.safetensors",
+    "bytes": 12608752,
+    "sha256": "0edf6660416a7ba6133f75b1682fd72a693221a24c1490b5289934b87211838c",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "16",
+     "alpha": "32.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "TVL_LOOKUP",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "real-c4",
+    "kind": null,
+    "chain": [
+     "real-c4"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "real-c4",
+     "pairs": 4701,
+     "epochs": 1,
+     "lr": 0.0006
+    }
+   },
+   "missions": [
+    "web3-defi"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "TVL_LOOKUP is not in any mission list. Closest fit: on-chain data and execution for traders and agents",
+   "ledger_keccak_matches": true
+  },
+  {
    "registration_id": 490,
    "intent": "TWITTER_SEARCH",
    "class": "judgment",
@@ -3150,17 +3405,17 @@
    "ledger_keccak_matches": true
   },
   {
-   "registration_id": 669,
+   "registration_id": 734,
    "intent": "VENDOR_VERIFY",
    "class": "judgment",
    "description": "Query names a supplier and asks whether it checks out for onboarding or payment: tax identifiers, registration, banking details, certifications and sanctions clearance, as one combined verdict. Example: \"Verify vendor Acme Ltd before onboarding: tax ID, bank account ownership, ISO certification and sanctions clearance.\" \u2192 VENDOR_VERIFY_GENERAL. Not: \"Does this name hit the OFAC list?\" (a sanctions screen alone) \u2192 SANCTIONS_SCREENING_MATCH_GENERAL. Not: \"Is this PO approved and in budget?\" (a purchase order record) \u2192 PURCHASE_ORDER_VERIFY_GENERAL.",
-   "keccak256": "055c775acde0e58786486fcb9be4641ec816b9dafca96d52cc76cc942fe67e8a",
-   "wasm_url": "https://tga1.zkasuran.dev/_pkg/055c775acde0e58786486fcb9be4641ec816b9dafca96d52cc76cc942fe67e8a.safetensors",
-   "runnable_url": "https://tga1.zkasuran.dev/_s2o_vendor_verify_055c775a/runnable",
-   "registered_at": "2026-12-02T10:22:28Z",
-   "promoted_at": "2026-12-02T16:18:47Z",
-   "decision": "first_canonical",
-   "reason": "promoted: first Canonical for VENDOR_VERIFY at 83.33% on 30 pairs (floor 70%, corpus 2c5235b3ffea)",
+   "keccak256": "8856da5a77abae0475ab3eabd21bc19633fdb181a7da5e025eaed1e764cec8bb",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/8856da5a77abae0475ab3eabd21bc19633fdb181a7da5e025eaed1e764cec8bb.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_vendor_verify_8856da5a/runnable",
+   "registered_at": "2026-12-03T02:48:03Z",
+   "promoted_at": "2026-12-03T07:16:01Z",
+   "decision": "won",
+   "reason": "promoted: won the competition for VENDOR_VERIFY at 83.33% vs incumbent 669 at 80.00% (margin 2.00 points, 30 pairs, corpus 2642db6d3098)",
    "win_rate": 0.8333333333333334,
    "pairs": 30,
    "wins": 25,
@@ -3170,16 +3425,21 @@
    ],
    "min_win_rate": 0.7,
    "replacement_margin": 0.02,
-   "incumbent": null,
-   "seed_epoch": 100,
-   "corpus_version": "2c5235b3ffea3cde28e359ce7ba175f552cc9bd3eac51f1c7b0a3fcdc00360b5",
-   "sample_root": "cdc99ce56d2147ab70e07a4a867a2e8f18ba19764cdd9ac888e63f68cc1f014b",
+   "incumbent": {
+    "registration_id": "669",
+    "win_rate": 0.8,
+    "pairs": 30,
+    "ours": true
+   },
+   "seed_epoch": 106,
+   "corpus_version": "2642db6d30985eb7f4a3ce810953635ba0480a2efdc9fd73a35126ec4316893a",
+   "sample_root": "ecdd441941fdc9444fc78897d3144f772bced24b931a9e097a55bffb17a1a248",
    "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
    "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
    "package": {
-    "file": "r1000938-real-c5-VENDOR_VERIFY.safetensors",
+    "file": "r1000830-real-c4-VENDOR_VERIFY.safetensors",
     "bytes": 12608752,
-    "sha256": "943d8a04417a0e38571faaaed7d62c98baff06ac43df3b93287eefda5efdef05",
+    "sha256": "0e94953584a9b3497e7440ae049f8dbc08656714b96b2135b6ec1ca287fa63a0",
     "header": {
      "abi": "lora-v2",
      "rank": "16",
@@ -3192,15 +3452,15 @@
     }
    },
    "lineage": {
-    "adapter": "real-c5",
+    "adapter": "real-c4",
     "kind": null,
     "chain": [
-     "real-c5"
+     "real-c4"
     ],
     "taint_rows_this_family": 0,
     "run": {
-     "run": "real-c5",
-     "pairs": 4943,
+     "run": "real-c4",
+     "pairs": 4701,
      "epochs": 1,
      "lr": 0.0006
     }

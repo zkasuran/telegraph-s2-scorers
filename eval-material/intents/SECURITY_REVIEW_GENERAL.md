@@ -1,6 +1,6 @@
 # SECURITY_REVIEW_GENERAL
 
-Numbers as of 2026-12-03 03:34 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-03 08:13 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@ Numbers as of 2026-12-03 03:34 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 632 |
 | Rejected | 44 |
 | Provenance | 676 attested (a source URL is recorded) |
-| Pool today | 1,379 eligible rows from 11 contributors, the node reports a minimum of 3 |
-| Active snapshot | 1,379 rows |
+| Pool today | 1,381 eligible rows from 12 contributors, the node reports a minimum of 3 |
+| Active snapshot | 1,381 rows |
 | Missions | [Exchange](../missions/exchange.md), [Model Economy](../missions/model-economy.md), [Web3 Native and DeFi](../missions/web3-defi.md) (listed by the official mission map) |
 | Anchor row of the submission item | `7ae1273e184a988032c0bf61a1fe82417146c5b100a519c814c1c8bf05494766` (eligible, uploaded 2026-11-12) |
 

@@ -2,20 +2,20 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/202
 
-Numbers as of 2026-12-03 03:34 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 9 listed by the official mission map and 7 matched by us as the closest fit. Together they hold 3,848 rows, 3,053 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-03 08:13 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 9 listed by the official mission map and 7 matched by us as the closest fit. Together they hold 3,848 rows, 3,057 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
 | Intent | Rows | Eligible | Waiting under a limit | Pool contributors |
 |---|---|---|---|---|
-| [SECURITY_REVIEW_GENERAL](../intents/SECURITY_REVIEW_GENERAL.md) | 676 | 632 | 0 | 11 |
-| [ONCHAIN_METRIC_VERIFY_GENERAL](../intents/ONCHAIN_METRIC_VERIFY_GENERAL.md) | 511 | 256 | 255 | 7 |
+| [SECURITY_REVIEW_GENERAL](../intents/SECURITY_REVIEW_GENERAL.md) | 676 | 632 | 0 | 12 |
+| [ONCHAIN_METRIC_VERIFY_GENERAL](../intents/ONCHAIN_METRIC_VERIFY_GENERAL.md) | 511 | 258 | 253 | 8 |
 | [CODE_PATCH_VERIFY_GENERAL](../intents/CODE_PATCH_VERIFY_GENERAL.md) | 329 | 215 | 114 | 4 |
-| [CRYPTO_TRANSFER_VERIFY_GENERAL](../intents/CRYPTO_TRANSFER_VERIFY_GENERAL.md) | 300 | 300 | 0 | 5 |
+| [CRYPTO_TRANSFER_VERIFY_GENERAL](../intents/CRYPTO_TRANSFER_VERIFY_GENERAL.md) | 300 | 300 | 0 | 6 |
 | [SMART_CONTRACT_AUDIT_GENERAL](../intents/SMART_CONTRACT_AUDIT_GENERAL.md) | 270 | 217 | 53 | 7 |
 | [WASH_TRADING_DETECTION_GENERAL](../intents/WASH_TRADING_DETECTION_GENERAL.md) | 240 | 240 | 0 | 10 |
 | [EVENT_OUTCOME_RESOLUTION_GENERAL](../intents/EVENT_OUTCOME_RESOLUTION_GENERAL.md) | 180 | 180 | 0 | 9 |
-| [VULNERABILITY_TRIAGE_GENERAL](../intents/VULNERABILITY_TRIAGE_GENERAL.md) | 180 | 180 | 0 | 13 |
+| [VULNERABILITY_TRIAGE_GENERAL](../intents/VULNERABILITY_TRIAGE_GENERAL.md) | 180 | 180 | 0 | 14 |
 | [LIQUIDITY_DEPTH_VERIFY_GENERAL](../intents/LIQUIDITY_DEPTH_VERIFY_GENERAL.md) | 19 | 19 | 0 | 10 |
 
 ## Intents we matched to this mission (closest fit)
@@ -23,7 +23,7 @@ Numbers as of 2026-12-03 03:34 UTC. 16 Intents with rows from wallet `0xDB6c...7
 | Intent | Rows | Eligible | Waiting under a limit | Pool contributors |
 |---|---|---|---|---|
 | [ONCHAIN_TX_LOOKUP_GENERAL](../intents/ONCHAIN_TX_LOOKUP_GENERAL.md) | 601 | 468 | 133 | 10 |
-| [OPTIMAL_EXECUTION_ROUTE_GENERAL](../intents/OPTIMAL_EXECUTION_ROUTE_GENERAL.md) | 353 | 161 | 192 | 8 |
+| [OPTIMAL_EXECUTION_ROUTE_GENERAL](../intents/OPTIMAL_EXECUTION_ROUTE_GENERAL.md) | 353 | 163 | 190 | 8 |
 | [GAME_RESULT_GENERAL](../intents/GAME_RESULT_GENERAL.md) | 181 | 181 | 0 | 3 |
 | [SPORTS_SCORE_GENERAL](../intents/SPORTS_SCORE_GENERAL.md) | 3 | 1 | 0 | 3 |
 | [TOKEN_HOLDER_COUNT_GENERAL](../intents/TOKEN_HOLDER_COUNT_GENERAL.md) | 2 | 0 | 0 | 4 |

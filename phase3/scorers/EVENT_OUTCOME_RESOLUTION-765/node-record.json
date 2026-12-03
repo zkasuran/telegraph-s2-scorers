@@ -1,0 +1,45 @@
+{
+ "wasm": {
+  "registration_id": 765,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "EVENT_OUTCOME_RESOLUTION",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/d4648d39d6f09d00089b7688cd9bc64abf3248443e3ff12dff003c81f78ef4aa.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_event_outcome_resolution_d4648d39/runnable",
+  "wasm_hash": "d4648d39d6f09d00089b7688cd9bc64abf3248443e3ff12dff003c81f78ef4aa",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.73333335,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for EVENT_OUTCOME_RESOLUTION at 73.33% vs incumbent 534 at 53.33% (margin 2.00 points, 30 pairs, corpus b8124db4b27e)",
+   "corpus_version": "b8124db4b27ebb038a7263d24fd86d92fa8688026e569e7b44e53e4d9041fe89",
+   "sample_root": "bbc268e4434d83dd40b5d56a9cf7d360d0b1535d6b39e225dde4eed3a2d0e3f4",
+   "seed": {
+    "epoch_id": 106,
+    "block_hash": "fbcfc0f50561cc303cf3449ff9da859509f9ba0ef602239dce18c985b52b772a",
+    "intent_id": "EVENT_OUTCOME_RESOLUTION",
+    "corpus_version": "b8124db4b27ebb038a7263d24fd86d92fa8688026e569e7b44e53e4d9041fe89",
+    "seed": "6584767cd7c807924c78a7fa3f627681230d6432c1f3e94b219c0be8f881e00e"
+   },
+   "candidate_win_rate": 0.7333333333333333,
+   "candidate_pairs": 30,
+   "incumbent_registration_id": "534",
+   "incumbent_win_rate": 0.5333333333333333,
+   "incumbent_pairs": 30,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "bce1452a69b01a8987fb3332509c498b99d7060f6c604878eb33becea3c072bb"
+  },
+  "registered_at": "2026-12-03T04:11:15Z",
+  "updated_at": "2026-12-03T10:09:04Z"
+ }
+}

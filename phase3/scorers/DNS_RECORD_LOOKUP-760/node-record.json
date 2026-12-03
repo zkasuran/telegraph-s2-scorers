@@ -1,0 +1,45 @@
+{
+ "wasm": {
+  "registration_id": 760,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "DNS_RECORD_LOOKUP",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/e10c65dbab85f18404c3abdb9617b2aaa7ef5908dd76fdb69c9874c1f01f3b3f.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_dns_record_lookup_e10c65db/runnable",
+  "wasm_hash": "e10c65dbab85f18404c3abdb9617b2aaa7ef5908dd76fdb69c9874c1f01f3b3f",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.82758623,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for DNS_RECORD_LOOKUP at 82.76% vs incumbent 753 at 75.86% (margin 2.00 points, 29 pairs, corpus 0431a25e2f43)",
+   "corpus_version": "0431a25e2f43ca5725f34221087a0bb70b1b223965a2d2e838d529a97680edd5",
+   "sample_root": "bb4e569b8b0f6052f2ba62bf2bc6000ed5f70d741965947c783a5a71a623fe2c",
+   "seed": {
+    "epoch_id": 106,
+    "block_hash": "fbcfc0f50561cc303cf3449ff9da859509f9ba0ef602239dce18c985b52b772a",
+    "intent_id": "DNS_RECORD_LOOKUP",
+    "corpus_version": "0431a25e2f43ca5725f34221087a0bb70b1b223965a2d2e838d529a97680edd5",
+    "seed": "b85188504125ed6ac8d2cb1813db4b485ede293c656379610ecc0da5dfaa5e79"
+   },
+   "candidate_win_rate": 0.8275862068965517,
+   "candidate_pairs": 29,
+   "incumbent_registration_id": "753",
+   "incumbent_win_rate": 0.7586206896551724,
+   "incumbent_pairs": 29,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "9091c9efba551e2c647a3bcbf718743e8f85962289f1b9954a5fa3322bc20887"
+  },
+  "registered_at": "2026-12-03T03:58:27Z",
+  "updated_at": "2026-12-03T08:18:00Z"
+ }
+}

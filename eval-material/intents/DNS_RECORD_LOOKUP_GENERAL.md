@@ -1,14 +1,14 @@
 # DNS_RECORD_LOOKUP_GENERAL
 
-Numbers as of 2026-12-03 03:34 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-03 08:13 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
 | Rows signed by the wallet | 2 (2026-11-03) |
 | Eligible | 2 |
 | Provenance | 2 unverified |
-| Pool today | 321 eligible rows from 7 contributors, the node reports a minimum of 3 |
-| Active snapshot | 321 rows |
+| Pool today | 323 eligible rows from 8 contributors, the node reports a minimum of 3 |
+| Active snapshot | 323 rows |
 | Missions | [Model Economy](../missions/model-economy.md) (our closest match: supply-chain and code checks priced per request) |
 | Anchor row of the submission item | `9cfb3a448788a14d9f399268d16f54a5633f9615c5a476f272e4971cff15cf15` (eligible, uploaded 2026-11-03) |
 

@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 759,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "ONCHAIN_METRIC_VERIFY",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/70f6c7c6349cdea049b534afc5a99750f95c814c4cd2f65835de335bd0de8774.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_onchain_metric_verify_70f6c7c6/runnable",
+  "wasm_hash": "70f6c7c6349cdea049b534afc5a99750f95c814c4cd2f65835de335bd0de8774",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.76,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for ONCHAIN_METRIC_VERIFY at 76.00% on 25 pairs (floor 70%, corpus e8c97ba5e577)",
+   "corpus_version": "e8c97ba5e577032b6b6a6b0b60a07765c1f0869a8d5ee3b86fe734fbd9ef485c",
+   "sample_root": "fc3329d0fed1c7afa00935fbec3f23ef1e3c792f0944c7931109da3a8cdbea4f",
+   "seed": {
+    "epoch_id": 106,
+    "block_hash": "fbcfc0f50561cc303cf3449ff9da859509f9ba0ef602239dce18c985b52b772a",
+    "intent_id": "ONCHAIN_METRIC_VERIFY",
+    "corpus_version": "e8c97ba5e577032b6b6a6b0b60a07765c1f0869a8d5ee3b86fe734fbd9ef485c",
+    "seed": "464bfff27b79d8cb2694b739e7c32bbb220e85b37d3cf3abbb932173d599bb42"
+   },
+   "candidate_win_rate": 0.76,
+   "candidate_pairs": 25,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "b5b36a318956276282fe3cf9656cad6f8b15cfce994704e15b4df4d7618d316c"
+  },
+  "registered_at": "2026-12-03T03:58:27Z",
+  "updated_at": "2026-12-03T08:16:56Z"
+ }
+}

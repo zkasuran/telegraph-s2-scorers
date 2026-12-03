@@ -1,6 +1,6 @@
 # WEB_SEARCH_GENERAL
 
-Numbers as of 2026-12-03 03:34 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-03 08:13 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -24,4 +24,4 @@ python3 verify_eval.py --intent WEB_SEARCH
 
 ## Integrity
 
-[INTEGRITY.md](../../phase3/INTEGRITY.md) reports that 19 of 53 public-check pairs our training lab stored for this Intent were rows we uploaded. They had been used as training rows.
+[INTEGRITY.md](../../phase3/INTEGRITY.md) reports that 20 of 63 public-check pairs our training lab stored for this Intent were rows we uploaded. They had been used as training rows.

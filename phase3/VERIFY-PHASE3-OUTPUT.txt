@@ -1,4 +1,4 @@
-python3 verify_phase3.py   (run 2026-12-03 03:41 UTC, exit code 0)
+python3 verify_phase3.py   (run 2026-12-03 10:24 UTC, exit code 0)
 
 #597 ACADEMIC_SEARCH
   ok    author is 0x8b22...5287
@@ -88,6 +88,14 @@ python3 verify_phase3.py   (run 2026-12-03 03:41 UTC, exit code 0)
   ok    node result is 22 of 30 pairs (73.33%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
+#760 DNS_RECORD_LOOKUP
+  ok    author is 0x8b22...5287
+  ok    intent is DNS_RECORD_LOOKUP
+  ok    registered package hash is e10c65dbab85...
+  ok    node decision is won
+  ok    node result is 24 of 29 pairs (82.76%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
 #656 DOCUMENT_AUTHENTICITY
   ok    author is 0x8b22...5287
   ok    intent is DOCUMENT_AUTHENTICITY
@@ -104,12 +112,12 @@ python3 verify_phase3.py   (run 2026-12-03 03:41 UTC, exit code 0)
   ok    node result is 24 of 28 pairs (85.71%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
-#534 EVENT_OUTCOME_RESOLUTION
+#765 EVENT_OUTCOME_RESOLUTION
   ok    author is 0x8b22...5287
   ok    intent is EVENT_OUTCOME_RESOLUTION
-  ok    registered package hash is 6759fdf56b3a...
-  ok    node decision is first_canonical
-  ok    node result is 24 of 30 pairs (80.00%)
+  ok    registered package hash is d4648d39d6f0...
+  ok    node decision is won
+  ok    node result is 22 of 30 pairs (73.33%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
 #661 GAME_RESULT
@@ -184,6 +192,14 @@ python3 verify_phase3.py   (run 2026-12-03 03:41 UTC, exit code 0)
   ok    node result is 27 of 30 pairs (90.00%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
+#747 MACRO_ECONOMIC_INDICATOR
+  ok    author is 0x8b22...5287
+  ok    intent is MACRO_ECONOMIC_INDICATOR
+  ok    registered package hash is 3c54eeb306a4...
+  ok    node decision is first_canonical
+  ok    node result is 20 of 28 pairs (71.43%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
 #503 MALWARE_DETECTION
   ok    author is 0x8b22...5287
   ok    intent is MALWARE_DETECTION
@@ -222,6 +238,14 @@ python3 verify_phase3.py   (run 2026-12-03 03:41 UTC, exit code 0)
   ok    registered package hash is eafec83480d1...
   ok    node decision is won
   ok    node result is 24 of 30 pairs (80.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#759 ONCHAIN_METRIC_VERIFY
+  ok    author is 0x8b22...5287
+  ok    intent is ONCHAIN_METRIC_VERIFY
+  ok    registered package hash is 70f6c7c6349c...
+  ok    node decision is first_canonical
+  ok    node result is 19 of 25 pairs (76.00%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
 #601 PLAGIARISM_DETECTION
@@ -368,6 +392,14 @@ python3 verify_phase3.py   (run 2026-12-03 03:41 UTC, exit code 0)
   ok    node result is 18 of 20 pairs (90.00%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
+#755 TVL_LOOKUP
+  ok    author is 0x8b22...5287
+  ok    intent is TVL_LOOKUP
+  ok    registered package hash is 3d000c7711e8...
+  ok    node decision is first_canonical
+  ok    node result is 16 of 20 pairs (80.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
 #490 TWITTER_SEARCH
   ok    author is 0x8b22...5287
   ok    intent is TWITTER_SEARCH
@@ -376,11 +408,11 @@ python3 verify_phase3.py   (run 2026-12-03 03:41 UTC, exit code 0)
   ok    node result is 19 of 25 pairs (76.00%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
-#669 VENDOR_VERIFY
+#734 VENDOR_VERIFY
   ok    author is 0x8b22...5287
   ok    intent is VENDOR_VERIFY
-  ok    registered package hash is 055c775acde0...
-  ok    node decision is first_canonical
+  ok    registered package hash is 8856da5a77ab...
+  ok    node decision is won
   ok    node result is 25 of 30 pairs (83.33%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today

@@ -1,13 +1,13 @@
 # Integrity: training rows we uploaded ourselves
 
-Written 2026-12-03 03:41 UTC.
+Written 2026-12-03 10:24 UTC.
 
 ## The rule and what broke it
 
 Our rule for the training lab: no adapter is trained on rows we uploaded to the node's evaluation pools. On 2 December the training lab compared the public-check pairs it had stored
 (the pairs the node sends to our endpoint when it checks a candidate) with the upload files on its own disk. The comparison is by normalized prompt text.
 
-Result: 353 of 3238 stored pairs are rows we uploaded. They had been used as training rows because they arrived as public-check pairs and nothing marked them as ours.
+Result: 363 of 3358 stored pairs are rows we uploaded. They had been used as training rows because they arrived as public-check pairs and nothing marked them as ours.
 
 | Intent | Stored pairs that are our uploads |
 |---|---|
@@ -18,15 +18,15 @@ Result: 353 of 3238 stored pairs are rows we uploaded. They had been used as tra
 | TEXT_CLASSIFICATION | 22 of 25 |
 | SATELLITE_IMAGERY_ANALYSIS | 20 of 26 |
 | TWITTER_SEARCH | 20 of 32 |
-| WEB_SEARCH | 19 of 53 |
+| WEB_SEARCH | 20 of 63 |
 | CONTENT_EXTRACTION | 16 of 28 |
 | CODE_GENERATION | 14 of 47 |
 | FINANCIAL_DATA | 13 of 40 |
+| MINING_HASHPRICE_VERIFY | 13 of 45 |
 | ONCHAIN_METRIC_VERIFY | 12 of 37 |
 | CRYPTO_TRANSFER_VERIFY | 11 of 46 |
-| MINING_HASHPRICE_VERIFY | 10 of 38 |
 | LOAN_INTEREST_RATE_QUOTE | 9 of 37 |
-| EVENT_OUTCOME_RESOLUTION | 6 of 42 |
+| FACT_CHECK | 7 of 29 |
 
 ## Which adapters saw them
 
@@ -48,7 +48,6 @@ The table counts, for each run, the Intents with at least one of our rows anywhe
 
 A scorer counts as flagged when the lineage of its own adapter holds rows of our uploads for the scorer's own Intent. At the time of writing:
 
-- EVENT_OUTCOME_RESOLUTION (registration 534): 1 row(s), adapter real-v4b.
 - TWITTER_SEARCH (registration 490): 8 row(s), adapter real-v3.
 
 ## What was done

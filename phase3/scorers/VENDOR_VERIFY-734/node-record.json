@@ -1,0 +1,45 @@
+{
+ "wasm": {
+  "registration_id": 734,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "VENDOR_VERIFY",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/8856da5a77abae0475ab3eabd21bc19633fdb181a7da5e025eaed1e764cec8bb.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_vendor_verify_8856da5a/runnable",
+  "wasm_hash": "8856da5a77abae0475ab3eabd21bc19633fdb181a7da5e025eaed1e764cec8bb",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.8333333,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for VENDOR_VERIFY at 83.33% vs incumbent 669 at 80.00% (margin 2.00 points, 30 pairs, corpus 2642db6d3098)",
+   "corpus_version": "2642db6d30985eb7f4a3ce810953635ba0480a2efdc9fd73a35126ec4316893a",
+   "sample_root": "ecdd441941fdc9444fc78897d3144f772bced24b931a9e097a55bffb17a1a248",
+   "seed": {
+    "epoch_id": 106,
+    "block_hash": "fbcfc0f50561cc303cf3449ff9da859509f9ba0ef602239dce18c985b52b772a",
+    "intent_id": "VENDOR_VERIFY",
+    "corpus_version": "2642db6d30985eb7f4a3ce810953635ba0480a2efdc9fd73a35126ec4316893a",
+    "seed": "6aea25debbf7d23a7e25377d0fc8d0556acbea7784d1b8f50b93af3ee739c565"
+   },
+   "candidate_win_rate": 0.8333333333333334,
+   "candidate_pairs": 30,
+   "incumbent_registration_id": "669",
+   "incumbent_win_rate": 0.8,
+   "incumbent_pairs": 30,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "256925319e3a0e95bc21392fe1b0474500e83c54d79cda5843a7a28fd964ba0b"
+  },
+  "registered_at": "2026-12-03T02:48:03Z",
+  "updated_at": "2026-12-03T07:16:01Z"
+ }
+}

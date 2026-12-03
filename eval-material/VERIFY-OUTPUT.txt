@@ -1,7 +1,7 @@
 $ python3 verify_eval.py
 (run against the live node when these documents were written; exit code 0)
 
-ok: wallet 0xDB6c...7777 holds 24611 rows in 102 Intents (documented: 24611 in 102) now. The documents were measured 2026-12-03 03:34 UTC.
+ok: wallet 0xDB6c...7777 holds 24611 rows in 102 Intents (documented: 24611 in 102) now. The documents were measured 2026-12-03 08:13 UTC.
 ok: ACADEMIC_SEARCH_GENERAL anchor row 38672f7679466625 is under the wallet (state eligible, uploaded 2026-11-02)
 same: ACADEMIC_SEARCH_GENERAL 150 rows: 150 eligible
 ok: AIR_QUALITY_INDEX_GENERAL anchor row fe30b4ce0716ef64 is under the wallet (state eligible, uploaded 2026-11-01)
@@ -107,11 +107,11 @@ same: MEDIA_FORENSIC_VERIFY_GENERAL 420 rows: 174 eligible, 246 quarantine
 ok: MINING_HASHPRICE_VERIFY_GENERAL anchor row 5a8726eabc39c943 is under the wallet (state eligible, uploaded 2026-11-01)
 same: MINING_HASHPRICE_VERIFY_GENERAL 273 rows: 271 eligible, 2 rejected
 ok: ONCHAIN_METRIC_VERIFY_GENERAL anchor row 0bedd8aca9cdd39e is under the wallet (state eligible, uploaded 2026-11-01)
-same: ONCHAIN_METRIC_VERIFY_GENERAL 511 rows: 256 eligible, 255 quarantine
+same: ONCHAIN_METRIC_VERIFY_GENERAL 511 rows: 258 eligible, 253 quarantine
 ok: ONCHAIN_TX_LOOKUP_GENERAL anchor row 8e7bfe55bfd97bd9 is under the wallet (state eligible, uploaded 2026-11-01)
 same: ONCHAIN_TX_LOOKUP_GENERAL 601 rows: 468 eligible, 133 quarantine
 ok: OPTIMAL_EXECUTION_ROUTE_GENERAL anchor row 93a8a6ff253ab330 is under the wallet (state eligible, uploaded 2026-11-11)
-same: OPTIMAL_EXECUTION_ROUTE_GENERAL 353 rows: 161 eligible, 192 quarantine
+same: OPTIMAL_EXECUTION_ROUTE_GENERAL 353 rows: 163 eligible, 190 quarantine
 ok: PLAGIARISM_DETECTION_GENERAL anchor row c4175781aa0ba1ef is under the wallet (state eligible, uploaded 2026-11-11)
 same: PLAGIARISM_DETECTION_GENERAL 814 rows: 174 eligible, 640 quarantine
 ok: PORT_SCAN_AUDIT_GENERAL anchor row af3e02fc8eb59b86 is under the wallet (state eligible, uploaded 2026-11-19)
