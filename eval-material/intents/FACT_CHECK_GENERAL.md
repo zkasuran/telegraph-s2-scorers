@@ -1,0 +1,22 @@
+# FACT_CHECK_GENERAL
+
+Numbers as of 2026-12-03 03:34 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+
+| | |
+|---|---|
+| Rows signed by the wallet | 147 (2026-11-02 to 2026-11-07) |
+| Eligible | 147 |
+| Provenance | 147 attested (a source URL is recorded) |
+| Pool today | 530 eligible rows from 6 contributors, the node reports a minimum of 3 |
+| Active snapshot | 530 rows |
+| Missions | [Asset Management](../missions/asset-management.md), [Conflict Intelligence](../missions/conflict-intelligence.md), [Consumer Platform](../missions/consumer-platform.md), [Legal](../missions/legal.md), [Model Economy](../missions/model-economy.md) (listed by the official mission map) |
+| Anchor row of the submission item | `8e1f5f9b2fd34d09db34962f2c22438a44aeff402b92c516e6fa66986168e128` (eligible, uploaded 2026-11-02) |
+
+## Check it
+
+```
+python3 verify_eval.py --intent FACT_CHECK
+```
+
+- This wallet's rows for the Intent: https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0xDB6c6340342e71A63cD11Ebac2185204b7777777&intent_id=FACT_CHECK_GENERAL&limit=5000
+- The pool for the Intent: https://devnode.telegraphprotocol.com/api/evalpool/status?intent_id=FACT_CHECK_GENERAL

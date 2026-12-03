@@ -1,0 +1,208 @@
+$ python3 verify_eval.py
+(run against the live node when these documents were written; exit code 0)
+
+ok: wallet 0xDB6c...7777 holds 24611 rows in 102 Intents (documented: 24611 in 102) now. The documents were measured 2026-12-03 03:34 UTC.
+ok: ACADEMIC_SEARCH_GENERAL anchor row 38672f7679466625 is under the wallet (state eligible, uploaded 2026-11-02)
+same: ACADEMIC_SEARCH_GENERAL 150 rows: 150 eligible
+ok: AIR_QUALITY_INDEX_GENERAL anchor row fe30b4ce0716ef64 is under the wallet (state eligible, uploaded 2026-11-01)
+same: AIR_QUALITY_INDEX_GENERAL 180 rows: 180 eligible
+ok: AI_TEXT_DETECTION_GENERAL anchor row fd5d495141edf40d is under the wallet (state eligible, uploaded 2026-11-02)
+same: AI_TEXT_DETECTION_GENERAL 200 rows: 199 eligible, 1 quarantine
+ok: API_HEALTH_CHECK_GENERAL anchor row 19f872ffb7948b5b is under the wallet (state eligible, uploaded 2026-11-14)
+same: API_HEALTH_CHECK_GENERAL 1 row: 1 eligible
+ok: ASSET_RESERVE_ATTESTATION_GENERAL anchor row 0b280854ba57f18b is under the wallet (state eligible, uploaded 2026-11-19)
+same: ASSET_RESERVE_ATTESTATION_GENERAL 1 row: 1 eligible
+ok: B2B_IDENTITY_ENRICHMENT_GENERAL anchor row 39d77b1eedd9dd54 is under the wallet (state eligible, uploaded 2026-11-14)
+same: B2B_IDENTITY_ENRICHMENT_GENERAL 300 rows: 199 eligible, 101 quarantine
+ok: CARRIER_SERVICEABILITY_GENERAL anchor row 341b1aac4e0445fe is under the wallet (state eligible, uploaded 2026-11-11)
+same: CARRIER_SERVICEABILITY_GENERAL 288 rows: 199 eligible, 89 quarantine
+ok: CHATBOT_CONVERSATION_GENERAL anchor row ab0e0f7aa72a9510 is under the wallet (state eligible, uploaded 2026-11-11)
+same: CHATBOT_CONVERSATION_GENERAL 151 rows: 151 eligible
+ok: CLOUD_RESOURCE_USAGE_GENERAL anchor row 00b061e7a663aa90 is under the wallet (state eligible, uploaded 2026-11-01)
+same: CLOUD_RESOURCE_USAGE_GENERAL 180 rows: 180 eligible
+ok: CODE_GENERATION_GENERAL anchor row f668fabb54354209 is under the wallet (state eligible, uploaded 2026-11-01)
+same: CODE_GENERATION_GENERAL 249 rows: 174 eligible, 75 quarantine
+ok: CODE_PATCH_VERIFY_GENERAL anchor row ee2c02bbef21a7ae is under the wallet (state eligible, uploaded 2026-11-13)
+same: CODE_PATCH_VERIFY_GENERAL 329 rows: 215 eligible, 114 quarantine
+ok: CODE_REVIEW_GENERAL anchor row 9c2f612ce307041e is under the wallet (state eligible, uploaded 2026-11-14)
+same: CODE_REVIEW_GENERAL 328 rows: 328 eligible
+ok: COMMERCE_PURCHASE_VERIFY_GENERAL anchor row ade8353b15f6d675 is under the wallet (state eligible, uploaded 2026-11-14)
+same: COMMERCE_PURCHASE_VERIFY_GENERAL 141 rows: 141 eligible
+ok: CONTENT_EXTRACTION_GENERAL anchor row 4b0f70d406ad7047 is under the wallet (state eligible, uploaded 2026-11-01)
+same: CONTENT_EXTRACTION_GENERAL 445 rows: 199 eligible, 155 quarantine, 91 superseded
+ok: CONTENT_MODERATION_GENERAL anchor row dd1e2722df0e4989 is under the wallet (state eligible, uploaded 2026-11-07)
+same: CONTENT_MODERATION_GENERAL 120 rows: 120 eligible
+ok: CORPORATE_REGISTRY_LOOKUP_GENERAL anchor row b1d2855e9218fc38 is under the wallet (state eligible, uploaded 2026-11-01)
+same: CORPORATE_REGISTRY_LOOKUP_GENERAL 839 rows: 562 eligible, 277 quarantine
+ok: CREDIT_SCORE_VERIFY_GENERAL anchor row 5054a3a739cd208b is under the wallet (state eligible, uploaded 2026-11-01)
+same: CREDIT_SCORE_VERIFY_GENERAL 264 rows: 199 eligible, 6 quarantine, 59 rejected
+ok: CROSS_CHAIN_STATE_VERIFY_GENERAL anchor row fe589616178aacbe is under the wallet (state eligible, uploaded 2026-11-14)
+same: CROSS_CHAIN_STATE_VERIFY_GENERAL 2 rows: 2 eligible
+ok: CRYPTO_PRICE_USD anchor row c18cddcbfe4684d2 is under the wallet (state eligible, uploaded 2026-11-01)
+same: CRYPTO_PRICE_USD 1 row: 1 eligible
+ok: CRYPTO_TRANSFER_VERIFY_GENERAL anchor row 9304d380406fc82e is under the wallet (state eligible, uploaded 2026-11-02)
+same: CRYPTO_TRANSFER_VERIFY_GENERAL 300 rows: 300 eligible
+ok: CRYPTO_YIELD_RATE_GENERAL anchor row ed17d9084062e355 is under the wallet (state eligible, uploaded 2026-11-19)
+same: CRYPTO_YIELD_RATE_GENERAL 1 row: 1 eligible
+ok: CURRENCY_EXCHANGE_CONVERT anchor row 348b901304ced5d1 is under the wallet (state eligible, uploaded 2026-11-01)
+same: CURRENCY_EXCHANGE_CONVERT 1 row: 1 eligible
+ok: CVE_LOOKUP_CVSS anchor row cc805c4a9b51f3ec is under the wallet (state eligible, uploaded 2026-11-01)
+same: CVE_LOOKUP_CVSS 1 row: 1 eligible
+ok: DATACENTER_TELEMETRY_VERIFY_GENERAL anchor row 4fa175f3c1fdeaf4 is under the wallet (state eligible, uploaded 2026-11-11)
+same: DATACENTER_TELEMETRY_VERIFY_GENERAL 400 rows: 199 eligible, 201 quarantine
+ok: DNS_RECORD_LOOKUP_GENERAL anchor row 9cfb3a448788a14d is under the wallet (state eligible, uploaded 2026-11-03)
+same: DNS_RECORD_LOOKUP_GENERAL 2 rows: 2 eligible
+ok: DOCUMENT_AUTHENTICITY_GENERAL anchor row d1625eb0e48e8539 is under the wallet (state eligible, uploaded 2026-11-13)
+same: DOCUMENT_AUTHENTICITY_GENERAL 700 rows: 159 eligible, 541 quarantine
+ok: EMAIL_SECURITY_GENERAL anchor row 3c61c8d72c9950a2 is under the wallet (state eligible, uploaded 2026-11-01)
+same: EMAIL_SECURITY_GENERAL 180 rows: 180 eligible
+ok: EMBEDDING_GENERATION_GENERAL anchor row 0f5985c70ddc6c91 is under the wallet (state eligible, uploaded 2026-11-01)
+same: EMBEDDING_GENERATION_GENERAL 140 rows: 139 eligible, 1 rejected
+ok: ENTITY_EXTRACTION_GENERAL anchor row 3651f64b9ddefe80 is under the wallet (state eligible, uploaded 2026-11-01)
+same: ENTITY_EXTRACTION_GENERAL 164 rows: 142 eligible, 22 superseded
+ok: EVENT_OUTCOME_RESOLUTION_GENERAL anchor row 7d670ea657d9d718 is under the wallet (state eligible, uploaded 2026-11-02)
+same: EVENT_OUTCOME_RESOLUTION_GENERAL 180 rows: 180 eligible
+ok: FACT_CHECK_GENERAL anchor row 8e1f5f9b2fd34d09 is under the wallet (state eligible, uploaded 2026-11-02)
+same: FACT_CHECK_GENERAL 147 rows: 147 eligible
+ok: FARE_RULE_VERIFY_GENERAL anchor row 0a57e86dbdf49591 is under the wallet (state eligible, uploaded 2026-11-13)
+same: FARE_RULE_VERIFY_GENERAL 203 rows: 199 eligible, 4 quarantine
+ok: FINANCIAL_DATA_GENERAL anchor row fbd882c8a1fefe3a is under the wallet (state eligible, uploaded 2026-11-01)
+same: FINANCIAL_DATA_GENERAL 240 rows: 199 eligible, 41 quarantine
+ok: FLIGHT_AVAILABILITY_GENERAL anchor row 6bba7caaa995729c is under the wallet (state eligible, uploaded 2026-11-12)
+same: FLIGHT_AVAILABILITY_GENERAL 418 rows: 199 eligible, 219 quarantine
+ok: FX_NOW_CAD anchor row 2ab508f465a7cdc5 is under the wallet (state eligible, uploaded 2026-11-01)
+same: FX_NOW_CAD 3 rows: 1 eligible, 1 rejected, 1 superseded
+ok: FX_NOW_EUR anchor row 1f9c3e4674e50734 is under the wallet (state eligible, uploaded 2026-11-01)
+same: FX_NOW_EUR 1 row: 1 eligible
+ok: FX_NOW_SEK anchor row a31096e6b4a092db is under the wallet (state eligible, uploaded 2026-11-01)
+same: FX_NOW_SEK 3 rows: 1 eligible, 1 rejected, 1 superseded
+ok: GAME_RESULT_GENERAL anchor row 5606e204733826de is under the wallet (state eligible, uploaded 2026-11-01)
+same: GAME_RESULT_GENERAL 181 rows: 181 eligible
+ok: GAS_PRICE_GENERAL anchor row 30e1bd12f00881ef is under the wallet (state eligible, uploaded 2026-11-03)
+same: GAS_PRICE_GENERAL 1 row: 1 eligible
+ok: GRAMMAR_SPELL_CHECK_GENERAL anchor row 557c3a36b5242b0a is under the wallet (state eligible, uploaded 2026-11-02)
+same: GRAMMAR_SPELL_CHECK_GENERAL 171 rows: 160 eligible, 11 superseded
+ok: HOTEL_AVAILABILITY_GENERAL anchor row ff09ddaf1f6d0663 is under the wallet (state eligible, uploaded 2026-11-11)
+same: HOTEL_AVAILABILITY_GENERAL 565 rows: 199 eligible, 366 quarantine
+ok: IMAGE_CAPTIONING_GENERAL anchor row fa83121ac55a88dd is under the wallet (state eligible, uploaded 2026-11-14)
+same: IMAGE_CAPTIONING_GENERAL 183 rows: 155 eligible, 28 quarantine
+ok: INVOICE_LEDGER_RECONCILE_GENERAL anchor row ccc97c7463859712 is under the wallet (state eligible, uploaded 2026-11-19)
+same: INVOICE_LEDGER_RECONCILE_GENERAL 4 rows: 4 eligible
+ok: KEYWORD_EXTRACTION_GENERAL anchor row 2242400a7449dd50 is under the wallet (state eligible, uploaded 2026-11-12)
+same: KEYWORD_EXTRACTION_GENERAL 253 rows: 174 eligible, 79 quarantine
+ok: LANGUAGE_TRANSLATION_GENERAL anchor row 02c1c3a05ef81fe2 is under the wallet (state eligible, uploaded 2026-11-13)
+same: LANGUAGE_TRANSLATION_GENERAL 324 rows: 169 eligible, 155 quarantine
+ok: LIQUIDITY_DEPTH_VERIFY_GENERAL anchor row e417b989edd7afe3 is under the wallet (state eligible, uploaded 2026-11-03)
+same: LIQUIDITY_DEPTH_VERIFY_GENERAL 19 rows: 19 eligible
+ok: LIVE_SHELF_PRICE_GENERAL anchor row 93fc24ffb14c5854 is under the wallet (state eligible, uploaded 2026-11-03)
+same: LIVE_SHELF_PRICE_GENERAL 1 row: 1 eligible
+ok: LOAN_INTEREST_RATE_QUOTE_GENERAL anchor row 12ba1cae2d7e18a5 is under the wallet (state eligible, uploaded 2026-11-01)
+same: LOAN_INTEREST_RATE_QUOTE_GENERAL 200 rows: 200 eligible
+ok: MACRO_ECONOMIC_INDICATOR_GENERAL anchor row 8392d71e2c9ad195 is under the wallet (state eligible, uploaded 2026-11-13)
+same: MACRO_ECONOMIC_INDICATOR_GENERAL 2 rows: 2 eligible
+ok: MALWARE_DETECTION_HASH anchor row 629c7b6420a6b25b is under the wallet (state eligible, uploaded 2026-11-07)
+same: MALWARE_DETECTION_HASH 380 rows: 182 eligible, 198 quarantine
+ok: MEDIA_FORENSIC_VERIFY_GENERAL anchor row c2ae2bcb290369df is under the wallet (state eligible, uploaded 2026-11-13)
+same: MEDIA_FORENSIC_VERIFY_GENERAL 420 rows: 174 eligible, 246 quarantine
+ok: MINING_HASHPRICE_VERIFY_GENERAL anchor row 5a8726eabc39c943 is under the wallet (state eligible, uploaded 2026-11-01)
+same: MINING_HASHPRICE_VERIFY_GENERAL 273 rows: 271 eligible, 2 rejected
+ok: ONCHAIN_METRIC_VERIFY_GENERAL anchor row 0bedd8aca9cdd39e is under the wallet (state eligible, uploaded 2026-11-01)
+same: ONCHAIN_METRIC_VERIFY_GENERAL 511 rows: 256 eligible, 255 quarantine
+ok: ONCHAIN_TX_LOOKUP_GENERAL anchor row 8e7bfe55bfd97bd9 is under the wallet (state eligible, uploaded 2026-11-01)
+same: ONCHAIN_TX_LOOKUP_GENERAL 601 rows: 468 eligible, 133 quarantine
+ok: OPTIMAL_EXECUTION_ROUTE_GENERAL anchor row 93a8a6ff253ab330 is under the wallet (state eligible, uploaded 2026-11-11)
+same: OPTIMAL_EXECUTION_ROUTE_GENERAL 353 rows: 161 eligible, 192 quarantine
+ok: PLAGIARISM_DETECTION_GENERAL anchor row c4175781aa0ba1ef is under the wallet (state eligible, uploaded 2026-11-11)
+same: PLAGIARISM_DETECTION_GENERAL 814 rows: 174 eligible, 640 quarantine
+ok: PORT_SCAN_AUDIT_GENERAL anchor row af3e02fc8eb59b86 is under the wallet (state eligible, uploaded 2026-11-19)
+same: PORT_SCAN_AUDIT_GENERAL 1 row: 1 eligible
+ok: PRODUCT_AUTHENTICITY_GENERAL anchor row 40e6d624780d0e8b is under the wallet (state eligible, uploaded 2026-11-13)
+same: PRODUCT_AUTHENTICITY_GENERAL 441 rows: 176 eligible, 255 quarantine, 9 rejected, 1 superseded
+ok: PURCHASE_ORDER_VERIFY_GENERAL anchor row 72a6ca70b4b11d59 is under the wallet (state eligible, uploaded 2026-11-13)
+same: PURCHASE_ORDER_VERIFY_GENERAL 370 rows: 191 eligible, 179 quarantine
+ok: QUESTION_ANSWERING_GENERAL anchor row b5fc7058033329a3 is under the wallet (state eligible, uploaded 2026-11-02)
+same: QUESTION_ANSWERING_GENERAL 101 rows: 101 eligible
+ok: REGRESSION_VERIFY_GENERAL anchor row 5c53f81d075268b2 is under the wallet (state eligible, uploaded 2026-11-11)
+same: REGRESSION_VERIFY_GENERAL 520 rows: 199 eligible, 321 quarantine
+ok: REGULATORY_FILING_MONITOR_GENERAL anchor row 628b364fa15e31a1 is under the wallet (state eligible, uploaded 2026-11-13)
+same: REGULATORY_FILING_MONITOR_GENERAL 1 row: 1 eligible
+ok: RESEARCH_QUERY_GENERAL anchor row d57805e5940a839e is under the wallet (state eligible, uploaded 2026-11-02)
+same: RESEARCH_QUERY_GENERAL 150 rows: 150 eligible
+ok: RESEARCH_SYNTHESIS_GENERAL anchor row 4f565d30d049c870 is under the wallet (state eligible, uploaded 2026-11-01)
+same: RESEARCH_SYNTHESIS_GENERAL 450 rows: 199 eligible, 247 quarantine, 4 rejected
+ok: RETURN_POLICY_VERIFY_GENERAL anchor row ab4c17ed928ad111 is under the wallet (state eligible, uploaded 2026-11-14)
+same: RETURN_POLICY_VERIFY_GENERAL 215 rows: 199 eligible, 15 quarantine, 1 rejected
+ok: ROUTE_ETA_GENERAL anchor row e4fbadd11a028ea1 is under the wallet (state eligible, uploaded 2026-11-14)
+same: ROUTE_ETA_GENERAL 513 rows: 180 eligible, 333 quarantine
+ok: SANCTIONS_SCREENING_MATCH_GENERAL anchor row 10f3d09459e610ab is under the wallet (state eligible, uploaded 2026-11-14)
+same: SANCTIONS_SCREENING_MATCH_GENERAL 710 rows: 707 eligible, 3 rejected
+ok: SATELLITE_IMAGERY_ANALYSIS_GENERAL anchor row 9c4771b8f2196f43 is under the wallet (state eligible, uploaded 2026-11-11)
+same: SATELLITE_IMAGERY_ANALYSIS_GENERAL 197 rows: 197 eligible
+ok: SECURITY_REVIEW_GENERAL anchor row 7ae1273e184a9880 is under the wallet (state eligible, uploaded 2026-11-12)
+same: SECURITY_REVIEW_GENERAL 676 rows: 632 eligible, 44 rejected
+ok: SEMANTIC_SIMILARITY_GENERAL anchor row b26fe51e1946bb15 is under the wallet (state eligible, uploaded 2026-11-11)
+same: SEMANTIC_SIMILARITY_GENERAL 256 rows: 199 eligible, 57 quarantine
+ok: SENSOR_TELEMETRY_VERIFY_GENERAL anchor row d37f3cfe38e87fbe is under the wallet (state eligible, uploaded 2026-11-14)
+same: SENSOR_TELEMETRY_VERIFY_GENERAL 590 rows: 199 eligible, 390 quarantine, 1 rejected
+ok: SENTIMENT_ANALYSIS_GENERAL anchor row 604b2b621ca47236 is under the wallet (state eligible, uploaded 2026-11-02)
+same: SENTIMENT_ANALYSIS_GENERAL 180 rows: 180 eligible
+ok: SERVER_UPTIME_MONITOR_GENERAL anchor row 241b24e235cda7ec is under the wallet (state eligible, uploaded 2026-11-14)
+same: SERVER_UPTIME_MONITOR_GENERAL 4 rows: 4 eligible
+ok: SHIP_RATE_ETA_GENERAL anchor row 6f5e6a330b4d2e6f is under the wallet (state eligible, uploaded 2026-11-11)
+same: SHIP_RATE_ETA_GENERAL 564 rows: 199 eligible, 262 quarantine, 103 rejected
+ok: SKU_IN_STOCK_GENERAL anchor row e7a3c85905ca51fc is under the wallet (state eligible, uploaded 2026-11-19)
+same: SKU_IN_STOCK_GENERAL 1 row: 1 eligible
+ok: SLA_COMPLIANCE_GENERAL anchor row 0abb0f918aa11e47 is under the wallet (state eligible, uploaded 2026-11-11)
+same: SLA_COMPLIANCE_GENERAL 520 rows: 199 eligible, 321 quarantine
+ok: SMART_CONTRACT_AUDIT_GENERAL anchor row f12926123353a096 is under the wallet (state eligible, uploaded 2026-11-11)
+same: SMART_CONTRACT_AUDIT_GENERAL 270 rows: 217 eligible, 53 quarantine
+ok: SOCIAL_BOT_DETECTION_GENERAL anchor row 1906550f0ce68f1b is under the wallet (state eligible, uploaded 2026-11-11)
+same: SOCIAL_BOT_DETECTION_GENERAL 960 rows: 174 eligible, 786 quarantine
+ok: SPEECH_TO_TEXT_GENERAL anchor row 2aef6b20cd9fa60d is under the wallet (state eligible, uploaded 2026-11-11)
+same: SPEECH_TO_TEXT_GENERAL 204 rows: 199 eligible, 5 quarantine
+ok: SPORTS_SCORE_GENERAL anchor row 3b7138782623dca8 is under the wallet (state eligible, uploaded 2026-11-19)
+same: SPORTS_SCORE_GENERAL 3 rows: 1 eligible, 2 rejected
+ok: SSL_VERIFICATION_CERT anchor row 2f03a57aac3d201b is under the wallet (state eligible, uploaded 2026-11-01)
+same: SSL_VERIFICATION_CERT 1 row: 1 eligible
+ok: STOCK_PRICE_US_EQUITY anchor row 47bac255d1409662 is under the wallet (state eligible, uploaded 2026-11-01)
+same: STOCK_PRICE_US_EQUITY 2 rows: 2 eligible
+ok: TELEGRAPH_KNOWLEDGE_GENERAL anchor row 0fe016e1fc0fbd3b is under the wallet (state eligible, uploaded 2026-11-01)
+same: TELEGRAPH_KNOWLEDGE_GENERAL 84 rows: 84 eligible
+ok: TEXT_CLASSIFICATION_GENERAL anchor row c1234762640c6e67 is under the wallet (state eligible, uploaded 2026-11-02)
+same: TEXT_CLASSIFICATION_GENERAL 240 rows: 199 eligible, 41 quarantine
+ok: TEXT_SUMMARIZATION_GENERAL anchor row 451887a32b724d7c is under the wallet (state eligible, uploaded 2026-11-13)
+same: TEXT_SUMMARIZATION_GENERAL 187 rows: 163 eligible, 24 quarantine
+ok: TEXT_TO_SPEECH_GENERAL anchor row cacf87c881cf8c9f is under the wallet (state eligible, uploaded 2026-11-14)
+same: TEXT_TO_SPEECH_GENERAL 994 rows: 199 eligible, 795 quarantine
+ok: THREAT_IP_REPUTATION_GENERAL anchor row cde2eb432072025a is under the wallet (state eligible, uploaded 2026-11-11)
+same: THREAT_IP_REPUTATION_GENERAL 578 rows: 122 eligible, 455 quarantine, 1 rejected
+same: TOKEN_HOLDER_COUNT_GENERAL 2 rows: 2 rejected
+ok: TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL anchor row 575679af10b3de5a is under the wallet (state eligible, uploaded 2026-11-03)
+same: TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL 1 row: 1 eligible
+ok: TRAVEL_DISRUPTION_GENERAL anchor row 9e7d79a3bae945db is under the wallet (state eligible, uploaded 2026-11-19)
+same: TRAVEL_DISRUPTION_GENERAL 1 row: 1 eligible
+ok: TWITTER_SEARCH_GENERAL anchor row dc455a9b852b3b37 is under the wallet (state eligible, uploaded 2026-11-02)
+same: TWITTER_SEARCH_GENERAL 50 rows: 50 eligible
+ok: URL_SAFE_GENERAL anchor row d93b200408e83695 is under the wallet (state eligible, uploaded 2026-11-01)
+same: URL_SAFE_GENERAL 116 rows: 116 eligible
+ok: VALIDATOR_PERFORMANCE_VERIFY_GENERAL anchor row 424f51688d02a231 is under the wallet (state eligible, uploaded 2026-11-19)
+same: VALIDATOR_PERFORMANCE_VERIFY_GENERAL 3 rows: 1 eligible, 2 rejected
+ok: VENDOR_VERIFY_GENERAL anchor row ee13e79c9cbff2fe is under the wallet (state eligible, uploaded 2026-11-13)
+same: VENDOR_VERIFY_GENERAL 640 rows: 442 eligible, 198 quarantine
+ok: VESSEL_TELEMETRY_VERIFY_GENERAL anchor row 972b34919bbb384f is under the wallet (state eligible, uploaded 2026-11-19)
+same: VESSEL_TELEMETRY_VERIFY_GENERAL 1 row: 1 eligible
+ok: VULNERABILITY_TRIAGE_GENERAL anchor row b69fb84d02064a46 is under the wallet (state eligible, uploaded 2026-11-02)
+same: VULNERABILITY_TRIAGE_GENERAL 180 rows: 180 eligible
+ok: WALLET_BALANCE_CHECK_GENERAL anchor row dc57561bb37b39af is under the wallet (state eligible, uploaded 2026-11-03)
+same: WALLET_BALANCE_CHECK_GENERAL 2 rows: 2 eligible
+ok: WAREHOUSE_INVENTORY_GENERAL anchor row 6747f3dc06361563 is under the wallet (state eligible, uploaded 2026-11-11)
+same: WAREHOUSE_INVENTORY_GENERAL 528 rows: 199 eligible, 327 quarantine, 2 rejected
+ok: WASH_TRADING_DETECTION_GENERAL anchor row be6b35e0cc674ff7 is under the wallet (state eligible, uploaded 2026-11-02)
+same: WASH_TRADING_DETECTION_GENERAL 240 rows: 240 eligible
+ok: WEATHER_CHECK_TEMPERATURE anchor row ea6d2a9c6eb22ee7 is under the wallet (state eligible, uploaded 2026-11-19)
+same: WEATHER_CHECK_TEMPERATURE 3 rows: 1 eligible, 2 rejected
+ok: WEATHER_FORECAST_VERIFY_GENERAL anchor row 3a3da379a8d992d0 is under the wallet (state eligible, uploaded 2026-11-01)
+same: WEATHER_FORECAST_VERIFY_GENERAL 159 rows: 156 eligible, 3 rejected
+ok: WEB_SEARCH_GENERAL anchor row b7eab262622eb713 is under the wallet (state eligible, uploaded 2026-11-02)
+same: WEB_SEARCH_GENERAL 193 rows: 190 eligible, 3 rejected
+summary: 102 Intents checked, 102 same, 0 moved, 0 failed
