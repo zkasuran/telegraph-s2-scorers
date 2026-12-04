@@ -1,0 +1,42 @@
+{
+ "wasm": {
+  "registration_id": 786,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "SECURITY_REVIEW",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/e7695d3c62820b2e973c5ba0c1ed440e9a47fce652a6c4023b99d3d5b2227c9f.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_security_review_e7695d3c/runnable",
+  "wasm_hash": "e7695d3c62820b2e973c5ba0c1ed440e9a47fce652a6c4023b99d3d5b2227c9f",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.78571427,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for SECURITY_REVIEW at 78.57% on 28 pairs (floor 70%, corpus bdf39002e458)",
+   "corpus_version": "bdf39002e458707c29625900046a32ce20f3a41b0531607decd4b62f2fc40bbd",
+   "sample_root": "98916b32d0fbd5704867871a9397d86ca571653b865c9ce012798f6220eab2ee",
+   "seed": {
+    "epoch_id": 107,
+    "block_hash": "a1aa54aaf595020ab02eb438dc9ba4ab74343df0d22bd5b18292668cc35e23a2",
+    "intent_id": "SECURITY_REVIEW",
+    "corpus_version": "bdf39002e458707c29625900046a32ce20f3a41b0531607decd4b62f2fc40bbd",
+    "seed": "c2d63f956a8913787ab9151e90b580ed54804f01c85d58072d6fe88cc9198c72"
+   },
+   "candidate_win_rate": 0.7857142857142857,
+   "candidate_pairs": 28,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "1372f23e57451abb3ebc962e67864c626d66cd9e9f458bfebfb95515f745789a"
+  },
+  "registered_at": "2026-12-03T08:01:39Z",
+  "updated_at": "2026-12-03T11:52:03Z"
+ }
+}

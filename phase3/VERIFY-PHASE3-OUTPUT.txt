@@ -1,4 +1,4 @@
-python3 verify_phase3.py   (run 2026-12-03 10:24 UTC, exit code 0)
+python3 verify_phase3.py   (run 2026-12-04 17:20 UTC, exit code 0)
 
 #597 ACADEMIC_SEARCH
   ok    author is 0x8b22...5287
@@ -80,12 +80,12 @@ python3 verify_phase3.py   (run 2026-12-03 10:24 UTC, exit code 0)
   ok    node result is 25 of 30 pairs (83.33%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
-#529 CRYPTO_YIELD_RATE
+#781 CRYPTO_YIELD_RATE
   ok    author is 0x8b22...5287
   ok    intent is CRYPTO_YIELD_RATE
-  ok    registered package hash is e46d2554fa6d...
+  ok    registered package hash is 3a5d3503ec2a...
   ok    node decision is won
-  ok    node result is 22 of 30 pairs (73.33%)
+  ok    node result is 25 of 30 pairs (83.33%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
 #760 DNS_RECORD_LOOKUP
@@ -192,14 +192,6 @@ python3 verify_phase3.py   (run 2026-12-03 10:24 UTC, exit code 0)
   ok    node result is 27 of 30 pairs (90.00%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
-#747 MACRO_ECONOMIC_INDICATOR
-  ok    author is 0x8b22...5287
-  ok    intent is MACRO_ECONOMIC_INDICATOR
-  ok    registered package hash is 3c54eeb306a4...
-  ok    node decision is first_canonical
-  ok    node result is 20 of 28 pairs (71.43%)
-  ok    node reason starts with 'promoted:'
-  ok    still canonical and active today
 #503 MALWARE_DETECTION
   ok    author is 0x8b22...5287
   ok    intent is MALWARE_DETECTION
@@ -288,12 +280,28 @@ python3 verify_phase3.py   (run 2026-12-03 10:24 UTC, exit code 0)
   ok    node result is 26 of 30 pairs (86.67%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
+#780 SANCTIONS_SCREENING_MATCH
+  ok    author is 0x8b22...5287
+  ok    intent is SANCTIONS_SCREENING_MATCH
+  ok    registered package hash is 48dc5cc95f93...
+  ok    node decision is won
+  ok    node result is 23 of 29 pairs (79.31%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
 #484 SATELLITE_IMAGERY_ANALYSIS
   ok    author is 0x8b22...5287
   ok    intent is SATELLITE_IMAGERY_ANALYSIS
   ok    registered package hash is 60cb5f7a65d3...
   ok    node decision is first_canonical
   ok    node result is 18 of 23 pairs (78.26%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#786 SECURITY_REVIEW
+  ok    author is 0x8b22...5287
+  ok    intent is SECURITY_REVIEW
+  ok    registered package hash is e7695d3c6282...
+  ok    node decision is first_canonical
+  ok    node result is 22 of 28 pairs (78.57%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
 #409 SENTIMENT_ANALYSIS
@@ -400,12 +408,12 @@ python3 verify_phase3.py   (run 2026-12-03 10:24 UTC, exit code 0)
   ok    node result is 16 of 20 pairs (80.00%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
-#490 TWITTER_SEARCH
+#766 TWITTER_SEARCH
   ok    author is 0x8b22...5287
   ok    intent is TWITTER_SEARCH
-  ok    registered package hash is feb4ec61da93...
-  ok    node decision is first_canonical
-  ok    node result is 19 of 25 pairs (76.00%)
+  ok    registered package hash is 112b14d5ede9...
+  ok    node decision is won
+  ok    node result is 18 of 25 pairs (72.00%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
 #734 VENDOR_VERIFY
@@ -448,12 +456,12 @@ python3 verify_phase3.py   (run 2026-12-03 10:24 UTC, exit code 0)
   ok    node result is 25 of 30 pairs (83.33%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
-#645 WEB_SEARCH
+#777 WEB_SEARCH
   ok    author is 0x8b22...5287
   ok    intent is WEB_SEARCH
-  ok    registered package hash is 7a4be8e630c7...
-  ok    node decision is first_canonical
-  ok    node result is 22 of 30 pairs (73.33%)
+  ok    registered package hash is ba1fa1450ec3...
+  ok    node decision is won
+  ok    node result is 21 of 30 pairs (70.00%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
 

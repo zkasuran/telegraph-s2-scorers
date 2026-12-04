@@ -1,13 +1,13 @@
 # Phase 3: the scorers this wallet holds now
 
-Written 2026-12-03 10:24 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
+Written 2026-12-04 17:20 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
 This page is phase 3: the scorers held on the new foundation model today.
 
 ## The result in three lines
 
-- This wallet holds **57 of the 70 canonical scorers** on the node. The next wallet holds 8. Counted from the node's own list at the time above.
-- Every one of the 57 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
-- 1 of them were fitted on rows we uploaded ourselves, a breach of our own rule found on 2 December. [INTEGRITY.md](phase3/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
+- This wallet holds **58 of the 74 canonical scorers** on the node. The next wallet holds 10. Counted from the node's own list at the time above.
+- Every one of the 58 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
+- None of them shows rows of our own uploads in its lineage by our check, which found such rows elsewhere on 2 December. [INTEGRITY.md](phase3/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
 
@@ -21,7 +21,7 @@ python3 verify_phase3.py --dominance     # canonical scorers per wallet, from th
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 57 scorers
+## The 58 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [CONTENT_MODERATION](phase3/scorers/CONTENT_MODERATION-354) | 354 | 24 of 27 = 88.89% | first Canonical | mod-g3 | 0 |
 | [CONTRACT_OBLIGATION_AUDIT](phase3/scorers/CONTRACT_OBLIGATION_AUDIT-664) | 664 | 28 of 29 = 96.55% | incumbent 349 at 89.66% (other wallet) | real-c5 | 0 |
 | [CORPORATE_REGISTRY_LOOKUP](phase3/scorers/CORPORATE_REGISTRY_LOOKUP-665) | 665 | 25 of 30 = 83.33% | incumbent 316 at 80.00% (other wallet) | real-c5 | 0 |
-| [CRYPTO_YIELD_RATE](phase3/scorers/CRYPTO_YIELD_RATE-529) | 529 | 22 of 30 = 73.33% | incumbent 525 at 70.00% (ours) | real-v4b | 0 |
+| [CRYPTO_YIELD_RATE](phase3/scorers/CRYPTO_YIELD_RATE-781) | 781 | 25 of 30 = 83.33% | incumbent 529 at 70.00% (ours) | real-c6 | 0 |
 | [DNS_RECORD_LOOKUP](phase3/scorers/DNS_RECORD_LOOKUP-760) | 760 | 24 of 29 = 82.76% | incumbent 753 at 75.86% (ours) | real-c3 | 0 |
 | [DOCUMENT_AUTHENTICITY](phase3/scorers/DOCUMENT_AUTHENTICITY-656) | 656 | 22 of 28 = 78.57% | incumbent 544 at 71.43% (ours) | real-c5 | 0 |
 | [EMAIL_SECURITY](phase3/scorers/EMAIL_SECURITY-630) | 630 | 24 of 28 = 85.71% | first Canonical | real-c1 | 0 |
@@ -49,7 +49,6 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [KEYWORD_EXTRACTION](scorers/KEYWORD_EXTRACTION-326) | 326 | 19 of 23 = 82.61% | first Canonical | keyword-m2 | n/a |
 | [LANGUAGE_TRANSLATION](phase3/scorers/LANGUAGE_TRANSLATION-530) | 530 | 26 of 27 = 96.30% | incumbent 405 at 74.07% (other wallet) | real-v4b | 0 |
 | [LLM_OUTPUT_EVALUATION](phase3/scorers/LLM_OUTPUT_EVALUATION-478) | 478 | 27 of 30 = 90.00% | incumbent 292 at 66.67% (other wallet) | real-v2 | 0 |
-| [MACRO_ECONOMIC_INDICATOR](phase3/scorers/MACRO_ECONOMIC_INDICATOR-747) | 747 | 20 of 28 = 71.43% | first Canonical | ? | n/a |
 | [MALWARE_DETECTION](phase3/scorers/MALWARE_DETECTION-503) | 503 | 22 of 23 = 95.65% | first Canonical | real-v4 | 0 |
 | [MEDIA_FORENSIC_VERIFY](phase3/scorers/MEDIA_FORENSIC_VERIFY-504) | 504 | 20 of 25 = 80.00% | first Canonical | real-v4 | 0 |
 | [MINING_HASHPRICE_VERIFY](phase3/scorers/MINING_HASHPRICE_VERIFY-687) | 687 | 21 of 30 = 70.00% | first Canonical | real-c5 | 0 |
@@ -61,7 +60,9 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [QUESTION_ANSWERING](phase3/scorers/QUESTION_ANSWERING-445) | 445 | 27 of 30 = 90.00% | first Canonical | real-v1 | 0 |
 | [REGRESSION_VERIFY](phase3/scorers/REGRESSION_VERIFY-602) | 602 | 21 of 22 = 95.45% | incumbent 493 at 77.27% (ours) | real-v7 | 0 |
 | [RESEARCH_QUERY](phase3/scorers/RESEARCH_QUERY-677) | 677 | 26 of 30 = 86.67% | first Canonical | real-c5 | 0 |
+| [SANCTIONS_SCREENING_MATCH](phase3/scorers/SANCTIONS_SCREENING_MATCH-780) | 780 | 23 of 29 = 79.31% | incumbent 369 at 75.86% (other wallet) | real-c6 | 0 |
 | [SATELLITE_IMAGERY_ANALYSIS](phase3/scorers/SATELLITE_IMAGERY_ANALYSIS-484) | 484 | 18 of 23 = 78.26% | first Canonical | real-v3 | 0 |
+| [SECURITY_REVIEW](phase3/scorers/SECURITY_REVIEW-786) | 786 | 22 of 28 = 78.57% | first Canonical | real-c6 | 0 |
 | [SENTIMENT_ANALYSIS](phase3/scorers/SENTIMENT_ANALYSIS-409) | 409 | 28 of 30 = 93.33% | incumbent 346 at 90.00% (other wallet) | sent-g4b | 0 |
 | [SHIPMENT_DELAY_RISK](phase3/scorers/SHIPMENT_DELAY_RISK-472) | 472 | 21 of 21 = 100.00% | first Canonical | real-v2 | 0 |
 | [SLA_COMPLIANCE](phase3/scorers/SLA_COMPLIANCE-616) | 616 | 25 of 30 = 83.33% | first Canonical | real-v8 | 0 |
@@ -75,13 +76,13 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [TOKEN_TOTAL_SUPPLY_VERIFY](phase3/scorers/TOKEN_TOTAL_SUPPLY_VERIFY-590) | 590 | 24 of 29 = 82.76% | first Canonical | real-v6 | 0 |
 | [TRANSACTION_RISK](phase3/scorers/TRANSACTION_RISK-423) | 423 | 18 of 20 = 90.00% | incumbent 421 at 75.00% (ours) | real-v1 | 0 |
 | [TVL_LOOKUP](phase3/scorers/TVL_LOOKUP-755) | 755 | 16 of 20 = 80.00% | first Canonical | real-c4 | 0 |
-| [TWITTER_SEARCH](phase3/scorers/TWITTER_SEARCH-490) | 490 | 19 of 25 = 76.00% | first Canonical | real-v3 | 8 |
+| [TWITTER_SEARCH](phase3/scorers/TWITTER_SEARCH-766) | 766 | 18 of 25 = 72.00% | incumbent 490 at 68.00% (ours) | real-c6 | 0 |
 | [VENDOR_VERIFY](phase3/scorers/VENDOR_VERIFY-734) | 734 | 25 of 30 = 83.33% | incumbent 669 at 80.00% (ours) | real-c4 | 0 |
 | [VESSEL_TELEMETRY_VERIFY](phase3/scorers/VESSEL_TELEMETRY_VERIFY-488) | 488 | 14 of 17 = 82.35% | first Canonical | real-v3 | 0 |
 | [WALLET_BALANCE_CHECK](phase3/scorers/WALLET_BALANCE_CHECK-642) | 642 | 21 of 25 = 84.00% | first Canonical | real-v8 | 0 |
 | [WASH_TRADING_DETECTION](phase3/scorers/WASH_TRADING_DETECTION-596) | 596 | 30 of 30 = 100.00% | first Canonical | real-v6 | 0 |
 | [WEATHER_FORECAST_VERIFY](phase3/scorers/WEATHER_FORECAST_VERIFY-673) | 673 | 25 of 30 = 83.33% | first Canonical | real-c5 | 0 |
-| [WEB_SEARCH](phase3/scorers/WEB_SEARCH-645) | 645 | 22 of 30 = 73.33% | first Canonical | real-c2 | 0 |
+| [WEB_SEARCH](phase3/scorers/WEB_SEARCH-777) | 777 | 21 of 30 = 70.00% | incumbent 645 at 63.33% (ours) | real-c6 | 0 |
 
 "Our rows in its lineage" counts rows of our own uploads for that Intent in the training data of the adapter and its ancestors, found by prompt match. 0 is a floor, not a proof.
 

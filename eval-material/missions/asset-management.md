@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/201
 
-Numbers as of 2026-12-03 08:13 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 15 listed by the official mission map and 1 matched by us as the closest fit. Together they hold 2,604 rows, 2,047 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-04 17:14 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 15 listed by the official mission map and 1 matched by us as the closest fit. Together they hold 2,604 rows, 2,047 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -17,7 +17,7 @@ Numbers as of 2026-12-03 08:13 UTC. 16 Intents with rows from wallet `0xDB6c...7
 | [ENTITY_EXTRACTION_GENERAL](../intents/ENTITY_EXTRACTION_GENERAL.md) | 164 | 142 | 0 | 1 |
 | [FACT_CHECK_GENERAL](../intents/FACT_CHECK_GENERAL.md) | 147 | 147 | 0 | 6 |
 | [LIQUIDITY_DEPTH_VERIFY_GENERAL](../intents/LIQUIDITY_DEPTH_VERIFY_GENERAL.md) | 19 | 19 | 0 | 10 |
-| [VALIDATOR_PERFORMANCE_VERIFY_GENERAL](../intents/VALIDATOR_PERFORMANCE_VERIFY_GENERAL.md) | 3 | 1 | 0 | 6 |
+| [VALIDATOR_PERFORMANCE_VERIFY_GENERAL](../intents/VALIDATOR_PERFORMANCE_VERIFY_GENERAL.md) | 3 | 1 | 0 | 7 |
 | [MACRO_ECONOMIC_INDICATOR_GENERAL](../intents/MACRO_ECONOMIC_INDICATOR_GENERAL.md) | 2 | 2 | 0 | 8 |
 | [ASSET_RESERVE_ATTESTATION_GENERAL](../intents/ASSET_RESERVE_ATTESTATION_GENERAL.md) | 1 | 1 | 0 | 5 |
 | [CRYPTO_YIELD_RATE_GENERAL](../intents/CRYPTO_YIELD_RATE_GENERAL.md) | 1 | 1 | 0 | 5 |

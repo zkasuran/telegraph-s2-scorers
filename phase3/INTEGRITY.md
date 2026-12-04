@@ -1,6 +1,6 @@
 # Integrity: training rows we uploaded ourselves
 
-Written 2026-12-03 10:24 UTC.
+Written 2026-12-04 17:20 UTC.
 
 ## The rule and what broke it
 
@@ -48,7 +48,7 @@ The table counts, for each run, the Intents with at least one of our rows anywhe
 
 A scorer counts as flagged when the lineage of its own adapter holds rows of our uploads for the scorer's own Intent. At the time of writing:
 
-- TWITTER_SEARCH (registration 490): 8 row(s), adapter real-v3.
+- none at the time of writing.
 
 ## What was done
 

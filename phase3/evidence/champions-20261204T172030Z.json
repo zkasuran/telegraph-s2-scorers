@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-03 10:24 UTC",
- "canonical_total": 70,
+ "generated_at": "2026-12-04 17:20 UTC",
+ "canonical_total": 74,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 57,
-  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 8,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 58,
+  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 10,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 2,
+  "0xd38e50591f6c2a23ce1b34c8149cfc345bea3190": 2,
   "0xf18d716faca2b6bf2546e1a9086fe09089bb2628": 1,
-  "0x71ca4df7a1931609c9060058b899ffdf79f384d0": 1,
-  "0xc82e3a196d25841eab45fff5ce2a64f5d986370d": 1
+  "0x71ca4df7a1931609c9060058b899ffdf79f384d0": 1
  },
  "champions": [
   {
@@ -120,12 +120,12 @@
   },
   {
    "family": "CRYPTO_YIELD_RATE",
-   "registration_id": 529,
+   "registration_id": 781,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
-   "wasm_hash": "e46d2554fa6dc1c0f2867c98a8e8d1172f979e92bafd4a1b21c176e366d6d990",
-   "win_rate": 0.7333333333333333,
+   "wasm_hash": "3a5d3503ec2ac407e10f89d3357c0469aae1c1c9f765ab4b095f4c8804816032",
+   "win_rate": 0.8333333333333334,
    "pairs": 30,
-   "updated_at": "2026-12-01T22:33:01Z"
+   "updated_at": "2026-12-03T11:33:12Z"
   },
   {
    "family": "CURRENCY_EXCHANGE",
@@ -227,6 +227,15 @@
    "updated_at": "2026-12-01T18:00:13Z"
   },
   {
+   "family": "GRAMMAR_SPELL_CHECK",
+   "registration_id": 787,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "d7a3ddf8c5aa41c632cfa2ed817b8be1e57c677c001ccd5b987d65a496c68af6",
+   "win_rate": 0.75,
+   "pairs": 16,
+   "updated_at": "2026-12-03T12:34:26Z"
+  },
+  {
    "family": "GRID_POWER_PRICE",
    "registration_id": 631,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -291,12 +300,12 @@
   },
   {
    "family": "MACRO_ECONOMIC_INDICATOR",
-   "registration_id": 747,
-   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
-   "wasm_hash": "3c54eeb306a426ff967a7de62b9e96a8f59426b4a232cc2a9ff1c8d2ca5304c9",
-   "win_rate": 0.7142857142857143,
+   "registration_id": 790,
+   "author": "0xd38e50591f6c2a23ce1b34c8149cfc345bea3190",
+   "wasm_hash": "8a4aca4a2c44b354d16c13560ab295c4190c530220939137c037fec8f4d735ea",
+   "win_rate": 0.7857142857142857,
    "pairs": 28,
-   "updated_at": "2026-12-03T07:39:16Z"
+   "updated_at": "2026-12-03T18:17:42Z"
   },
   {
    "family": "MALWARE_DETECTION",
@@ -399,12 +408,12 @@
   },
   {
    "family": "SANCTIONS_SCREENING_MATCH",
-   "registration_id": 369,
-   "author": "0xc82e3a196d25841eab45fff5ce2a64f5d986370d",
-   "wasm_hash": "7ed304520f37a0d445256ae41adcc480d0a10808e084188258c84250990e7c5e",
+   "registration_id": 780,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "48dc5cc95f93132ea5eeb1601446ec646fb85903dcc1420950ed2033abf29c5a",
    "win_rate": 0.7931034482758621,
    "pairs": 29,
-   "updated_at": "2026-12-01T05:56:13Z"
+   "updated_at": "2026-12-03T11:42:28Z"
   },
   {
    "family": "SATELLITE_IMAGERY_ANALYSIS",
@@ -414,6 +423,15 @@
    "win_rate": 0.782608695652174,
    "pairs": 23,
    "updated_at": "2026-12-01T17:06:17Z"
+  },
+  {
+   "family": "SECURITY_REVIEW",
+   "registration_id": 786,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "e7695d3c62820b2e973c5ba0c1ed440e9a47fce652a6c4023b99d3d5b2227c9f",
+   "win_rate": 0.7857142857142857,
+   "pairs": 28,
+   "updated_at": "2026-12-03T11:52:03Z"
   },
   {
    "family": "SENTIMENT_ANALYSIS",
@@ -450,6 +468,15 @@
    "win_rate": 1,
    "pairs": 29,
    "updated_at": "2026-12-02T16:16:06Z"
+  },
+  {
+   "family": "SOCIAL_BOT_DETECTION",
+   "registration_id": 801,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "b7eba90b4365d10cb8c47b3ba2d128e27a1e15d6fee48e6845cbd7da9f511bb6",
+   "win_rate": 0.875,
+   "pairs": 24,
+   "updated_at": "2026-12-04T01:46:18Z"
   },
   {
    "family": "SSL_VERIFICATION",
@@ -561,12 +588,12 @@
   },
   {
    "family": "TWITTER_SEARCH",
-   "registration_id": 490,
+   "registration_id": 766,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
-   "wasm_hash": "feb4ec61da93354bd112e5f4836fc3ed07d9d8f66e51ceae29a5213baa56ce7c",
-   "win_rate": 0.76,
+   "wasm_hash": "112b14d5ede904e163d916ce91dbe57afb736c4477d9eb7e18efc33b75797deb",
+   "win_rate": 0.72,
    "pairs": 25,
-   "updated_at": "2026-12-01T17:41:03Z"
+   "updated_at": "2026-12-03T10:44:34Z"
   },
   {
    "family": "URL_SCAN",
@@ -623,6 +650,15 @@
    "updated_at": "2026-11-19T22:10:54Z"
   },
   {
+   "family": "WEATHER_FORECAST",
+   "registration_id": 789,
+   "author": "0xd38e50591f6c2a23ce1b34c8149cfc345bea3190",
+   "wasm_hash": "fe9276dc7006c474f69a2aff4a2b241e11cc5a808b851d97fa1e6beb5992a9a8",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "updated_at": "2026-12-03T18:20:53Z"
+  },
+  {
    "family": "WEATHER_FORECAST_VERIFY",
    "registration_id": 673,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -633,12 +669,12 @@
   },
   {
    "family": "WEB_SEARCH",
-   "registration_id": 645,
+   "registration_id": 777,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
-   "wasm_hash": "7a4be8e630c7308452a6a9a39f359bee2b2013a85b11d700802bfe8c599bea5e",
-   "win_rate": 0.7333333333333333,
+   "wasm_hash": "ba1fa1450ec3787bf5c87470b4dae30bcbe1f58b22cb8a246f47160631197a0c",
+   "win_rate": 0.7,
    "pairs": 30,
-   "updated_at": "2026-12-02T10:35:38Z"
+   "updated_at": "2026-12-03T11:17:18Z"
   }
  ]
 }

@@ -1,0 +1,45 @@
+{
+ "wasm": {
+  "registration_id": 781,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "CRYPTO_YIELD_RATE",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/3a5d3503ec2ac407e10f89d3357c0469aae1c1c9f765ab4b095f4c8804816032.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_crypto_yield_rate_3a5d3503/runnable",
+  "wasm_hash": "3a5d3503ec2ac407e10f89d3357c0469aae1c1c9f765ab4b095f4c8804816032",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.8333333,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for CRYPTO_YIELD_RATE at 83.33% vs incumbent 529 at 70.00% (margin 2.00 points, 30 pairs, corpus f130d9863d7b)",
+   "corpus_version": "f130d9863d7b45fe1ac6029255a5be7ccdc4b9a88d99a25a34e00fdb339e47fc",
+   "sample_root": "33f12056eabf08921f188b1abc685bcf413fd9585f01f633638e64f1e1831ae8",
+   "seed": {
+    "epoch_id": 107,
+    "block_hash": "a1aa54aaf595020ab02eb438dc9ba4ab74343df0d22bd5b18292668cc35e23a2",
+    "intent_id": "CRYPTO_YIELD_RATE",
+    "corpus_version": "f130d9863d7b45fe1ac6029255a5be7ccdc4b9a88d99a25a34e00fdb339e47fc",
+    "seed": "1b69c39952bfc1c675e60a50b5c13dc2c494aa9a23e3598025a5e8cc9fc715c1"
+   },
+   "candidate_win_rate": 0.8333333333333334,
+   "candidate_pairs": 30,
+   "incumbent_registration_id": "529",
+   "incumbent_win_rate": 0.7,
+   "incumbent_pairs": 30,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "f3b63d69722635e0e0839ef6151b5bf28e8aff2bb98f1c24fd0455d0a7bb6675"
+  },
+  "registered_at": "2026-12-03T07:29:39Z",
+  "updated_at": "2026-12-03T11:33:12Z"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "wasm": {
+  "registration_id": 766,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "TWITTER_SEARCH",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/112b14d5ede904e163d916ce91dbe57afb736c4477d9eb7e18efc33b75797deb.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_twitter_search_112b14d5/runnable",
+  "wasm_hash": "112b14d5ede904e163d916ce91dbe57afb736c4477d9eb7e18efc33b75797deb",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.72,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for TWITTER_SEARCH at 72.00% vs incumbent 490 at 68.00% (margin 2.00 points, 25 pairs, corpus 4c53342a5b8e)",
+   "corpus_version": "4c53342a5b8ed92e40c7e5ba633242a528e3787d3e29331bd59c412ffdfe1bb8",
+   "sample_root": "15a7da003eb18270184fa6a22dad57559042de416c49eb39d1082beadc250d49",
+   "seed": {
+    "epoch_id": 106,
+    "block_hash": "fbcfc0f50561cc303cf3449ff9da859509f9ba0ef602239dce18c985b52b772a",
+    "intent_id": "TWITTER_SEARCH",
+    "corpus_version": "4c53342a5b8ed92e40c7e5ba633242a528e3787d3e29331bd59c412ffdfe1bb8",
+    "seed": "6efe6329a9f53c1bfb86b42a2df8085a4f7aef59b9042af901e125a0277512bd"
+   },
+   "candidate_win_rate": 0.72,
+   "candidate_pairs": 25,
+   "incumbent_registration_id": "490",
+   "incumbent_win_rate": 0.68,
+   "incumbent_pairs": 25,
+   "replacement_margin": 0.02,
+   "min_win_rate": 0.7,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "675c4647469e021e184631ad5bf2b68ca518fcdc192100eee439a420a757300c",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "ddf6ea9ce789067df2396b6bb0b4dc5cf792cc781b131703360a8e42bb4f5fd1"
+  },
+  "registered_at": "2026-12-03T04:11:15Z",
+  "updated_at": "2026-12-03T10:44:34Z"
+ }
+}

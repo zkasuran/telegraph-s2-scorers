@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/202
 
-Numbers as of 2026-12-03 08:13 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 9 listed by the official mission map and 7 matched by us as the closest fit. Together they hold 3,848 rows, 3,057 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-04 17:14 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 9 listed by the official mission map and 7 matched by us as the closest fit. Together they hold 3,848 rows, 3,057 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
