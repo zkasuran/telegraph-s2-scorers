@@ -1,13 +1,14 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-06 13:14 UTC",
- "stamp": "20261206T131428Z",
+ "generated_at": "2026-12-06 14:15 UTC",
+ "stamp": "20261206T141548Z",
  "phase": 4,
  "snapshot": {
-  "champions_total": 12,
-  "ours": 5,
+  "champions_total": 13,
+  "ours": 6,
   "held_now": [
+   939,
    943,
    947,
    948,
@@ -15,7 +16,7 @@
    954
   ],
   "next": 6,
-  "file": "phase4/evidence/champions-20261206T131428Z.json"
+  "file": "phase4/evidence/champions-20261206T141548Z.json"
  },
  "also_in_main_packet": [],
  "scorers": [
@@ -95,7 +96,7 @@
     "since": "2026-12-06T11:04:47Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 13:14 UTC"
+   "built_at": "2026-12-06 14:15 UTC"
   },
   {
    "registration_id": 948,
@@ -175,7 +176,7 @@
     "since": "2026-12-06T10:44:26Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 13:14 UTC"
+   "built_at": "2026-12-06 14:15 UTC"
   },
   {
    "registration_id": 951,
@@ -255,7 +256,85 @@
     "since": "2026-12-06T10:14:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 13:14 UTC"
+   "built_at": "2026-12-06 14:15 UTC"
+  },
+  {
+   "registration_id": 939,
+   "intent": "SMART_CONTRACT_AUDIT",
+   "class": "judgment",
+   "description": "Inspects bytecode and smart contract source code for reentrancy, access control, and integer overflows.",
+   "keccak256": "86e339ee56dee3301ee5bbc23c4b38c0c578d337420a86f15583882920e3380f",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/86e339ee56dee3301ee5bbc23c4b38c0c578d337420a86f15583882920e3380f.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_smart_contract_audit_86e339ee/runnable",
+   "registered_at": "2026-12-06T08:14:28Z",
+   "promoted_at": "2026-12-06T13:31:56Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for SMART_CONTRACT_AUDIT at 27 of 29 pairs, beating the foundation (its own score, no adapter) at 23 of 29 (margin 2 pairs, corpus 6a65ace8b284)",
+   "win_rate": 0.9310344827586207,
+   "pairs": 29,
+   "wins": 27,
+   "wilson95": [
+    0.78,
+    0.981
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.7931034482758621,
+    "pairs": 29
+   },
+   "incumbent": null,
+   "seed_epoch": 129,
+   "corpus_version": "6a65ace8b284961be46d8b632999196e764ae7ce63443ec0ee4baf080d8c0af4",
+   "sample_root": "af3e81477b8f939cecc44f851fa06be9fbbd8feaa3385b58428eaaec6a3a44ea",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "TA2-synth-g1a-SMART_CONTRACT_AUDIT.safetensors",
+    "bytes": 6317000,
+    "sha256": "0a6c6a8b94876bcb6fc077eb79d9309b1afc193ad7c42b2043fcd1e51be91d09",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "SMART_CONTRACT_AUDIT",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "synth-g1a",
+    "kind": "a generalist for all Intents, trained on 1,300 pairs from the synth pair set for 2 epochs",
+    "chain": [
+     "synth-g1a"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "synth-g1a",
+     "pairs": 1300,
+     "epochs": 2,
+     "lr": 0.0003
+    }
+   },
+   "missions": [
+    "exchange",
+    "web3-defi"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists SMART_CONTRACT_AUDIT",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-06T13:31:56Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-06 14:15 UTC"
   },
   {
    "registration_id": 943,
@@ -334,7 +413,7 @@
     "since": "2026-12-06T13:08:58Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 13:14 UTC"
+   "built_at": "2026-12-06 14:15 UTC"
   },
   {
    "registration_id": 954,
@@ -415,7 +494,7 @@
     "since": "2026-12-06T10:10:16Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 13:14 UTC"
+   "built_at": "2026-12-06 14:15 UTC"
   }
  ]
 }

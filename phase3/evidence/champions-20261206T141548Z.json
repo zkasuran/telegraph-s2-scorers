@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06 13:14 UTC",
- "canonical_total": 12,
+ "generated_at": "2026-12-06 14:15 UTC",
+ "canonical_total": 13,
  "by_wallet": {
   "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 6,
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 5,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 6,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
  },
  "champions": [
@@ -60,6 +60,15 @@
    "win_rate": 0.9285714285714286,
    "pairs": 28,
    "updated_at": "2026-12-06T10:14:19Z"
+  },
+  {
+   "family": "SMART_CONTRACT_AUDIT",
+   "registration_id": 939,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "86e339ee56dee3301ee5bbc23c4b38c0c578d337420a86f15583882920e3380f",
+   "win_rate": 0.9310344827586207,
+   "pairs": 29,
+   "updated_at": "2026-12-06T13:31:56Z"
   },
   {
    "family": "SSL_VERIFICATION",

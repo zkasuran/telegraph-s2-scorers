@@ -1,12 +1,12 @@
 # Phase 4: every scorer this wallet won on the node's later foundation model
 
-Written 2026-12-06 13:14 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
+Written 2026-12-06 14:15 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
 This page is phase 4: every scorer this wallet won after the node changed its foundation model again on 2026-12-04 at 20:17:06 UTC. That model is MiniCheck DeBERTa v3 large, full fine-tune with reference (hash ec915083...). Each new win is added here when the node decides it.
 
 ## The result in three lines
 
-- This wallet won **5 scorers** in this phase. **5** are canonical today: this wallet holds 5 of the 12 canonical scorers on the node and the next wallet holds 6. Counted from the node's own list at the time above.
-- Every one of the 5 was promoted by the node on its hidden sample, with a result of at least 77% on 23 to 30 pairs. The node's record for each is in its folder.
+- This wallet won **6 scorers** in this phase. **6** are canonical today: this wallet holds 6 of the 13 canonical scorers on the node and the next wallet holds 6. Counted from the node's own list at the time above.
+- Every one of the 6 was promoted by the node on its hidden sample, with a result of at least 77% on 23 to 30 pairs. The node's record for each is in its folder.
 - None of them shows rows of our own uploads in its lineage by our check, which found such rows elsewhere on 2 December. [INTEGRITY.md](phase4/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
@@ -21,13 +21,14 @@ python3 verify_phase4.py --dominance     # canonical scorers per wallet, from th
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 5 scorers
+## The 6 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage | Status today |
 |---|---|---|---|---|---|---|
 | [EMAIL_SECURITY](phase4/scorers/EMAIL_SECURITY-947) | 947 | 24 of 28 = 85.71% | first Canonical, foundation alone at 78.57% | synth-g1b | 0 | canonical |
 | [LIQUIDITY_DEPTH_VERIFY](phase4/scorers/LIQUIDITY_DEPTH_VERIFY-948) | 948 | 23 of 30 = 76.67% | first Canonical, foundation alone at 70.00% | synth-g1b | 0 | canonical |
 | [LLM_OUTPUT_EVALUATION](phase4/scorers/LLM_OUTPUT_EVALUATION-951) | 951 | 26 of 28 = 92.86% | first Canonical, foundation alone at 53.57% | synth-g1b | 0 | canonical |
+| [SMART_CONTRACT_AUDIT](phase4/scorers/SMART_CONTRACT_AUDIT-939) | 939 | 27 of 29 = 93.10% | first Canonical, foundation alone at 79.31% | synth-g1a | 0 | canonical |
 | [TASK_EXECUTION_QUALITY](phase4/scorers/TASK_EXECUTION_QUALITY-943) | 943 | 29 of 30 = 96.67% | first Canonical, foundation alone at 83.33% | synth-g1a | 0 | canonical |
 | [URL_SAFE](phase4/scorers/URL_SAFE-954) | 954 | 20 of 23 = 86.96% | incumbent 956 at 78.26% (ours) | synth-g1a | 0 | canonical |
 

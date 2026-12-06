@@ -1,0 +1,46 @@
+{
+ "wasm": {
+  "registration_id": 939,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "SMART_CONTRACT_AUDIT",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/86e339ee56dee3301ee5bbc23c4b38c0c578d337420a86f15583882920e3380f.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_smart_contract_audit_86e339ee/runnable",
+  "wasm_hash": "86e339ee56dee3301ee5bbc23c4b38c0c578d337420a86f15583882920e3380f",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.9310345,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for SMART_CONTRACT_AUDIT at 27 of 29 pairs, beating the foundation (its own score, no adapter) at 23 of 29 (margin 2 pairs, corpus 6a65ace8b284)",
+   "corpus_version": "6a65ace8b284961be46d8b632999196e764ae7ce63443ec0ee4baf080d8c0af4",
+   "sample_root": "af3e81477b8f939cecc44f851fa06be9fbbd8feaa3385b58428eaaec6a3a44ea",
+   "seed": {
+    "epoch_id": 129,
+    "block_hash": "9c48039e76068a63403d7a3a74f436cfefc43edfab5425bd07d4e5bdcc72ef96",
+    "intent_id": "SMART_CONTRACT_AUDIT",
+    "corpus_version": "6a65ace8b284961be46d8b632999196e764ae7ce63443ec0ee4baf080d8c0af4",
+    "seed": "b67c705726091a1ee1926e605a6477229f111760c70709a9d78939558f2491b2"
+   },
+   "candidate_win_rate": 0.9310344827586207,
+   "candidate_pairs": 29,
+   "opponent": "foundation",
+   "baseline_hash": "f9cc146cdae9f36df1829dddf99752aa044111e36e19bfc1d381d43c754192a8",
+   "incumbent_win_rate": 0.7931034482758621,
+   "incumbent_pairs": 29,
+   "replacement_margin_pairs": 2,
+   "min_win_rate": 0,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 2,
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "79f07de3c3650030ce2e0c2e53d1de73bf9476ce52ebac12e145c0ddc0343de3"
+  },
+  "registered_at": "2026-12-06T08:14:28Z",
+  "updated_at": "2026-12-06T13:31:56Z"
+ }
+}
