@@ -1,0 +1,32 @@
+# EMAIL_SECURITY scorer, registration 947 (phase 3)
+
+Intent EMAIL_SECURITY (class judgment). The node's own definition: https://devnode.telegraphprotocol.com/engine/v1/intents, family EMAIL_SECURITY.
+
+Check it: `python3 verify_phase3.py --id 947` from the repository root. Add `--download` to fetch the package and compare its hash.
+
+## The node's result
+
+- Decision: promoted: first Canonical for EMAIL_SECURITY at 24 of 28 pairs, beating the foundation (its own score, no adapter) at 22 of 28 (margin 2 pairs, corpus 16cba76579ba)
+- Result: 24 of 28 pairs = 85.71% on the node's hidden sample (95% interval 68% to 94%).
+- First Canonical for this Intent. The baseline is the foundation model scoring on its own, with no adapter: it reached 78.57% on 28 pairs. This scorer reached 85.71% on 28 pairs. The node needs a margin of 2 pairs over that baseline.
+- Sample: seed epoch 129, corpus 16cba76579ba, sample root 397405e4660c.
+- Registered 2026-12-06. Canonical and active since 2026-12-06 (11:04:47 UTC). Status when this folder was written (2026-12-06 11:10 UTC): canonical and active.
+- The node's own record: https://devnode.telegraphprotocol.com/api/wasm/947 (saved beside this file as `node-record.json`).
+
+## The package
+
+- Package file: TA3-synth-g1b-EMAIL_SECURITY.safetensors, 6.3 MB. The registered bytes are at the URL below.
+- Registered keccak256: 2b87ce882cfd20caceaf0749a1e8013d29dc6ad913cb33ca20b9db9cbd7faaf5.
+- Registered at https://tga1.zkasuran.dev/_pkg/2b87ce882cfd20caceaf0749a1e8013d29dc6ad913cb33ca20b9db9cbd7faaf5.safetensors (runnable endpoint https://tga1.zkasuran.dev/_s2o_email_security_2b87ce88/runnable).
+- Format header of the package: lora-v2, class judgment, LoRA rank 8, alpha 16, up to 512 tokens on minicheck-deberta-v3-large.
+
+## How it was made
+
+- Adapter synth-g1b, a generalist for all Intents, trained on 1,300 pairs from the synth pair set for 2 epochs and started from synth-g1a. Warm start chain, newest first: synth-g1b, then synth-g1a. Rows of our own uploads found in its lineage for this Intent: 0 (found by prompt match, see INTEGRITY.md for what that can and cannot show).
+- The data and the training of the adapters are described in [GUIDE.md](../../GUIDE.md).
+
+## Limits
+
+- The node's sample is hidden and small (28 pairs), so the interval above is wide.
+- We kept no separate audit of this package that we would put next to the node's result. The node's decision is the evidence.
+- A newer scorer can replace this one at any time. `verify_phase3.py` says so when that happens.

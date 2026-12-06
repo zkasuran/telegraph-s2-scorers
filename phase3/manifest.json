@@ -1,18 +1,19 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-06 10:59 UTC",
- "stamp": "20261206T105936Z",
+ "generated_at": "2026-12-06 11:10 UTC",
+ "stamp": "20261206T111046Z",
  "snapshot": {
-  "champions_total": 10,
-  "ours": 3,
+  "champions_total": 11,
+  "ours": 4,
   "held_now": [
+   947,
    948,
    951,
    954
   ],
   "next": 6,
-  "file": "phase3/evidence/champions-20261206T105936Z.json"
+  "file": "phase3/evidence/champions-20261206T111046Z.json"
  },
  "also_in_main_packet": [
   326
@@ -1045,6 +1046,84 @@
    }
   },
   {
+   "registration_id": 947,
+   "intent": "EMAIL_SECURITY",
+   "class": "judgment",
+   "description": "Query supplies a domain or an email message and asks about mail authentication and spoofing: SPF, DKIM and DMARC records, header anomalies, malicious attachments. Example: \"Does example.com publish valid SPF, DKIM and DMARC records, and do these message headers indicate spoofing?\" \u2192 EMAIL_SECURITY_GENERAL. Not: \"Is the link inside that email on a blocklist?\" (URL reputation) \u2192 URL_SAFE_GENERAL. Not: \"Is the attached binary malicious?\" (a file verdict) \u2192 MALWARE_DETECTION_HASH.",
+   "keccak256": "2b87ce882cfd20caceaf0749a1e8013d29dc6ad913cb33ca20b9db9cbd7faaf5",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/2b87ce882cfd20caceaf0749a1e8013d29dc6ad913cb33ca20b9db9cbd7faaf5.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_email_security_2b87ce88/runnable",
+   "registered_at": "2026-12-06T08:14:28Z",
+   "promoted_at": "2026-12-06T11:04:47Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for EMAIL_SECURITY at 24 of 28 pairs, beating the foundation (its own score, no adapter) at 22 of 28 (margin 2 pairs, corpus 16cba76579ba)",
+   "win_rate": 0.8571428571428571,
+   "pairs": 28,
+   "wins": 24,
+   "wilson95": [
+    0.685,
+    0.943
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.7857142857142857,
+    "pairs": 28
+   },
+   "incumbent": null,
+   "seed_epoch": 129,
+   "corpus_version": "16cba76579ba88ab37a47fa84ccb74620f3901c270f7d7db2ed5d757e2a509f0",
+   "sample_root": "397405e4660c904e0cda6a2a6e817a684a79e2503e83433b7fbbf6dbe040cfd0",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "TA3-synth-g1b-EMAIL_SECURITY.safetensors",
+    "bytes": 6316992,
+    "sha256": "e56c4e38f703ba70b0b1bde075f71d4bedb4241c02c8faa236615bf364bf6a42",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "EMAIL_SECURITY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "synth-g1b",
+    "kind": "a generalist for all Intents, trained on 1,300 pairs from the synth pair set for 2 epochs and started from synth-g1a",
+    "chain": [
+     "synth-g1b",
+     "synth-g1a"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "synth-g1b",
+     "pairs": 1300,
+     "epochs": 2,
+     "lr": 0.0002
+    }
+   },
+   "missions": [
+    "model-economy"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "EMAIL_SECURITY is not in any mission list. Closest fit: supply-chain and code checks priced per request",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-06T11:04:47Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-06 11:10 UTC"
+  },
+  {
    "registration_id": 765,
    "intent": "EVENT_OUTCOME_RESOLUTION",
    "class": "judgment",
@@ -1802,7 +1881,7 @@
     "since": "2026-12-06T10:44:26Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 10:59 UTC"
+   "built_at": "2026-12-06 11:10 UTC"
   },
   {
    "registration_id": 478,
@@ -1961,7 +2040,7 @@
     "since": "2026-12-06T10:14:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 10:59 UTC"
+   "built_at": "2026-12-06 11:10 UTC"
   },
   {
    "registration_id": 503,
@@ -4140,7 +4219,7 @@
     "since": "2026-12-06T10:10:16Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 10:59 UTC"
+   "built_at": "2026-12-06 11:10 UTC"
   },
   {
    "registration_id": 734,

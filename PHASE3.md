@@ -1,12 +1,12 @@
 # Phase 3: every scorer this wallet held after the foundation change of 27 November
 
-Written 2026-12-06 10:59 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
+Written 2026-12-06 11:10 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
 This page is phase 3: every scorer this wallet held on the node from 28 November on, each with its status on the node today. The node changed its foundation model again on 2026-12-04 at 20:17:06 UTC and listed every scorer built for the earlier one as superseded. Scorers won after that are added here as the node decides them. They are the final phase of this entry.
 
 ## The result in three lines
 
-- This wallet held **61 scorers** in this phase. **3** are canonical today: this wallet holds 3 of the 10 canonical scorers on the node and the next wallet holds 6. Counted from the node's own list at the time above.
-- Every one of the 61 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
+- This wallet held **62 scorers** in this phase. **4** are canonical today: this wallet holds 4 of the 11 canonical scorers on the node and the next wallet holds 6. Counted from the node's own list at the time above.
+- Every one of the 62 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
 - None of them shows rows of our own uploads in its lineage by our check, which found such rows elsewhere on 2 December. [INTEGRITY.md](phase3/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
@@ -21,7 +21,7 @@ python3 verify_phase3.py --dominance     # canonical scorers per wallet, from th
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 61 scorers
+## The 62 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage | Status today |
 |---|---|---|---|---|---|---|
@@ -39,6 +39,7 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [DNS_RECORD_LOOKUP](phase3/scorers/DNS_RECORD_LOOKUP-760) | 760 | 24 of 29 = 82.76% | incumbent 753 at 75.86% (ours) | real-c3 | 0 | replaced 2026-12-04 |
 | [DOCUMENT_AUTHENTICITY](phase3/scorers/DOCUMENT_AUTHENTICITY-656) | 656 | 22 of 28 = 78.57% | incumbent 544 at 71.43% (ours) | real-c5 | 0 | replaced 2026-12-04 |
 | [EMAIL_SECURITY](phase3/scorers/EMAIL_SECURITY-630) | 630 | 24 of 28 = 85.71% | first Canonical | real-c1 | 0 | replaced 2026-12-04 |
+| [EMAIL_SECURITY](phase3/scorers/EMAIL_SECURITY-947) | 947 | 24 of 28 = 85.71% | first Canonical | synth-g1b | 0 | canonical |
 | [EVENT_OUTCOME_RESOLUTION](phase3/scorers/EVENT_OUTCOME_RESOLUTION-765) | 765 | 22 of 30 = 73.33% | incumbent 534 at 53.33% (ours) | real-c6 | 0 | replaced 2026-12-04 |
 | [GAME_RESULT](phase3/scorers/GAME_RESULT-661) | 661 | 21 of 30 = 70.00% | incumbent 577 at 63.33% (ours) | real-c5 | 0 | replaced 2026-12-04 |
 | [GAS_PRICE](phase3/scorers/GAS_PRICE-695) | 695 | 22 of 26 = 84.62% | first Canonical | real-c5 | 0 | replaced 2026-12-04 |
