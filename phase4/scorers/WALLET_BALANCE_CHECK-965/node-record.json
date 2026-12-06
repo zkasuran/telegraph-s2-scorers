@@ -1,0 +1,46 @@
+{
+ "wasm": {
+  "registration_id": 965,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "WALLET_BALANCE_CHECK",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/ad68e8a8f0e42d1362347697bbbcf3730a284706b28320d680f9b485d1e9ea5f.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_wallet_balance_check_ad68e8a8/runnable",
+  "wasm_hash": "ad68e8a8f0e42d1362347697bbbcf3730a284706b28320d680f9b485d1e9ea5f",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.84,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for WALLET_BALANCE_CHECK at 21 of 25 pairs, beating the foundation (its own score, no adapter) at 14 of 25 (margin 2 pairs, corpus 490f5632372d)",
+   "corpus_version": "490f5632372dc7f0d4213b4ed1aac35c444faca01c91a173d7ca25445f3f5732",
+   "sample_root": "9bc76093af70d1d53667a81fa92f3627481afaf5e53eb18a4d7539c2247ed702",
+   "seed": {
+    "epoch_id": 130,
+    "block_hash": "25b4ab12993c5e981bb49ba6fee4c336a59dd20c63a161b86f6d991934eae33c",
+    "intent_id": "WALLET_BALANCE_CHECK",
+    "corpus_version": "490f5632372dc7f0d4213b4ed1aac35c444faca01c91a173d7ca25445f3f5732",
+    "seed": "9db6037a1e86fad42eafd917462399f632eefba5d78e2542ab9bb8fc8f210b18"
+   },
+   "candidate_win_rate": 0.84,
+   "candidate_pairs": 25,
+   "opponent": "foundation",
+   "baseline_hash": "f9cc146cdae9f36df1829dddf99752aa044111e36e19bfc1d381d43c754192a8",
+   "incumbent_win_rate": 0.56,
+   "incumbent_pairs": 25,
+   "replacement_margin_pairs": 2,
+   "min_win_rate": 0,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "c370fbfb0834d1d50ee4c4ecca9e44d43bb459d7eb23744107dfd00d80417593"
+  },
+  "registered_at": "2026-12-06T08:20:52Z",
+  "updated_at": "2026-12-06T19:53:10Z"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "wasm": {
+  "registration_id": 980,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "WEATHER_FORECAST",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/33bb4a2ff50f26a6da9069028a305b43cbb0bfe30ca7e7b0aec5e71a674c3926.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_weather_forecast_33bb4a2f/runnable",
+  "wasm_hash": "33bb4a2ff50f26a6da9069028a305b43cbb0bfe30ca7e7b0aec5e71a674c3926",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.8,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for WEATHER_FORECAST at 24 of 30 pairs, beating the foundation (its own score, no adapter) at 21 of 30 (margin 2 pairs, corpus 689c1b0a8e79)",
+   "corpus_version": "689c1b0a8e79b2a2fb416611219f67a16c1d6a90167b91470d024085195cd1a6",
+   "sample_root": "ff723fbf390aa39b185912ea991114836d858b43f0f8f7f8468a890e4bde726c",
+   "seed": {
+    "epoch_id": 132,
+    "block_hash": "28e3f0b7e47ad709f7eca8829dc47d3d866ba5213854b0d2d8edb0acee552a46",
+    "intent_id": "WEATHER_FORECAST",
+    "corpus_version": "689c1b0a8e79b2a2fb416611219f67a16c1d6a90167b91470d024085195cd1a6",
+    "seed": "d08827a759a441f9d2391e3e63c5c2a64ca2ccab93d37bdffdeab13a2b811e1b"
+   },
+   "candidate_win_rate": 0.8,
+   "candidate_pairs": 30,
+   "candidate_child_win_rates": {
+    "WEATHER_FORECAST_GENERAL": 0.8,
+    "WEATHER_FORECAST_VERIFY_GENERAL": 0.8
+   },
+   "candidate_child_pairs": {
+    "WEATHER_FORECAST_GENERAL": 15,
+    "WEATHER_FORECAST_VERIFY_GENERAL": 15
+   },
+   "opponent": "foundation",
+   "baseline_hash": "f9cc146cdae9f36df1829dddf99752aa044111e36e19bfc1d381d43c754192a8",
+   "incumbent_win_rate": 0.7,
+   "incumbent_pairs": 30,
+   "replacement_margin_pairs": 2,
+   "min_win_rate": 0,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "06b590829a9f6830415d8631ceea1aeb393659bbbcf8f74ffbb03627c520e222"
+  },
+  "registered_at": "2026-12-06T15:29:40Z",
+  "updated_at": "2026-12-06T22:10:00Z"
+ }
+}

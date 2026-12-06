@@ -1,12 +1,12 @@
 # Phase 4: every scorer this wallet won on the node's later foundation model
 
-Written 2026-12-06 17:14 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
+Written 2026-12-06 23:10 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
 This page is phase 4: every scorer this wallet won after the node changed its foundation model again on 2026-12-04 at 20:17:06 UTC. That model is MiniCheck DeBERTa v3 large, full fine-tune with reference (hash ec915083...). Each new win is added here when the node decides it.
 
 ## The result in three lines
 
-- This wallet won **8 scorers** in this phase. **8** are canonical today: this wallet holds 8 of the 15 canonical scorers on the node and the next wallet holds 6. Counted from the node's own list at the time above.
-- Every one of the 8 was promoted by the node on its hidden sample, with a result of at least 77% on 22 to 30 pairs. The node's record for each is in its folder.
+- This wallet won **12 scorers** in this phase. **12** are canonical today: this wallet holds 12 of the 19 canonical scorers on the node and the next wallet holds 6. Counted from the node's own list at the time above.
+- Every one of the 12 was promoted by the node on its hidden sample, with a result of at least 77% on 22 to 30 pairs. The node's record for each is in its folder.
 - None of them shows rows of our own uploads in its lineage by our check, which found such rows elsewhere on 2 December. [INTEGRITY.md](phase4/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
@@ -21,18 +21,22 @@ python3 verify_phase4.py --dominance     # canonical scorers per wallet, from th
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 8 scorers
+## The 12 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage | Status today |
 |---|---|---|---|---|---|---|
 | [API_HEALTH_CHECK](phase4/scorers/API_HEALTH_CHECK-885) | 885 | 27 of 30 = 90.00% | first Canonical, foundation alone at 80.00% | synth-g1a | 0 | canonical |
 | [CONTENT_EXTRACTION](phase4/scorers/CONTENT_EXTRACTION-889) | 889 | 22 of 22 = 100.00% | first Canonical, foundation alone at 81.82% | synth-g1a | 0 | canonical |
 | [EMAIL_SECURITY](phase4/scorers/EMAIL_SECURITY-947) | 947 | 24 of 28 = 85.71% | first Canonical, foundation alone at 78.57% | synth-g1b | 0 | canonical |
+| [GRID_POWER_PRICE](phase4/scorers/GRID_POWER_PRICE-901) | 901 | 20 of 23 = 86.96% | first Canonical, foundation alone at 73.91% | synth-g1a | 0 | canonical |
 | [LIQUIDITY_DEPTH_VERIFY](phase4/scorers/LIQUIDITY_DEPTH_VERIFY-948) | 948 | 23 of 30 = 76.67% | first Canonical, foundation alone at 70.00% | synth-g1b | 0 | canonical |
 | [LLM_OUTPUT_EVALUATION](phase4/scorers/LLM_OUTPUT_EVALUATION-951) | 951 | 26 of 28 = 92.86% | first Canonical, foundation alone at 53.57% | synth-g1b | 0 | canonical |
 | [SMART_CONTRACT_AUDIT](phase4/scorers/SMART_CONTRACT_AUDIT-939) | 939 | 27 of 29 = 93.10% | first Canonical, foundation alone at 79.31% | synth-g1a | 0 | canonical |
 | [TASK_EXECUTION_QUALITY](phase4/scorers/TASK_EXECUTION_QUALITY-943) | 943 | 29 of 30 = 96.67% | first Canonical, foundation alone at 83.33% | synth-g1a | 0 | canonical |
 | [URL_SAFE](phase4/scorers/URL_SAFE-954) | 954 | 20 of 23 = 86.96% | incumbent 956 at 78.26% (ours) | synth-g1a | 0 | canonical |
+| [WALLET_BALANCE_CHECK](phase4/scorers/WALLET_BALANCE_CHECK-965) | 965 | 21 of 25 = 84.00% | first Canonical, foundation alone at 56.00% | synth-g1a | 0 | canonical |
+| [WEATHER_FORECAST](phase4/scorers/WEATHER_FORECAST-980) | 980 | 24 of 30 = 80.00% | first Canonical, foundation alone at 70.00% | ? | n/a | canonical |
+| [WEB_SEARCH](phase4/scorers/WEB_SEARCH-964) | 964 | 25 of 30 = 83.33% | first Canonical, foundation alone at 70.00% | synth-g1a | 0 | canonical |
 
 "Our rows in its lineage" counts rows of our own uploads for that Intent in the training data of the adapter and its ancestors, found by prompt match. 0 is a floor, not a proof. "Status today" is read from the node when this page is built.
 

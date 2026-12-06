@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06 17:14 UTC",
- "canonical_total": 15,
+ "generated_at": "2026-12-06 23:10 UTC",
+ "canonical_total": 19,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 8,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 12,
   "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 6,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
  },
@@ -60,6 +60,15 @@
    "win_rate": null,
    "pairs": null,
    "updated_at": "2026-11-19T22:10:52Z"
+  },
+  {
+   "family": "GRID_POWER_PRICE",
+   "registration_id": 901,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "2453a7dcf463071f519af33dbd0f327da957646af3eeeadd7322028ef33aa807",
+   "win_rate": 0.8695652173913043,
+   "pairs": 23,
+   "updated_at": "2026-12-06T17:14:35Z"
   },
   {
    "family": "LIQUIDITY_DEPTH_VERIFY",
@@ -134,6 +143,15 @@
    "updated_at": "2026-12-06T10:10:16Z"
   },
   {
+   "family": "WALLET_BALANCE_CHECK",
+   "registration_id": 965,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "ad68e8a8f0e42d1362347697bbbcf3730a284706b28320d680f9b485d1e9ea5f",
+   "win_rate": 0.84,
+   "pairs": 25,
+   "updated_at": "2026-12-06T19:53:10Z"
+  },
+  {
    "family": "WEATHER_CHECK",
    "registration_id": 150,
    "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
@@ -141,6 +159,24 @@
    "win_rate": null,
    "pairs": null,
    "updated_at": "2026-11-19T22:10:54Z"
+  },
+  {
+   "family": "WEATHER_FORECAST",
+   "registration_id": 980,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "33bb4a2ff50f26a6da9069028a305b43cbb0bfe30ca7e7b0aec5e71a674c3926",
+   "win_rate": 0.8,
+   "pairs": 30,
+   "updated_at": "2026-12-06T22:10:00Z"
+  },
+  {
+   "family": "WEB_SEARCH",
+   "registration_id": 964,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "9b5dc1f0410066ec2265b49edb6192d50867ea47cf6b8ec69dd1d87f80aeed80",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "updated_at": "2026-12-06T19:47:19Z"
   }
  ]
 }
