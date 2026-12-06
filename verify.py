@@ -127,6 +127,10 @@ def check_scorer(man, s, r, download):
             # the node writes this exact wording for scorers that were live when it changed its foundation model
             chk(node["stage"] == "replaced" and why.startswith("foundation_updated: built for foundation"),
                 "stage is replaced by the foundation change (it was canonical until then)")
+        elif s["role"] == "current":
+            # canonical until the node changed its foundation model on 4 December and wrote this reason on every scorer it replaced then
+            chk(node["stage"] == "replaced" and why.startswith("foundation_updated: built for foundation"),
+                "stage is replaced by the foundation change of 4 December (it was canonical until then)")
         else:
             chk(node["stage"] == "replaced", "stage is replaced (it lost its place before the foundation change)")
     if download:
@@ -142,10 +146,13 @@ def dominance(man, r):
     print("dominance: reading the whole list from the node")
     data = get(f"{man['node']}/api/wasm")
     change = man["change_at"]
+    # The node changed its foundation model again on 4 December and wrote the same kind of reason on the scorers it replaced then.
+    # Only the reason that names the foundation of the 27 November change belongs to this count.
+    mark = "foundation_updated: built for foundation " + (man.get("foundation_before") or "")[:16]
     count = {}
     for v in data["intents"].values():
         for e in v["entries"]:
-            was = (e.get("rejection_reason") or "").startswith("foundation_updated: built for foundation")
+            was = (e.get("rejection_reason") or "").startswith(mark)
             still = e["stage"] == "canonical" and e["activation_status"] == "active" and e["registered_at"] < change
             if was or still:
                 count[e["author_address"]] = count.get(e["author_address"], 0) + 1

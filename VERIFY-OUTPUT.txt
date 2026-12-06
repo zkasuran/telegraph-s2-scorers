@@ -1,4 +1,4 @@
-verify.py run on 2026-11-30 17:16:30 UTC against https://devnode.telegraphprotocol.com
+verify.py run on 2026-12-06 07:22:00 UTC against https://devnode.telegraphprotocol.com
 
 $ python3 verify.py
 #326 KEYWORD_EXTRACTION
@@ -8,7 +8,7 @@ $ python3 verify.py
   ok    node decision is first_canonical
   ok    node result is 19 of 23 pairs (82.61%)
   ok    node reason starts with 'promoted:'
-  ok    stage is canonical and active today
+  ok    stage is replaced by the foundation change of 4 December (it was canonical until then)
 #89 TASK_EXECUTION_QUALITY
   ok    author is 0x8b22...5287
   ok    intent is TASK_EXECUTION_QUALITY
@@ -127,6 +127,6 @@ dominance: reading the whole list from the node
    0xd38e50...3190    1
    total canonical scorers just before 2026-11-27T18:42:32Z: 29
   ok    counts match the saved lists
-   today: 14 canonical scorers on the node, 1 of them from this wallet
+   today: 7 canonical scorers on the node, 0 of them from this wallet
 
 all checks passed

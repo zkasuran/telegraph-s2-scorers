@@ -11,11 +11,12 @@ Check it: `python3 verify_phase3.py --id 478` from the repository root. Add `--d
 - Won against the incumbent, registration 292 (another wallet's scorer), which scored 66.67% on 30 pairs. This scorer reached 90.00% on 30 pairs. The node needs the incumbent's score plus 2 points.
 - Sample: seed epoch 94, corpus 12141253a2a1, sample root ec6f5050316c.
 - Registered 2026-12-01. Canonical and active since 2026-12-01 (16:43:51 UTC). Status when this folder was written (2026-12-04 17:20 UTC): canonical and active.
+- Status today: stage replaced, status superseded since 2026-12-04 at 20:17:05 UTC. The node's reason: the scorer was built for the foundation model that ran before the change (foundation_updated).
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/478 (saved beside this file as `node-record.json`).
 
 ## The package
 
-- File on our laptop: w3-LLM_OUTPUT_EVALUATION.safetensors, 12.6 MB.
+- Package file: w3-LLM_OUTPUT_EVALUATION.safetensors, 12.6 MB. The registered bytes are at the URL below.
 - Registered keccak256: c8c6479cd5002f173d2da92066f68e5c0043b4927ccb454c65127268c0b8a145.
 - Registered at https://tga1.zkasuran.dev/_pkg/c8c6479cd5002f173d2da92066f68e5c0043b4927ccb454c65127268c0b8a145.safetensors (runnable endpoint https://tga1.zkasuran.dev/_s2o_llm_output_evaluation_c8c6479c/runnable).
 - Format header of the package: lora-v2, class judgment, LoRA rank 16, alpha 32, up to 512 tokens on minicheck-deberta-v3-large.

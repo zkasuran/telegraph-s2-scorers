@@ -3,8 +3,8 @@
 Entry for the Telegraph Season II hackathon, track Evaluators (the form calls it WASM). Wallet `0x8b22...5287`, Telegraph devnode on the Ethereum Sepolia testnet. Solo entry by zkasuran.
 
 
-Phase 3 (added on 2 December, refreshed once more before the end): the scorers this wallet holds today on the new foundation model are in [PHASE3.md](PHASE3.md). This README keeps phases 1 and 2.
 
+Phase 3 (added on 2 December and kept up to date): every scorer this wallet held after the foundation change of 27 November, each with its status on the node today, is in [PHASE3.md](PHASE3.md). Scorers won on the foundation of 4 December are added there as the final phase. This README keeps phases 1 and 2.
 
 Eval material (added on 3 December): the evaluation rows signed with a second wallet of the same owner, one page per Intent and per mission, are in [eval-material/README.md](eval-material/README.md). `verify_eval.py` repeats the counts.
 
@@ -32,7 +32,7 @@ Each one has a folder with its own README, the node's record and the facts behin
 
 | Intent | Registration | Node result | Compared with | Status | Missions |
 |---|---|---|---|---|---|
-| [KEYWORD_EXTRACTION](scorers/KEYWORD_EXTRACTION-326) | 326 | 19 of 23 = 82.61% | first Canonical | canonical now | Personal Agent (closest fit) |
+| [KEYWORD_EXTRACTION](scorers/KEYWORD_EXTRACTION-326) | 326 | 19 of 23 = 82.61% | first Canonical | replaced 2026-12-04 (foundation change) | Personal Agent (closest fit) |
 | [TASK_EXECUTION_QUALITY](scorers/TASK_EXECUTION_QUALITY-89) | 89 | 29 of 30 = 96.67% | first Canonical | replaced 27 Nov (foundation change) | Autonomous Systems, Mining and Power, Model Economy, Personal Agent, Stablecoin |
 | [CODE_REVIEW](scorers/CODE_REVIEW-90) | 90 | 25 of 26 = 96.15% | first Canonical | replaced 27 Nov (foundation change) | Exchange, Model Economy |
 | [URL_SCAN](scorers/URL_SCAN-91) | 91 | 29 of 29 = 100.00% | first Canonical | replaced 27 Nov (foundation change) | Consumer Platform, Personal Agent (closest fit) |

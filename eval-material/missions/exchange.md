@@ -2,14 +2,14 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/189
 
-Numbers as of 2026-12-04 17:14 UTC. 11 Intents with rows from wallet `0xDB6c...7777` serve this mission: 11 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,718 rows, 2,579 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-06 06:58 UTC. 11 Intents with rows from wallet `0xDB6c...7777` serve this mission: 11 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,718 rows, 2,579 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
 | Intent | Rows | Eligible | Waiting under a limit | Pool contributors |
 |---|---|---|---|---|
 | [SOCIAL_BOT_DETECTION_GENERAL](../intents/SOCIAL_BOT_DETECTION_GENERAL.md) | 960 | 174 | 786 | 3 |
-| [SANCTIONS_SCREENING_MATCH_GENERAL](../intents/SANCTIONS_SCREENING_MATCH_GENERAL.md) | 710 | 707 | 0 | 17 |
+| [SANCTIONS_SCREENING_MATCH_GENERAL](../intents/SANCTIONS_SCREENING_MATCH_GENERAL.md) | 710 | 707 | 0 | 18 |
 | [SECURITY_REVIEW_GENERAL](../intents/SECURITY_REVIEW_GENERAL.md) | 676 | 632 | 0 | 12 |
 | [ONCHAIN_METRIC_VERIFY_GENERAL](../intents/ONCHAIN_METRIC_VERIFY_GENERAL.md) | 511 | 258 | 253 | 8 |
 | [CODE_REVIEW_GENERAL](../intents/CODE_REVIEW_GENERAL.md) | 328 | 328 | 0 | 16 |

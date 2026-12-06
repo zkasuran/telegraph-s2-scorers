@@ -11,11 +11,12 @@ Check it: `python3 verify_phase3.py --id 360` from the repository root. Add `--d
 - No incumbent existed for this Intent, so this is new coverage: the first Canonical. The baseline is the node's floor of 70%. This result is 13.3 points above it.
 - Sample: seed epoch 91, corpus f7ac5233e5dc, sample root 8d05013e029c.
 - Registered 2026-12-01. Canonical and active since 2026-12-01 (05:36:43 UTC). Status when this folder was written (2026-12-04 17:20 UTC): canonical and active.
+- Status today: stage replaced, status superseded since 2026-12-04 at 20:17:06 UTC. The node's reason: the scorer was built for the foundation model that ran before the change (foundation_updated).
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/360 (saved beside this file as `node-record.json`).
 
 ## The package
 
-- File on our laptop: CHATBOT_CONVERSATION.safetensors, 6.3 MB.
+- Package file: CHATBOT_CONVERSATION.safetensors, 6.3 MB. The registered bytes are at the URL below.
 - Registered keccak256: 74f8b9a808206886bca03e59d46f4795d66942535a4ae7f5495240b6582c3662.
 - Registered at https://tga1.zkasuran.dev/_pkg/74f8b9a808206886bca03e59d46f4795d66942535a4ae7f5495240b6582c3662.safetensors (runnable endpoint https://tga1.zkasuran.dev/_s2o_chatbot_conversation_74f8b9a8/runnable).
 - Format header of the package: lora-v2, class judgment, LoRA rank 8, alpha 16, up to 512 tokens on minicheck-deberta-v3-large.

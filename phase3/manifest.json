@@ -1,13 +1,14 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-04 17:20 UTC",
- "stamp": "20261204T172030Z",
+ "generated_at": "2026-12-06 07:22 UTC",
+ "stamp": "20261206T072214Z",
  "snapshot": {
-  "champions_total": 74,
-  "ours": 58,
-  "next": 10,
-  "file": "phase3/evidence/champions-20261204T172030Z.json"
+  "champions_total": 7,
+  "ours": 0,
+  "held_now": [],
+  "next": 6,
+  "file": "phase3/evidence/champions-20261206T072214Z.json"
  },
  "also_in_main_packet": [
   326
@@ -67,7 +68,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "ACADEMIC_SEARCH is not in any mission list. Closest fit: answers an assistant buys to finish a task",
-   "ledger_keccak_matches": null
+   "ledger_keccak_matches": null,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 659,
@@ -135,7 +144,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "AI_TEXT_DETECTION is not in any mission list. Closest fit: answers an assistant buys to finish a task",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 654,
@@ -203,7 +220,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "API_HEALTH_CHECK is not in any mission list. Closest fit: supply-chain and code checks priced per request",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 360,
@@ -261,7 +286,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists CHATBOT_CONVERSATION",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 411,
@@ -324,7 +357,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "CHAT_COMPLETION is not in any mission list. Closest fit: answers an assistant buys to finish a task",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 671,
@@ -388,7 +429,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists CODE_REVIEW",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 410,
@@ -452,7 +501,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists CONTENT_EXTRACTION",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 354,
@@ -515,7 +572,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists CONTENT_MODERATION",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:05Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 664,
@@ -585,7 +650,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists CONTRACT_OBLIGATION_AUDIT",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 665,
@@ -655,7 +728,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists CORPORATE_REGISTRY_LOOKUP",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 781,
@@ -724,7 +805,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists CRYPTO_YIELD_RATE",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 760,
@@ -792,7 +881,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "DNS_RECORD_LOOKUP is not in any mission list. Closest fit: supply-chain and code checks priced per request",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:05Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 656,
@@ -862,7 +959,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists DOCUMENT_AUTHENTICITY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 630,
@@ -925,7 +1030,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "EMAIL_SECURITY is not in any mission list. Closest fit: supply-chain and code checks priced per request",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 765,
@@ -995,7 +1108,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists EVENT_OUTCOME_RESOLUTION",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 661,
@@ -1063,7 +1184,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "GAME_RESULT is not in any mission list. Closest fit: outcomes that settle conditional contracts",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 695,
@@ -1126,7 +1255,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists GAS_PRICE",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:05Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 631,
@@ -1198,7 +1335,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists GRID_POWER_PRICE",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 653,
@@ -1268,7 +1413,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists IMAGE_CAPTIONING",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 599,
@@ -1337,7 +1490,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "INVOICE_LEDGER_RECONCILE is not in any mission list. Closest fit: payment, rate and ledger checks for on-chain money",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 475,
@@ -1401,7 +1562,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "no mission lists these intents. Closest fit: a general answer an assistant can buy",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 326,
@@ -1459,7 +1628,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "KEYWORD_EXTRACTION is not in any mission list. Closest fit: answers an assistant buys to finish a task",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 530,
@@ -1533,7 +1710,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists LANGUAGE_TRANSLATION",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:05Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 478,
@@ -1604,7 +1789,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists LLM_OUTPUT_EVALUATION",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:05Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 503,
@@ -1670,7 +1863,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "MALWARE_DETECTION is not in any mission list. Closest fit: supply-chain and code checks priced per request",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:05Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 504,
@@ -1737,7 +1938,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists MEDIA_FORENSIC_VERIFY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:05Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 687,
@@ -1800,7 +2009,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists MINING_HASHPRICE_VERIFY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 483,
@@ -1865,7 +2082,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "NEWS_HEADLINES is not in any mission list. Closest fit: answers an assistant buys to finish a task",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 667,
@@ -1933,7 +2158,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "NEWS_SEARCH is not in any mission list. Closest fit: answers an assistant buys to finish a task",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 759,
@@ -1998,7 +2231,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists ONCHAIN_METRIC_VERIFY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 601,
@@ -2067,7 +2308,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "PLAGIARISM_DETECTION is not in any mission list. Closest fit: checking what is real before a platform acts on it",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 663,
@@ -2136,7 +2385,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists PRODUCT_AUTHENTICITY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 445,
@@ -2201,7 +2458,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists QUESTION_ANSWERING",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 602,
@@ -2275,7 +2540,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists REGRESSION_VERIFY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 677,
@@ -2338,7 +2611,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists RESEARCH_QUERY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 780,
@@ -2408,7 +2689,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists SANCTIONS_SCREENING_MATCH",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 484,
@@ -2475,7 +2764,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists SATELLITE_IMAGERY_ANALYSIS",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 786,
@@ -2540,7 +2837,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists SECURITY_REVIEW",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 409,
@@ -2610,7 +2915,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists SENTIMENT_ANALYSIS",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 472,
@@ -2674,7 +2987,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists SHIPMENT_DELAY_RISK",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 616,
@@ -2745,7 +3066,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists SLA_COMPLIANCE",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 668,
@@ -2814,7 +3143,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists SMART_CONTRACT_AUDIT",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 657,
@@ -2882,7 +3219,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "STORM_ALERT is not in any mission list. Closest fit: weather and environment readings for sites and growers",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 397,
@@ -2947,7 +3292,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists TASK_EXECUTION_QUALITY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 417,
@@ -3012,7 +3365,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists TEXT_CLASSIFICATION",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 399,
@@ -3075,7 +3436,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "THREAT_INTELLIGENCE is not in any mission list. Closest fit: supply-chain and code checks priced per request",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 465,
@@ -3139,7 +3508,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "THREAT_IP_REPUTATION is not in any mission list. Closest fit: supply-chain and code checks priced per request",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 641,
@@ -3209,7 +3586,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "TOKEN_HOLDER_COUNT is not in any mission list. Closest fit: on-chain data and execution for traders and agents",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 590,
@@ -3278,7 +3663,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists TOKEN_TOTAL_SUPPLY_VERIFY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 423,
@@ -3347,7 +3740,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists TRANSACTION_RISK",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 755,
@@ -3410,7 +3811,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "TVL_LOOKUP is not in any mission list. Closest fit: on-chain data and execution for traders and agents",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 766,
@@ -3478,7 +3887,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "TWITTER_SEARCH is not in any mission list. Closest fit: answers an assistant buys to finish a task",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 734,
@@ -3546,7 +3963,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists VENDOR_VERIFY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 488,
@@ -3613,7 +4038,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists VESSEL_TELEMETRY_VERIFY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:05Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 642,
@@ -3683,7 +4116,15 @@
    ],
    "missions_kind": "closest",
    "missions_why": "WALLET_BALANCE_CHECK is not in any mission list. Closest fit: on-chain data and execution for traders and agents",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 596,
@@ -3753,7 +4194,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists WASH_TRADING_DETECTION",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 673,
@@ -3818,7 +4267,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists WEATHER_FORECAST_VERIFY",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:06Z",
+    "foundation_updated": true
+   }
   },
   {
    "registration_id": 777,
@@ -3888,7 +4345,15 @@
    ],
    "missions_kind": "listed",
    "missions_why": "the mission map lists WEB_SEARCH",
-   "ledger_keccak_matches": true
+   "ledger_keccak_matches": true,
+   "built_at": "2026-12-04 17:20 UTC",
+   "status_now": {
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-04T20:17:05Z",
+    "foundation_updated": true
+   }
   }
  ]
 }

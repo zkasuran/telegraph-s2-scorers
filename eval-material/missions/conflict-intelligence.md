@@ -2,14 +2,14 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/193
 
-Numbers as of 2026-12-04 17:14 UTC. 15 Intents with rows from wallet `0xDB6c...7777` serve this mission: 15 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,721 rows, 2,628 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-06 06:58 UTC. 15 Intents with rows from wallet `0xDB6c...7777` serve this mission: 15 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,721 rows, 2,628 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
 | Intent | Rows | Eligible | Waiting under a limit | Pool contributors |
 |---|---|---|---|---|
 | [SOCIAL_BOT_DETECTION_GENERAL](../intents/SOCIAL_BOT_DETECTION_GENERAL.md) | 960 | 174 | 786 | 3 |
-| [SANCTIONS_SCREENING_MATCH_GENERAL](../intents/SANCTIONS_SCREENING_MATCH_GENERAL.md) | 710 | 707 | 0 | 17 |
+| [SANCTIONS_SCREENING_MATCH_GENERAL](../intents/SANCTIONS_SCREENING_MATCH_GENERAL.md) | 710 | 707 | 0 | 18 |
 | [MEDIA_FORENSIC_VERIFY_GENERAL](../intents/MEDIA_FORENSIC_VERIFY_GENERAL.md) | 420 | 174 | 246 | 3 |
 | [LOAN_INTEREST_RATE_QUOTE_GENERAL](../intents/LOAN_INTEREST_RATE_QUOTE_GENERAL.md) | 200 | 200 | 0 | 4 |
 | [SATELLITE_IMAGERY_ANALYSIS_GENERAL](../intents/SATELLITE_IMAGERY_ANALYSIS_GENERAL.md) | 197 | 197 | 0 | 3 |

@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/194
 
-Numbers as of 2026-12-04 17:14 UTC. 13 Intents with rows from wallet `0xDB6c...7777` serve this mission: 12 listed by the official mission map and 1 matched by us as the closest fit. Together they hold 3,091 rows, 1,456 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-06 06:58 UTC. 13 Intents with rows from wallet `0xDB6c...7777` serve this mission: 12 listed by the official mission map and 1 matched by us as the closest fit. Together they hold 3,091 rows, 1,456 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -13,7 +13,7 @@ Numbers as of 2026-12-04 17:14 UTC. 13 Intents with rows from wallet `0xDB6c...7
 | [SHIP_RATE_ETA_GENERAL](../intents/SHIP_RATE_ETA_GENERAL.md) | 564 | 199 | 262 | 1 |
 | [ROUTE_ETA_GENERAL](../intents/ROUTE_ETA_GENERAL.md) | 513 | 180 | 333 | 3 |
 | [SATELLITE_IMAGERY_ANALYSIS_GENERAL](../intents/SATELLITE_IMAGERY_ANALYSIS_GENERAL.md) | 197 | 197 | 0 | 3 |
-| [AIR_QUALITY_INDEX_GENERAL](../intents/AIR_QUALITY_INDEX_GENERAL.md) | 180 | 180 | 0 | 4 |
+| [AIR_QUALITY_INDEX_GENERAL](../intents/AIR_QUALITY_INDEX_GENERAL.md) | 180 | 180 | 0 | 5 |
 | [EVENT_OUTCOME_RESOLUTION_GENERAL](../intents/EVENT_OUTCOME_RESOLUTION_GENERAL.md) | 180 | 180 | 0 | 9 |
 | [WEATHER_FORECAST_VERIFY_GENERAL](../intents/WEATHER_FORECAST_VERIFY_GENERAL.md) | 159 | 156 | 0 | 10 |
 | [MACRO_ECONOMIC_INDICATOR_GENERAL](../intents/MACRO_ECONOMIC_INDICATOR_GENERAL.md) | 2 | 2 | 0 | 8 |

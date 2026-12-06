@@ -3,6 +3,7 @@
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
  "change_at": "2026-11-27T18:42:32Z",
  "generated_at": "2026-11-30T16:55:00Z",
+ "foundation_before": "0a49b325304bb4cf292e683929689d0457966be264f60bfc94d0072b614bf8e6",
  "dominance": {
   "total": 29,
   "ours": 11,
@@ -18,7 +19,7 @@
    "pairs": 23,
    "wins": 19,
    "keccak256": "206aa0db6430775cf2e55e52f081d9a8da41a26653356bf54c5439cc4957441c",
-   "status_now": "canonical",
+   "status_now": "replaced",
    "wasm_url": "https://tga1.zkasuran.dev/_pkg/206aa0db6430775cf2e55e52f081d9a8da41a26653356bf54c5439cc4957441c.safetensors",
    "package_file": "KEYWORD_EXTRACTION.safetensors",
    "package_bytes": 3162928,

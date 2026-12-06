@@ -11,11 +11,12 @@ Check it: `python3 verify_phase3.py --id 599` from the repository root. Add `--d
 - No incumbent existed for this Intent, so this is new coverage: the first Canonical. The baseline is the node's floor of 70%. This result is 15.7 points above it.
 - Sample: seed epoch 97, corpus a4061b871e9f, sample root fd188144624a.
 - Registered 2026-12-01. Canonical and active since 2026-12-02 (04:42:19 UTC). Status when this folder was written (2026-12-04 17:20 UTC): canonical and active.
+- Status today: stage replaced, status superseded since 2026-12-04 at 20:17:06 UTC. The node's reason: the scorer was built for the foundation model that ran before the change (foundation_updated).
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/599 (saved beside this file as `node-record.json`).
 
 ## The package
 
-- File on our laptop: r972313-real-v7-INVOICE_LEDGER_RECONCILE.safetensors, 12.6 MB.
+- Package file: r972313-real-v7-INVOICE_LEDGER_RECONCILE.safetensors, 12.6 MB. The registered bytes are at the URL below.
 - Registered keccak256: 8836b126069d76e4de378dff9293ad93fb0a9694555e2c173f5b86767fe6fc90.
 - Registered at https://tga1.zkasuran.dev/_pkg/8836b126069d76e4de378dff9293ad93fb0a9694555e2c173f5b86767fe6fc90.safetensors (runnable endpoint https://tga1.zkasuran.dev/_s2o_invoice_ledger_reconcile_8836b126/runnable).
 - Format header of the package: lora-v2, class judgment, LoRA rank 16, alpha 32, up to 512 tokens on minicheck-deberta-v3-large.

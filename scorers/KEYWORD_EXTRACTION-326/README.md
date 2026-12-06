@@ -7,7 +7,7 @@ An evaluation adapter for the Telegraph Intent `KEYWORD_EXTRACTION`. Wallet `0x8
 | Node record | https://devnode.telegraphprotocol.com/api/wasm/326 |
 | Result | promoted: first Canonical for KEYWORD_EXTRACTION at 82.61% on 23 pairs (floor 70%, corpus 75191debaef3) |
 | Win rate | 19 of 23 pairs = 82.61%. 95% interval 63% to 93%. Seed epoch 86. |
-| Status | Canonical and active since 2026-11-30 (14:19:52 UTC). |
+| Status | Canonical and active from 2026-11-30 (14:19:52 UTC) until 2026-12-04 at 20:17:06 UTC, when the node switched its foundation model again. The node record shows stage `replaced` and status `superseded` with the reason `foundation_updated`. |
 | Package | `KEYWORD_EXTRACTION.safetensors`, 3.2 MB, keccak256 `206aa0db6430775cf2e55e52f081d9a8da41a26653356bf54c5439cc4957441c` |
 | Registered URL | https://tga1.zkasuran.dev/_pkg/206aa0db6430775cf2e55e52f081d9a8da41a26653356bf54c5439cc4957441c.safetensors |
 | Foundation | `minicheck-deberta-v3-large` (675c4647), lora-v2, rank 8, alpha 16, up to 512 tokens |
@@ -41,4 +41,5 @@ Every line should start with `ok`. `node-record.json` in this folder is the node
 - The node's sample is hidden and holds 23 pairs, so 82.61% is an estimate with the interval shown above.
 - Our audit averaged 99% and the node's sample read 83%. Audit pairs are built by rule from public datasets and may be easier than the pairs people submit (a gap of 16 points here).
 - Our own quality gate required 10 points over the untrained initialization in every format. Two formats fell short, so the training run is marked failed. We registered the package anyway and the node's sample accepted it.
+- The adapter was built for another foundation model than the node runs today, so it cannot be registered again as it is.
 - Training data and audit rows are not published, because half of every Telegraph pool is a hidden test set.

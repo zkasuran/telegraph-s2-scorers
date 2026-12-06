@@ -1,0 +1,73 @@
+{
+ "generated_at": "2026-12-06 07:22 UTC",
+ "canonical_total": 7,
+ "by_wallet": {
+  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 6,
+  "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
+ },
+ "champions": [
+  {
+   "family": "CRYPTO_PRICE",
+   "registration_id": 146,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "1c30329e83bad549e4155262b44239d6fe01782cf12d5ac6c026c7c0ceeb7da9",
+   "win_rate": null,
+   "pairs": null,
+   "updated_at": "2026-11-19T22:10:51Z"
+  },
+  {
+   "family": "CURRENCY_EXCHANGE",
+   "registration_id": 147,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "fff551eb4299d108d75c978c4c781867421ed0f4c0721412f216ff0d73e75734",
+   "win_rate": null,
+   "pairs": null,
+   "updated_at": "2026-11-19T22:10:52Z"
+  },
+  {
+   "family": "FX_NOW",
+   "registration_id": 148,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "0f5fb3b1647aa434d3900487c4cc8af1a5153a43a053e6dc4e8ecc869d65eef8",
+   "win_rate": null,
+   "pairs": null,
+   "updated_at": "2026-11-19T22:10:52Z"
+  },
+  {
+   "family": "SSL_VERIFICATION",
+   "registration_id": 145,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "a3ee866d2b2eec17ca7b2c6f75a58472353b26524dc104894112fcfd1e373563",
+   "win_rate": null,
+   "pairs": null,
+   "updated_at": "2026-11-19T22:10:50Z"
+  },
+  {
+   "family": "STOCK_PRICE",
+   "registration_id": 149,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "2a3ec5bb7011efad408d401a578f5373a1541cd7e965fe6ae1bf821518776048",
+   "win_rate": null,
+   "pairs": null,
+   "updated_at": "2026-11-19T22:10:53Z"
+  },
+  {
+   "family": "TEXT_SUMMARIZATION",
+   "registration_id": 802,
+   "author": "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e",
+   "wasm_hash": "09af5fb0e388d4687476bbbfd39756e7d96b31bb60e81bc0e42d58e5f636256e",
+   "win_rate": 1,
+   "pairs": 23,
+   "updated_at": "2026-12-05T07:09:46Z"
+  },
+  {
+   "family": "WEATHER_CHECK",
+   "registration_id": 150,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "55d85f29edc0636bb4d107e8904243cf6478fb0a6f2da5cdd82b808c442c996b",
+   "win_rate": null,
+   "pairs": null,
+   "updated_at": "2026-11-19T22:10:54Z"
+  }
+ ]
+}

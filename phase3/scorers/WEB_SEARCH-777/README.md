@@ -11,11 +11,12 @@ Check it: `python3 verify_phase3.py --id 777` from the repository root. Add `--d
 - Won against the incumbent, registration 645 (our own earlier scorer for this Intent), which scored 63.33% on 30 pairs. This scorer reached 70.00% on 30 pairs. The node needs the incumbent's score plus 2 points.
 - Sample: seed epoch 106, corpus 284bea2a8e5a, sample root da05dec2de1c.
 - Registered 2026-12-03. Canonical and active since 2026-12-03 (11:17:18 UTC). Status when this folder was written (2026-12-04 17:20 UTC): canonical and active.
+- Status today: stage replaced, status superseded since 2026-12-04 at 20:17:05 UTC. The node's reason: the scorer was built for the foundation model that ran before the change (foundation_updated).
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/777 (saved beside this file as `node-record.json`).
 
 ## The package
 
-- File on our laptop: r1060439-real-c6-WEB_SEARCH.safetensors, 12.6 MB.
+- Package file: r1060439-real-c6-WEB_SEARCH.safetensors, 12.6 MB. The registered bytes are at the URL below.
 - Registered keccak256: ba1fa1450ec3787bf5c87470b4dae30bcbe1f58b22cb8a246f47160631197a0c.
 - Registered at https://tga1.zkasuran.dev/_pkg/ba1fa1450ec3787bf5c87470b4dae30bcbe1f58b22cb8a246f47160631197a0c.safetensors (runnable endpoint https://tga1.zkasuran.dev/_s2o_web_search_ba1fa145/runnable).
 - Format header of the package: lora-v2, class judgment, LoRA rank 16, alpha 32, up to 512 tokens on minicheck-deberta-v3-large.

@@ -31,7 +31,7 @@ On 17 November the node was reset and moved to a new Diamond (`0x72a70e949362670
 - We trained five new adapters on new datasets and registered them on 26 and 27 November. All five won: TEXT_SUMMARIZATION 91.30% against an incumbent at 65.22%, KEYWORD_EXTRACTION 100%, LANGUAGE_TRANSLATION 85.19%, SENTIMENT_ANALYSIS 90.00% against an incumbent at 86.67% and RESEARCH_QUERY 70.00%.
 - Result: **11 canonical scorers at the same time**, the six restored winners and the five new ones. The node list saved before the change counts 29 canonical scorers in all. This wallet held 11, the next wallet 8, then 5, 2, 1 and 1.
 
-The count can be derived again from the live node: the node marks every scorer that was live at the change with the reason `foundation_updated: built for foundation ...`. Six comparator modules of another wallet stayed canonical because they do not depend on the foundation model. `python3 verify.py --dominance` does that arithmetic.
+The count can be derived again from the live node: the node marks every scorer that was live at the change with the reason `foundation_updated: built for foundation 0a49b325...` (the foundation model of that time). Six comparator modules of another wallet stayed canonical because they do not depend on the foundation model. `python3 verify.py --dominance` does that arithmetic.
 
 ## Phase 3: the foundation model changes (27 November, 18:42:32 UTC)
 

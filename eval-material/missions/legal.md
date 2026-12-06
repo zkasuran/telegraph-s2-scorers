@@ -2,14 +2,14 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/192
 
-Numbers as of 2026-12-04 17:14 UTC. 12 Intents with rows from wallet `0xDB6c...7777` serve this mission: 12 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 4,083 rows, 2,777 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-06 06:58 UTC. 12 Intents with rows from wallet `0xDB6c...7777` serve this mission: 12 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 4,083 rows, 2,777 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
 | Intent | Rows | Eligible | Waiting under a limit | Pool contributors |
 |---|---|---|---|---|
 | [CORPORATE_REGISTRY_LOOKUP_GENERAL](../intents/CORPORATE_REGISTRY_LOOKUP_GENERAL.md) | 839 | 562 | 277 | 8 |
-| [SANCTIONS_SCREENING_MATCH_GENERAL](../intents/SANCTIONS_SCREENING_MATCH_GENERAL.md) | 710 | 707 | 0 | 17 |
+| [SANCTIONS_SCREENING_MATCH_GENERAL](../intents/SANCTIONS_SCREENING_MATCH_GENERAL.md) | 710 | 707 | 0 | 18 |
 | [DOCUMENT_AUTHENTICITY_GENERAL](../intents/DOCUMENT_AUTHENTICITY_GENERAL.md) | 700 | 159 | 541 | 3 |
 | [CONTENT_EXTRACTION_GENERAL](../intents/CONTENT_EXTRACTION_GENERAL.md) | 445 | 199 | 155 | 3 |
 | [LANGUAGE_TRANSLATION_GENERAL](../intents/LANGUAGE_TRANSLATION_GENERAL.md) | 324 | 169 | 155 | 3 |

@@ -11,11 +11,12 @@ Check it: `python3 verify_phase3.py --id 417` from the repository root. Add `--d
 - No incumbent existed for this Intent, so this is new coverage: the first Canonical. The baseline is the node's floor of 70%. This result is 12.6 points above it.
 - Sample: seed epoch 92, corpus 3e2781499c97, sample root 0096a78a0ac7.
 - Registered 2026-12-01. Canonical and active since 2026-12-01 (08:46:58 UTC). Status when this folder was written (2026-12-04 17:20 UTC): canonical and active.
+- Status today: stage replaced, status superseded since 2026-12-04 at 20:17:06 UTC. The node's reason: the scorer was built for the foundation model that ran before the change (foundation_updated).
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/417 (saved beside this file as `node-record.json`).
 
 ## The package
 
-- File on our laptop: g1-TEXT_CLASSIFICATION.safetensors, 12.6 MB.
+- Package file: g1-TEXT_CLASSIFICATION.safetensors, 12.6 MB. The registered bytes are at the URL below.
 - Registered keccak256: 81d158cef440666e38e1469465752127cd376ce15bc992ca7517d250cded72c6.
 - Registered at https://tga1.zkasuran.dev/_pkg/81d158cef440666e38e1469465752127cd376ce15bc992ca7517d250cded72c6.safetensors (runnable endpoint https://tga1.zkasuran.dev/_s2o_text_classification_81d158ce/runnable).
 - Format header of the package: lora-v2, class judgment, LoRA rank 16, alpha 32, up to 512 tokens on minicheck-deberta-v3-large.

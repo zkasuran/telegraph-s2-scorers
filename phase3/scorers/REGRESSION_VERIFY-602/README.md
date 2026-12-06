@@ -11,11 +11,12 @@ Check it: `python3 verify_phase3.py --id 602` from the repository root. Add `--d
 - Won against the incumbent, registration 493 (our own earlier scorer for this Intent), which scored 77.27% on 22 pairs. This scorer reached 95.45% on 22 pairs. The node needs the incumbent's score plus 2 points.
 - Sample: seed epoch 97, corpus 8bf8032ac4fa, sample root ee0be541c03e.
 - Registered 2026-12-02. Canonical and active since 2026-12-02 (05:01:08 UTC). Status when this folder was written (2026-12-04 17:20 UTC): canonical and active.
+- Status today: stage replaced, status superseded since 2026-12-04 at 20:17:06 UTC. The node's reason: the scorer was built for the foundation model that ran before the change (foundation_updated).
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/602 (saved beside this file as `node-record.json`).
 
 ## The package
 
-- File on our laptop: r972349-real-v7-REGRESSION_VERIFY.safetensors, 12.6 MB.
+- Package file: r972349-real-v7-REGRESSION_VERIFY.safetensors, 12.6 MB. The registered bytes are at the URL below.
 - Registered keccak256: d897929a733e8fbd2abcb3203bb2c133eb3a50a1f6dbaf06fe5316e286d99eae.
 - Registered at https://tga1.zkasuran.dev/_pkg/d897929a733e8fbd2abcb3203bb2c133eb3a50a1f6dbaf06fe5316e286d99eae.safetensors (runnable endpoint https://tga1.zkasuran.dev/_s2o_regression_verify_d897929a/runnable).
 - Format header of the package: lora-v2, class judgment, LoRA rank 16, alpha 32, up to 512 tokens on minicheck-deberta-v3-large.
