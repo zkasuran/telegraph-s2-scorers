@@ -2,7 +2,7 @@
 """Check the phase 4 scorers in phase4/manifest.json against the live Telegraph devnode. Python 3.8 or newer, no packages, no keys, read only.
 
   python3 verify_phase4.py                  every scorer: node record, hash, result, status
-  python3 verify_phase4.py --id 947         one scorer
+  python3 verify_phase4.py --id 885         one scorer
   python3 verify_phase4.py --download       also fetch each package, compare keccak256 and read the format header
   python3 verify_phase4.py --dominance      canonical scorers per wallet, from the node's list
 

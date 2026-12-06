@@ -1,5 +1,21 @@
-python3 verify_phase4.py   (run 2026-12-06 15:14 UTC, exit code 0)
+python3 verify_phase4.py   (run 2026-12-06 17:14 UTC, exit code 0)
 
+#885 API_HEALTH_CHECK
+  ok    author is 0x8b22...5287
+  ok    intent is API_HEALTH_CHECK
+  ok    registered package hash is 06ab6b758a2e...
+  ok    node decision is first_canonical
+  ok    node result is 27 of 30 pairs (90.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#889 CONTENT_EXTRACTION
+  ok    author is 0x8b22...5287
+  ok    intent is CONTENT_EXTRACTION
+  ok    registered package hash is f6c695615ac4...
+  ok    node decision is first_canonical
+  ok    node result is 22 of 22 pairs (100.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
 #947 EMAIL_SECURITY
   ok    author is 0x8b22...5287
   ok    intent is EMAIL_SECURITY

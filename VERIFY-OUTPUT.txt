@@ -1,4 +1,4 @@
-verify.py run on 2026-12-06 15:14:06 UTC against https://devnode.telegraphprotocol.com
+verify.py run on 2026-12-06 17:14:17 UTC against https://devnode.telegraphprotocol.com
 
 $ python3 verify.py
 #326 KEYWORD_EXTRACTION
@@ -127,6 +127,6 @@ dominance: reading the whole list from the node
    0xd38e50...3190    1
    total canonical scorers just before 2026-11-27T18:42:32Z: 29
   ok    counts match the saved lists
-   today: 13 canonical scorers on the node, 6 of them from this wallet
+   today: 15 canonical scorers on the node, 8 of them from this wallet
 
 all checks passed

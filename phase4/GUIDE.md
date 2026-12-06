@@ -27,15 +27,15 @@ The registered package URLs point at a tunnel to that laptop. If the laptop is o
 
 ## The data files of the adapters used
 
-### synth-g1b
-Training pairs used: 1300, epochs 2, learning rate 0.0002.
+### synth-g1a
+Training pairs used: 1300, epochs 2, learning rate 0.0003.
 
 From the run's own data file:
 
 The run trained on the synth pair set (harvest2-synth), 1300 pairs. Pairs that match our own uploads were left out (include_owned is false).
 
-### synth-g1a
-Training pairs used: 1300, epochs 2, learning rate 0.0003.
+### synth-g1b
+Training pairs used: 1300, epochs 2, learning rate 0.0002.
 
 From the run's own data file:
 

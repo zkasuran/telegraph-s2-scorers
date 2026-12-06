@@ -1,12 +1,30 @@
 {
- "generated_at": "2026-12-06 15:14 UTC",
- "canonical_total": 13,
+ "generated_at": "2026-12-06 17:14 UTC",
+ "canonical_total": 15,
  "by_wallet": {
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 8,
   "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 6,
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 6,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
  },
  "champions": [
+  {
+   "family": "API_HEALTH_CHECK",
+   "registration_id": 885,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "06ab6b758a2ee951fbe2989710557675e96631338a33b0625b3465b913f0da7c",
+   "win_rate": 0.9,
+   "pairs": 30,
+   "updated_at": "2026-12-06T16:26:49Z"
+  },
+  {
+   "family": "CONTENT_EXTRACTION",
+   "registration_id": 889,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "f6c695615ac40bd9669e19caf2f7a3f0ce76ce170e38b9bd7f2b1cd2550a9891",
+   "win_rate": 1,
+   "pairs": 22,
+   "updated_at": "2026-12-06T16:35:30Z"
+  },
   {
    "family": "CRYPTO_PRICE",
    "registration_id": 146,

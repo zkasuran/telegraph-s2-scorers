@@ -1,12 +1,12 @@
 # Phase 4: every scorer this wallet won on the node's later foundation model
 
-Written 2026-12-06 15:14 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
+Written 2026-12-06 17:14 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
 This page is phase 4: every scorer this wallet won after the node changed its foundation model again on 2026-12-04 at 20:17:06 UTC. That model is MiniCheck DeBERTa v3 large, full fine-tune with reference (hash ec915083...). Each new win is added here when the node decides it.
 
 ## The result in three lines
 
-- This wallet won **6 scorers** in this phase. **6** are canonical today: this wallet holds 6 of the 13 canonical scorers on the node and the next wallet holds 6. Counted from the node's own list at the time above.
-- Every one of the 6 was promoted by the node on its hidden sample, with a result of at least 77% on 23 to 30 pairs. The node's record for each is in its folder.
+- This wallet won **8 scorers** in this phase. **8** are canonical today: this wallet holds 8 of the 15 canonical scorers on the node and the next wallet holds 6. Counted from the node's own list at the time above.
+- Every one of the 8 was promoted by the node on its hidden sample, with a result of at least 77% on 22 to 30 pairs. The node's record for each is in its folder.
 - None of them shows rows of our own uploads in its lineage by our check, which found such rows elsewhere on 2 December. [INTEGRITY.md](phase4/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
@@ -14,17 +14,19 @@ This page is phase 4: every scorer this wallet won after the node changed its fo
 ```sh
 git clone https://github.com/zkasuran/telegraph-s2-scorers && cd telegraph-s2-scorers
 python3 verify_phase4.py                 # every scorer below against the live node
-python3 verify_phase4.py --id 947        # one scorer
+python3 verify_phase4.py --id 885        # one scorer
 python3 verify_phase4.py --download      # also fetch each package, compare keccak256 and read its format header
 python3 verify_phase4.py --dominance     # canonical scorers per wallet, from the node's own list
 ```
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 6 scorers
+## The 8 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage | Status today |
 |---|---|---|---|---|---|---|
+| [API_HEALTH_CHECK](phase4/scorers/API_HEALTH_CHECK-885) | 885 | 27 of 30 = 90.00% | first Canonical, foundation alone at 80.00% | synth-g1a | 0 | canonical |
+| [CONTENT_EXTRACTION](phase4/scorers/CONTENT_EXTRACTION-889) | 889 | 22 of 22 = 100.00% | first Canonical, foundation alone at 81.82% | synth-g1a | 0 | canonical |
 | [EMAIL_SECURITY](phase4/scorers/EMAIL_SECURITY-947) | 947 | 24 of 28 = 85.71% | first Canonical, foundation alone at 78.57% | synth-g1b | 0 | canonical |
 | [LIQUIDITY_DEPTH_VERIFY](phase4/scorers/LIQUIDITY_DEPTH_VERIFY-948) | 948 | 23 of 30 = 76.67% | first Canonical, foundation alone at 70.00% | synth-g1b | 0 | canonical |
 | [LLM_OUTPUT_EVALUATION](phase4/scorers/LLM_OUTPUT_EVALUATION-951) | 951 | 26 of 28 = 92.86% | first Canonical, foundation alone at 53.57% | synth-g1b | 0 | canonical |
