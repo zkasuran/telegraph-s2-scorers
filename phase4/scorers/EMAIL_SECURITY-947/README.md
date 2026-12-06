@@ -1,8 +1,8 @@
-# EMAIL_SECURITY scorer, registration 947 (phase 3)
+# EMAIL_SECURITY scorer, registration 947 (phase 4)
 
 Intent EMAIL_SECURITY (class judgment). The node's own definition: https://devnode.telegraphprotocol.com/engine/v1/intents, family EMAIL_SECURITY.
 
-Check it: `python3 verify_phase3.py --id 947` from the repository root. Add `--download` to fetch the package and compare its hash.
+Check it: `python3 verify_phase4.py --id 947` from the repository root. Add `--download` to fetch the package and compare its hash.
 
 ## The node's result
 
@@ -10,7 +10,7 @@ Check it: `python3 verify_phase3.py --id 947` from the repository root. Add `--d
 - Result: 24 of 28 pairs = 85.71% on the node's hidden sample (95% interval 68% to 94%).
 - First Canonical for this Intent. The baseline is the foundation model scoring on its own, with no adapter: it reached 78.57% on 28 pairs. This scorer reached 85.71% on 28 pairs. The node needs a margin of 2 pairs over that baseline.
 - Sample: seed epoch 129, corpus 16cba76579ba, sample root 397405e4660c.
-- Registered 2026-12-06. Canonical and active since 2026-12-06 (11:04:47 UTC). Status when this folder was written (2026-12-06 11:10 UTC): canonical and active.
+- Registered 2026-12-06. Canonical and active since 2026-12-06 (11:04:47 UTC). Status when this folder was written (2026-12-06 11:52 UTC): canonical and active.
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/947 (saved beside this file as `node-record.json`).
 
 ## The package
@@ -29,4 +29,4 @@ Check it: `python3 verify_phase3.py --id 947` from the repository root. Add `--d
 
 - The node's sample is hidden and small (28 pairs), so the interval above is wide.
 - We kept no separate audit of this package that we would put next to the node's result. The node's decision is the evidence.
-- A newer scorer can replace this one at any time. `verify_phase3.py` says so when that happens.
+- A newer scorer can replace this one at any time. `verify_phase4.py` says so when that happens.

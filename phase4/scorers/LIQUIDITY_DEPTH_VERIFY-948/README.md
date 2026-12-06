@@ -1,8 +1,8 @@
-# LIQUIDITY_DEPTH_VERIFY scorer, registration 948 (phase 3)
+# LIQUIDITY_DEPTH_VERIFY scorer, registration 948 (phase 4)
 
 Intent LIQUIDITY_DEPTH_VERIFY (class judgment). The node's own definition: https://devnode.telegraphprotocol.com/engine/v1/intents, family LIQUIDITY_DEPTH_VERIFY.
 
-Check it: `python3 verify_phase3.py --id 948` from the repository root. Add `--download` to fetch the package and compare its hash.
+Check it: `python3 verify_phase4.py --id 948` from the repository root. Add `--download` to fetch the package and compare its hash.
 
 ## The node's result
 
@@ -10,7 +10,7 @@ Check it: `python3 verify_phase3.py --id 948` from the repository root. Add `--d
 - Result: 23 of 30 pairs = 76.67% on the node's hidden sample (95% interval 59% to 88%).
 - First Canonical for this Intent. The baseline is the foundation model scoring on its own, with no adapter: it reached 70.00% on 30 pairs. This scorer reached 76.67% on 30 pairs. The node needs a margin of 2 pairs over that baseline.
 - Sample: seed epoch 129, corpus 8c2f5e30b62b, sample root 38a6c3dff27a.
-- Registered 2026-12-06. Canonical and active since 2026-12-06 (10:44:26 UTC). Status when this folder was written (2026-12-06 11:10 UTC): canonical and active.
+- Registered 2026-12-06. Canonical and active since 2026-12-06 (10:44:26 UTC). Status when this folder was written (2026-12-06 11:52 UTC): canonical and active.
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/948 (saved beside this file as `node-record.json`).
 
 ## The package
@@ -29,4 +29,4 @@ Check it: `python3 verify_phase3.py --id 948` from the repository root. Add `--d
 
 - The node's sample is hidden and small (30 pairs), so the interval above is wide.
 - We kept no separate audit of this package that we would put next to the node's result. The node's decision is the evidence.
-- A newer scorer can replace this one at any time. `verify_phase3.py` says so when that happens.
+- A newer scorer can replace this one at any time. `verify_phase4.py` says so when that happens.

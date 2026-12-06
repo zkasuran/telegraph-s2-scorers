@@ -1,12 +1,12 @@
 # Phase 3: every scorer this wallet held after the foundation change of 27 November
 
-Written 2026-12-06 11:10 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
-This page is phase 3: every scorer this wallet held on the node from 28 November on, each with its status on the node today. The node changed its foundation model again on 2026-12-04 at 20:17:06 UTC and listed every scorer built for the earlier one as superseded. Scorers won after that are added here as the node decides them. They are the final phase of this entry.
+Written 2026-12-06 11:52 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
+This page is phase 3: every scorer this wallet held on the node from 28 November on, each with its status on the node today. The node changed its foundation model again on 2026-12-04 at 20:17:06 UTC and listed every scorer built for the earlier one as superseded. Scorers won on that later foundation model are phase 4: [PHASE4.md](PHASE4.md).
 
 ## The result in three lines
 
-- This wallet held **62 scorers** in this phase. **4** are canonical today: this wallet holds 4 of the 11 canonical scorers on the node and the next wallet holds 6. Counted from the node's own list at the time above.
-- Every one of the 62 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
+- This wallet held **58 scorers** in this phase. **0** are canonical today. The node superseded the others when it changed its foundation model. What this wallet holds today is in [PHASE4.md](PHASE4.md).
+- Every one of the 58 was promoted by the node on its hidden sample, with a result of at least 70% on 14 to 30 pairs. The node's record for each is in its folder.
 - None of them shows rows of our own uploads in its lineage by our check, which found such rows elsewhere on 2 December. [INTEGRITY.md](phase3/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
@@ -14,14 +14,14 @@ This page is phase 3: every scorer this wallet held on the node from 28 November
 ```sh
 git clone https://github.com/zkasuran/telegraph-s2-scorers && cd telegraph-s2-scorers
 python3 verify_phase3.py                 # every scorer below against the live node
-python3 verify_phase3.py --id 577        # one scorer
+python3 verify_phase3.py --id 597        # one scorer
 python3 verify_phase3.py --download      # also fetch each package, compare keccak256 and read its format header
 python3 verify_phase3.py --dominance     # canonical scorers per wallet, from the node's own list
 ```
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 62 scorers
+## The 58 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage | Status today |
 |---|---|---|---|---|---|---|
@@ -39,7 +39,6 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [DNS_RECORD_LOOKUP](phase3/scorers/DNS_RECORD_LOOKUP-760) | 760 | 24 of 29 = 82.76% | incumbent 753 at 75.86% (ours) | real-c3 | 0 | replaced 2026-12-04 |
 | [DOCUMENT_AUTHENTICITY](phase3/scorers/DOCUMENT_AUTHENTICITY-656) | 656 | 22 of 28 = 78.57% | incumbent 544 at 71.43% (ours) | real-c5 | 0 | replaced 2026-12-04 |
 | [EMAIL_SECURITY](phase3/scorers/EMAIL_SECURITY-630) | 630 | 24 of 28 = 85.71% | first Canonical | real-c1 | 0 | replaced 2026-12-04 |
-| [EMAIL_SECURITY](phase3/scorers/EMAIL_SECURITY-947) | 947 | 24 of 28 = 85.71% | first Canonical | synth-g1b | 0 | canonical |
 | [EVENT_OUTCOME_RESOLUTION](phase3/scorers/EVENT_OUTCOME_RESOLUTION-765) | 765 | 22 of 30 = 73.33% | incumbent 534 at 53.33% (ours) | real-c6 | 0 | replaced 2026-12-04 |
 | [GAME_RESULT](phase3/scorers/GAME_RESULT-661) | 661 | 21 of 30 = 70.00% | incumbent 577 at 63.33% (ours) | real-c5 | 0 | replaced 2026-12-04 |
 | [GAS_PRICE](phase3/scorers/GAS_PRICE-695) | 695 | 22 of 26 = 84.62% | first Canonical | real-c5 | 0 | replaced 2026-12-04 |
@@ -49,9 +48,7 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [IP_GEOLOCATION](phase3/scorers/IP_GEOLOCATION-475) | 475 | 13 of 14 = 92.86% | first Canonical | real-v2 | 0 | replaced 2026-12-04 |
 | [KEYWORD_EXTRACTION](scorers/KEYWORD_EXTRACTION-326) | 326 | 19 of 23 = 82.61% | first Canonical | keyword-m2 | n/a | replaced 2026-12-04 |
 | [LANGUAGE_TRANSLATION](phase3/scorers/LANGUAGE_TRANSLATION-530) | 530 | 26 of 27 = 96.30% | incumbent 405 at 74.07% (other wallet) | real-v4b | 0 | replaced 2026-12-04 |
-| [LIQUIDITY_DEPTH_VERIFY](phase3/scorers/LIQUIDITY_DEPTH_VERIFY-948) | 948 | 23 of 30 = 76.67% | first Canonical | synth-g1b | 0 | canonical |
 | [LLM_OUTPUT_EVALUATION](phase3/scorers/LLM_OUTPUT_EVALUATION-478) | 478 | 27 of 30 = 90.00% | incumbent 292 at 66.67% (other wallet) | real-v2 | 0 | replaced 2026-12-04 |
-| [LLM_OUTPUT_EVALUATION](phase3/scorers/LLM_OUTPUT_EVALUATION-951) | 951 | 26 of 28 = 92.86% | first Canonical | synth-g1b | 0 | canonical |
 | [MALWARE_DETECTION](phase3/scorers/MALWARE_DETECTION-503) | 503 | 22 of 23 = 95.65% | first Canonical | real-v4 | 0 | replaced 2026-12-04 |
 | [MEDIA_FORENSIC_VERIFY](phase3/scorers/MEDIA_FORENSIC_VERIFY-504) | 504 | 20 of 25 = 80.00% | first Canonical | real-v4 | 0 | replaced 2026-12-04 |
 | [MINING_HASHPRICE_VERIFY](phase3/scorers/MINING_HASHPRICE_VERIFY-687) | 687 | 21 of 30 = 70.00% | first Canonical | real-c5 | 0 | replaced 2026-12-04 |
@@ -80,7 +77,6 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [TRANSACTION_RISK](phase3/scorers/TRANSACTION_RISK-423) | 423 | 18 of 20 = 90.00% | incumbent 421 at 75.00% (ours) | real-v1 | 0 | replaced 2026-12-04 |
 | [TVL_LOOKUP](phase3/scorers/TVL_LOOKUP-755) | 755 | 16 of 20 = 80.00% | first Canonical | real-c4 | 0 | replaced 2026-12-04 |
 | [TWITTER_SEARCH](phase3/scorers/TWITTER_SEARCH-766) | 766 | 18 of 25 = 72.00% | incumbent 490 at 68.00% (ours) | real-c6 | 0 | replaced 2026-12-04 |
-| [URL_SAFE](phase3/scorers/URL_SAFE-954) | 954 | 20 of 23 = 86.96% | incumbent 956 at 78.26% (ours) | synth-g1a | 0 | canonical |
 | [VENDOR_VERIFY](phase3/scorers/VENDOR_VERIFY-734) | 734 | 25 of 30 = 83.33% | incumbent 669 at 80.00% (ours) | real-c4 | 0 | replaced 2026-12-04 |
 | [VESSEL_TELEMETRY_VERIFY](phase3/scorers/VESSEL_TELEMETRY_VERIFY-488) | 488 | 14 of 17 = 82.35% | first Canonical | real-v3 | 0 | replaced 2026-12-04 |
 | [WALLET_BALANCE_CHECK](phase3/scorers/WALLET_BALANCE_CHECK-642) | 642 | 21 of 25 = 84.00% | first Canonical | real-v8 | 0 | replaced 2026-12-04 |

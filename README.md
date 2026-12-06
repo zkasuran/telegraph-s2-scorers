@@ -4,7 +4,7 @@ Entry for the Telegraph Season II hackathon, track Evaluators (the form calls it
 
 
 
-Phase 3 (added on 2 December and kept up to date): every scorer this wallet held after the foundation change of 27 November, each with its status on the node today, is in [PHASE3.md](PHASE3.md). Scorers won on the foundation of 4 December are added there as the final phase. This README keeps phases 1 and 2.
+Phase 3 (added on 2 December and kept up to date): every scorer this wallet held after the foundation change of 27 November, each with its status on the node today, is in [PHASE3.md](PHASE3.md). Phase 4: every scorer won on the node's later foundation model, added automatically as the node decides it, is in [PHASE4.md](PHASE4.md). This README keeps phases 1 and 2.
 
 Eval material (added on 3 December): the evaluation rows signed with a second wallet of the same owner, one page per Intent and per mission, are in [eval-material/README.md](eval-material/README.md). `verify_eval.py` repeats the counts.
 

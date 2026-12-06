@@ -1,6 +1,6 @@
 # Integrity: training rows we uploaded ourselves
 
-Written 2026-12-06 11:10 UTC.
+Written 2026-12-06 11:52 UTC.
 
 ## The rule and what broke it
 

@@ -1,0 +1,36 @@
+python3 verify_phase4.py   (run 2026-12-06 11:52 UTC, exit code 0)
+
+#947 EMAIL_SECURITY
+  ok    author is 0x8b22...5287
+  ok    intent is EMAIL_SECURITY
+  ok    registered package hash is 2b87ce882cfd...
+  ok    node decision is first_canonical
+  ok    node result is 24 of 28 pairs (85.71%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#948 LIQUIDITY_DEPTH_VERIFY
+  ok    author is 0x8b22...5287
+  ok    intent is LIQUIDITY_DEPTH_VERIFY
+  ok    registered package hash is d97e47d035ca...
+  ok    node decision is first_canonical
+  ok    node result is 23 of 30 pairs (76.67%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#951 LLM_OUTPUT_EVALUATION
+  ok    author is 0x8b22...5287
+  ok    intent is LLM_OUTPUT_EVALUATION
+  ok    registered package hash is 0415bd074ec7...
+  ok    node decision is first_canonical
+  ok    node result is 26 of 28 pairs (92.86%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#954 URL_SAFE
+  ok    author is 0x8b22...5287
+  ok    intent is URL_SAFE
+  ok    registered package hash is 52b124821f9f...
+  ok    node decision is won
+  ok    node result is 20 of 23 pairs (86.96%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+
+all checks passed

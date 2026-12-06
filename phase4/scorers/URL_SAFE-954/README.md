@@ -1,8 +1,8 @@
-# URL_SAFE scorer, registration 954 (phase 3)
+# URL_SAFE scorer, registration 954 (phase 4)
 
 Intent URL_SAFE (class judgment). The node's own definition: https://devnode.telegraphprotocol.com/engine/v1/intents, family URL_SAFE.
 
-Check it: `python3 verify_phase3.py --id 954` from the repository root. Add `--download` to fetch the package and compare its hash.
+Check it: `python3 verify_phase4.py --id 954` from the repository root. Add `--download` to fetch the package and compare its hash.
 
 ## The node's result
 
@@ -10,7 +10,7 @@ Check it: `python3 verify_phase3.py --id 954` from the repository root. Add `--d
 - Result: 20 of 23 pairs = 86.96% on the node's hidden sample (95% interval 68% to 96%).
 - Won against the incumbent, registration 956 (our own earlier scorer for this Intent), which scored 78.26% on 23 pairs. This scorer reached 86.96% on 23 pairs. The node needs the incumbent's score plus 2 pairs.
 - Sample: seed epoch 129, corpus ec967c55113e, sample root dbb2d2568e01.
-- Registered 2026-12-06. Canonical and active since 2026-12-06 (10:10:16 UTC). Status when this folder was written (2026-12-06 11:10 UTC): canonical and active.
+- Registered 2026-12-06. Canonical and active since 2026-12-06 (10:10:16 UTC). Status when this folder was written (2026-12-06 11:52 UTC): canonical and active.
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/954 (saved beside this file as `node-record.json`).
 
 ## The package
@@ -29,4 +29,4 @@ Check it: `python3 verify_phase3.py --id 954` from the repository root. Add `--d
 
 - The node's sample is hidden and small (23 pairs), so the interval above is wide.
 - We kept no separate audit of this package that we would put next to the node's result. The node's decision is the evidence.
-- A newer scorer can replace this one at any time. `verify_phase3.py` says so when that happens.
+- A newer scorer can replace this one at any time. `verify_phase4.py` says so when that happens.
