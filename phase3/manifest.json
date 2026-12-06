@@ -1,14 +1,18 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-06 07:22 UTC",
- "stamp": "20261206T072214Z",
+ "generated_at": "2026-12-06 10:59 UTC",
+ "stamp": "20261206T105936Z",
  "snapshot": {
-  "champions_total": 7,
-  "ours": 0,
-  "held_now": [],
+  "champions_total": 10,
+  "ours": 3,
+  "held_now": [
+   948,
+   951,
+   954
+  ],
   "next": 6,
-  "file": "phase3/evidence/champions-20261206T072214Z.json"
+  "file": "phase3/evidence/champions-20261206T105936Z.json"
  },
  "also_in_main_packet": [
   326
@@ -1721,6 +1725,86 @@
    }
   },
   {
+   "registration_id": 948,
+   "intent": "LIQUIDITY_DEPTH_VERIFY",
+   "class": "judgment",
+   "description": "Query names a market, pair or pool and asks for order book depth, bid-ask spread, or the slippage a stated trade size would incur at a point in time. Example: \"What is the bid-ask depth and expected slippage on a 50 ETH sell into the WETH/USDC pool on base right now?\" \u2192 LIQUIDITY_DEPTH_VERIFY_GENERAL. Not: \"How much total value is locked in that pool?\" (a TVL total, not depth at a size) \u2192 TVL_LOOKUP_GENERAL. Not: \"Which venue should I route this trade through?\" (a routing decision) \u2192 OPTIMAL_EXECUTION_ROUTE_GENERAL.",
+   "keccak256": "d97e47d035cac37e66be5824c2ba7cb0d6d015d774582f9b73c30b56c14d62c7",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/d97e47d035cac37e66be5824c2ba7cb0d6d015d774582f9b73c30b56c14d62c7.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_liquidity_depth_verify_d97e47d0/runnable",
+   "registered_at": "2026-12-06T08:14:28Z",
+   "promoted_at": "2026-12-06T10:44:26Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for LIQUIDITY_DEPTH_VERIFY at 23 of 30 pairs, beating the foundation (its own score, no adapter) at 21 of 30 (margin 2 pairs, corpus 8c2f5e30b62b)",
+   "win_rate": 0.7666666666666667,
+   "pairs": 30,
+   "wins": 23,
+   "wilson95": [
+    0.591,
+    0.882
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.7,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 129,
+   "corpus_version": "8c2f5e30b62b94b167783cd45a6f14526fe832af9dcfaecd6fbe41ea55494c40",
+   "sample_root": "38a6c3dff27a1c98e5692ce9a7be3a10d77a56bc2e44fc20ffd3cb2c23dc98cd",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "TA3-synth-g1b-LIQUIDITY_DEPTH_VERIFY.safetensors",
+    "bytes": 6317000,
+    "sha256": "917e26a9ec4c2b1b7787faa893179585251968ee824e3355753c4ea1991c2e79",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "LIQUIDITY_DEPTH_VERIFY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "synth-g1b",
+    "kind": "a generalist for all Intents, trained on 1,300 pairs from the synth pair set for 2 epochs and started from synth-g1a",
+    "chain": [
+     "synth-g1b",
+     "synth-g1a"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "synth-g1b",
+     "pairs": 1300,
+     "epochs": 2,
+     "lr": 0.0002
+    }
+   },
+   "missions": [
+    "asset-management",
+    "exchange",
+    "institutional-markets"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists LIQUIDITY_DEPTH_VERIFY",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-06T10:44:26Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-06 10:59 UTC"
+  },
+  {
    "registration_id": 478,
    "intent": "LLM_OUTPUT_EVALUATION",
    "class": "judgment",
@@ -1798,6 +1882,86 @@
     "since": "2026-12-04T20:17:05Z",
     "foundation_updated": true
    }
+  },
+  {
+   "registration_id": 951,
+   "intent": "LLM_OUTPUT_EVALUATION",
+   "class": "judgment",
+   "description": "Query supplies a generative model's output and asks for it to be judged: factual fidelity, citation support, hallucination markers, tone or safety, usually against the prompt or a reference. Example: \"Here is a model answer and its cited sources: rate it for factual accuracy, citation support and hallucination.\" \u2192 LLM_OUTPUT_EVALUATION_GENERAL. Not: \"Was this paragraph written by an AI or a human?\" (authorship detection, not quality) \u2192 AI_TEXT_DETECTION_GENERAL. Not: \"Did the agent complete this task correctly?\" (scoring an execution against a rubric) \u2192 TASK_EXECUTION_QUALITY_GENERAL.",
+   "keccak256": "0415bd074ec74d142da8122bf44db76eb725fcdd575132daccb36f1b5aac2a49",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/0415bd074ec74d142da8122bf44db76eb725fcdd575132daccb36f1b5aac2a49.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_llm_output_evaluation_0415bd07/runnable",
+   "registered_at": "2026-12-06T08:14:28Z",
+   "promoted_at": "2026-12-06T10:14:19Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for LLM_OUTPUT_EVALUATION at 26 of 28 pairs, beating the foundation (its own score, no adapter) at 15 of 28 (margin 2 pairs, corpus 141a62f082b3)",
+   "win_rate": 0.9285714285714286,
+   "pairs": 28,
+   "wins": 26,
+   "wilson95": [
+    0.774,
+    0.98
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.5357142857142857,
+    "pairs": 28
+   },
+   "incumbent": null,
+   "seed_epoch": 129,
+   "corpus_version": "141a62f082b36de9be826b0593838d4b7b344e56d1d550c40258413d33a7545b",
+   "sample_root": "98b230992a16376cd2a79d5ffc1876087fcc11e4c0fc23bea84331094e476ae9",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "TA3-synth-g1b-LLM_OUTPUT_EVALUATION.safetensors",
+    "bytes": 6317000,
+    "sha256": "3a87908011c41a6d36163ed0ad13c21b0057fd59cc20a64d926d7caf308da928",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "LLM_OUTPUT_EVALUATION",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "synth-g1b",
+    "kind": "a generalist for all Intents, trained on 1,300 pairs from the synth pair set for 2 epochs and started from synth-g1a",
+    "chain": [
+     "synth-g1b",
+     "synth-g1a"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "synth-g1b",
+     "pairs": 1300,
+     "epochs": 2,
+     "lr": 0.0002
+    }
+   },
+   "missions": [
+    "consumer-platform",
+    "model-economy",
+    "personal-agent"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists LLM_OUTPUT_EVALUATION",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-06T10:14:19Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-06 10:59 UTC"
   },
   {
    "registration_id": 503,
@@ -3896,6 +4060,87 @@
     "since": "2026-12-04T20:17:06Z",
     "foundation_updated": true
    }
+  },
+  {
+   "registration_id": 954,
+   "intent": "URL_SAFE",
+   "class": "judgment",
+   "description": "Query supplies a URL or domain and asks whether it is listed as malicious across live threat feeds, DNS blocklists, phishing databases or domain reputation services, with the sources that flagged it. Example: \"Check https://login-secure-update.example.com against threat feeds and DNS blocklists: is it listed for phishing, and by which engines?\" \u2192 URL_SAFE_GENERAL. Not: \"Is this link safe to click?\" (a single general safe/unsafe verdict on one URL) \u2192 URL_SCAN_VERDICT. Not: \"Is example.com's TLS certificate valid?\" (certificate detail) \u2192 SSL_VERIFICATION_CERT.",
+   "keccak256": "52b124821f9f24e44e1b1d80fbf14d25524392065e3bd771be609964752ee984",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/52b124821f9f24e44e1b1d80fbf14d25524392065e3bd771be609964752ee984.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_url_safe_52b12482/runnable",
+   "registered_at": "2026-12-06T08:14:28Z",
+   "promoted_at": "2026-12-06T10:10:16Z",
+   "decision": "won",
+   "reason": "promoted: won the competition for URL_SAFE at 20 of 23 pairs vs the incumbent (registration 956) at 18 of 23 (margin 2 pairs, corpus ec967c55113e)",
+   "win_rate": 0.8695652173913043,
+   "pairs": 23,
+   "wins": 20,
+   "wilson95": [
+    0.679,
+    0.955
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "incumbent",
+   "foundation_baseline": null,
+   "incumbent": {
+    "registration_id": "956",
+    "win_rate": 0.782608695652174,
+    "pairs": 23,
+    "ours": true
+   },
+   "seed_epoch": 129,
+   "corpus_version": "ec967c55113e3a47471cdab5785b118eb147e46838c88199208e948bf7b96071",
+   "sample_root": "dbb2d2568e01a7e6235d0c4a98298c08b439afffae3630ab40b8a6732a4b8d1f",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "TA2-synth-g1a-URL_SAFE.safetensors",
+    "bytes": 6316984,
+    "sha256": "aa53cb49845e0abd414e834a6c4c363aedffa2a54188800ac619133d463f3b5c",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "URL_SAFE",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "synth-g1a",
+    "kind": "a generalist for all Intents, trained on 1,300 pairs from the synth pair set for 2 epochs",
+    "chain": [
+     "synth-g1a"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "synth-g1a",
+     "pairs": 1300,
+     "epochs": 2,
+     "lr": 0.0003
+    }
+   },
+   "missions": [
+    "consumer-automation",
+    "consumer-platform",
+    "personal-agent"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists URL_SAFE",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-06T10:10:16Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-06 10:59 UTC"
   },
   {
    "registration_id": 734,

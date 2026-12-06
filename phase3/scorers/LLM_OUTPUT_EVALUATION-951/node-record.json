@@ -1,0 +1,46 @@
+{
+ "wasm": {
+  "registration_id": 951,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "LLM_OUTPUT_EVALUATION",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/0415bd074ec74d142da8122bf44db76eb725fcdd575132daccb36f1b5aac2a49.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_llm_output_evaluation_0415bd07/runnable",
+  "wasm_hash": "0415bd074ec74d142da8122bf44db76eb725fcdd575132daccb36f1b5aac2a49",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.9285714,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for LLM_OUTPUT_EVALUATION at 26 of 28 pairs, beating the foundation (its own score, no adapter) at 15 of 28 (margin 2 pairs, corpus 141a62f082b3)",
+   "corpus_version": "141a62f082b36de9be826b0593838d4b7b344e56d1d550c40258413d33a7545b",
+   "sample_root": "98b230992a16376cd2a79d5ffc1876087fcc11e4c0fc23bea84331094e476ae9",
+   "seed": {
+    "epoch_id": 129,
+    "block_hash": "9c48039e76068a63403d7a3a74f436cfefc43edfab5425bd07d4e5bdcc72ef96",
+    "intent_id": "LLM_OUTPUT_EVALUATION",
+    "corpus_version": "141a62f082b36de9be826b0593838d4b7b344e56d1d550c40258413d33a7545b",
+    "seed": "9237aae9fb491161205e629442a1cd78ba8c6bcf30f9051d3193cd1bbb7a4ece"
+   },
+   "candidate_win_rate": 0.9285714285714286,
+   "candidate_pairs": 28,
+   "opponent": "foundation",
+   "baseline_hash": "f9cc146cdae9f36df1829dddf99752aa044111e36e19bfc1d381d43c754192a8",
+   "incumbent_win_rate": 0.5357142857142857,
+   "incumbent_pairs": 28,
+   "replacement_margin_pairs": 2,
+   "min_win_rate": 0,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "9431849a73e897fa753628341e99a1b15f26959c645bb23b8aa45e0c2c485003"
+  },
+  "registered_at": "2026-12-06T08:14:28Z",
+  "updated_at": "2026-12-06T10:14:19Z"
+ }
+}
