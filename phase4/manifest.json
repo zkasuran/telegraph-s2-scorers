@@ -1,8 +1,8 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-06 14:15 UTC",
- "stamp": "20261206T141548Z",
+ "generated_at": "2026-12-06 15:14 UTC",
+ "stamp": "20261206T151419Z",
  "phase": 4,
  "snapshot": {
   "champions_total": 13,
@@ -16,7 +16,7 @@
    954
   ],
   "next": 6,
-  "file": "phase4/evidence/champions-20261206T141548Z.json"
+  "file": "phase4/evidence/champions-20261206T151419Z.json"
  },
  "also_in_main_packet": [],
  "scorers": [
@@ -96,7 +96,7 @@
     "since": "2026-12-06T11:04:47Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 14:15 UTC"
+   "built_at": "2026-12-06 15:14 UTC"
   },
   {
    "registration_id": 948,
@@ -176,7 +176,7 @@
     "since": "2026-12-06T10:44:26Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 14:15 UTC"
+   "built_at": "2026-12-06 15:14 UTC"
   },
   {
    "registration_id": 951,
@@ -256,7 +256,7 @@
     "since": "2026-12-06T10:14:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 14:15 UTC"
+   "built_at": "2026-12-06 15:14 UTC"
   },
   {
    "registration_id": 939,
@@ -334,7 +334,7 @@
     "since": "2026-12-06T13:31:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 14:15 UTC"
+   "built_at": "2026-12-06 15:14 UTC"
   },
   {
    "registration_id": 943,
@@ -413,7 +413,7 @@
     "since": "2026-12-06T13:08:58Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 14:15 UTC"
+   "built_at": "2026-12-06 15:14 UTC"
   },
   {
    "registration_id": 954,
@@ -494,7 +494,7 @@
     "since": "2026-12-06T10:10:16Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 14:15 UTC"
+   "built_at": "2026-12-06 15:14 UTC"
   }
  ]
 }
