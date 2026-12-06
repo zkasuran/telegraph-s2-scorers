@@ -1,0 +1,46 @@
+{
+ "wasm": {
+  "registration_id": 943,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "TASK_EXECUTION_QUALITY",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/c5b796cb17a6ab40209be49d603fabe9defee3927bcbb52b3f3d8aa0a56bd92c.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_task_execution_quality_c5b796cb/runnable",
+  "wasm_hash": "c5b796cb17a6ab40209be49d603fabe9defee3927bcbb52b3f3d8aa0a56bd92c",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.96666664,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for TASK_EXECUTION_QUALITY at 29 of 30 pairs, beating the foundation (its own score, no adapter) at 25 of 30 (margin 2 pairs, corpus 734d8870739f)",
+   "corpus_version": "734d8870739f55aac20f4b0068db1863034164d4f61b76532ca78df87d05a8bd",
+   "sample_root": "a212278794a47d65b7ec24b9c22492777daab6fedef4e0826f972707d04c9865",
+   "seed": {
+    "epoch_id": 129,
+    "block_hash": "9c48039e76068a63403d7a3a74f436cfefc43edfab5425bd07d4e5bdcc72ef96",
+    "intent_id": "TASK_EXECUTION_QUALITY",
+    "corpus_version": "734d8870739f55aac20f4b0068db1863034164d4f61b76532ca78df87d05a8bd",
+    "seed": "f74a9b518abaccb1399cdb9f08eb10686b6da7fded1ca8345720a872d6105074"
+   },
+   "candidate_win_rate": 0.9666666666666667,
+   "candidate_pairs": 30,
+   "opponent": "foundation",
+   "baseline_hash": "f9cc146cdae9f36df1829dddf99752aa044111e36e19bfc1d381d43c754192a8",
+   "incumbent_win_rate": 0.8333333333333334,
+   "incumbent_pairs": 30,
+   "replacement_margin_pairs": 2,
+   "min_win_rate": 0,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "a49bef05bdd95f65c817d4284c4ef00042d52c58dfa0cba0471917e97c3d4e60"
+  },
+  "registered_at": "2026-12-06T08:14:28Z",
+  "updated_at": "2026-12-06T13:08:58Z"
+ }
+}

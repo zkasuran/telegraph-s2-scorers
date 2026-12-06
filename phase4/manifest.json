@@ -1,20 +1,21 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-06 11:52 UTC",
- "stamp": "20261206T115254Z",
+ "generated_at": "2026-12-06 13:14 UTC",
+ "stamp": "20261206T131428Z",
  "phase": 4,
  "snapshot": {
-  "champions_total": 11,
-  "ours": 4,
+  "champions_total": 12,
+  "ours": 5,
   "held_now": [
+   943,
    947,
    948,
    951,
    954
   ],
   "next": 6,
-  "file": "phase4/evidence/champions-20261206T115254Z.json"
+  "file": "phase4/evidence/champions-20261206T131428Z.json"
  },
  "also_in_main_packet": [],
  "scorers": [
@@ -94,7 +95,7 @@
     "since": "2026-12-06T11:04:47Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 11:52 UTC"
+   "built_at": "2026-12-06 13:14 UTC"
   },
   {
    "registration_id": 948,
@@ -174,7 +175,7 @@
     "since": "2026-12-06T10:44:26Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 11:52 UTC"
+   "built_at": "2026-12-06 13:14 UTC"
   },
   {
    "registration_id": 951,
@@ -254,7 +255,86 @@
     "since": "2026-12-06T10:14:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 11:52 UTC"
+   "built_at": "2026-12-06 13:14 UTC"
+  },
+  {
+   "registration_id": 943,
+   "intent": "TASK_EXECUTION_QUALITY",
+   "class": "judgment",
+   "description": "Query supplies an agent or job's actual output together with the task it was given, and asks how well it was executed against a rubric or an expected schema. Example: \"Here is the task spec and the agent's output: score it against this rubric and the required JSON schema.\" \u2192 TASK_EXECUTION_QUALITY_GENERAL. Not: \"Book me a flight and reserve a hotel.\" (a request to perform the task) \u2192 TASK_COMPLETION_GENERAL. Not: \"Rate this model answer for factual accuracy and hallucination.\" (judging generative content itself) \u2192 LLM_OUTPUT_EVALUATION_GENERAL.",
+   "keccak256": "c5b796cb17a6ab40209be49d603fabe9defee3927bcbb52b3f3d8aa0a56bd92c",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/c5b796cb17a6ab40209be49d603fabe9defee3927bcbb52b3f3d8aa0a56bd92c.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_task_execution_quality_c5b796cb/runnable",
+   "registered_at": "2026-12-06T08:14:28Z",
+   "promoted_at": "2026-12-06T13:08:58Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for TASK_EXECUTION_QUALITY at 29 of 30 pairs, beating the foundation (its own score, no adapter) at 25 of 30 (margin 2 pairs, corpus 734d8870739f)",
+   "win_rate": 0.9666666666666667,
+   "pairs": 30,
+   "wins": 29,
+   "wilson95": [
+    0.833,
+    0.994
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.8333333333333334,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 129,
+   "corpus_version": "734d8870739f55aac20f4b0068db1863034164d4f61b76532ca78df87d05a8bd",
+   "sample_root": "a212278794a47d65b7ec24b9c22492777daab6fedef4e0826f972707d04c9865",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "TA2-synth-g1a-TASK_EXECUTION_QUALITY.safetensors",
+    "bytes": 6317000,
+    "sha256": "aebd83791491537ef54fcc620648059d1cf785a204781b48c5e3273946216f16",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "TASK_EXECUTION_QUALITY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": "synth-g1a",
+    "kind": "a generalist for all Intents, trained on 1,300 pairs from the synth pair set for 2 epochs",
+    "chain": [
+     "synth-g1a"
+    ],
+    "taint_rows_this_family": 0,
+    "run": {
+     "run": "synth-g1a",
+     "pairs": 1300,
+     "epochs": 2,
+     "lr": 0.0003
+    }
+   },
+   "missions": [
+    "autonomous-systems",
+    "mining-and-power",
+    "model-economy"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists TASK_EXECUTION_QUALITY",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-06T13:08:58Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-06 13:14 UTC"
   },
   {
    "registration_id": 954,
@@ -335,7 +415,7 @@
     "since": "2026-12-06T10:10:16Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-06 11:52 UTC"
+   "built_at": "2026-12-06 13:14 UTC"
   }
  ]
 }
