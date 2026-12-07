@@ -2,13 +2,13 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/201
 
-Numbers as of 2026-12-07 19:16 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 15 listed by the official mission map and 1 matched by us as the closest fit. Together they hold 2,604 rows, 2,047 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-07 22:54 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 15 listed by the official mission map and 1 matched by us as the closest fit. Together they hold 2,604 rows, 2,097 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
 | Intent | Rows | Eligible | Waiting under a limit | Pool contributors |
 |---|---|---|---|---|
-| [CORPORATE_REGISTRY_LOOKUP_GENERAL](../intents/CORPORATE_REGISTRY_LOOKUP_GENERAL.md) | 839 | 562 | 277 | 8 |
+| [CORPORATE_REGISTRY_LOOKUP_GENERAL](../intents/CORPORATE_REGISTRY_LOOKUP_GENERAL.md) | 839 | 612 | 227 | 9 |
 | [ONCHAIN_METRIC_VERIFY_GENERAL](../intents/ONCHAIN_METRIC_VERIFY_GENERAL.md) | 511 | 258 | 253 | 8 |
 | [CRYPTO_TRANSFER_VERIFY_GENERAL](../intents/CRYPTO_TRANSFER_VERIFY_GENERAL.md) | 300 | 300 | 0 | 6 |
 | [WASH_TRADING_DETECTION_GENERAL](../intents/WASH_TRADING_DETECTION_GENERAL.md) | 240 | 240 | 0 | 10 |

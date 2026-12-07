@@ -2,13 +2,13 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/200
 
-Numbers as of 2026-12-07 19:16 UTC. 15 Intents with rows from wallet `0xDB6c...7777` serve this mission: 15 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,585 rows, 2,344 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-07 22:54 UTC. 15 Intents with rows from wallet `0xDB6c...7777` serve this mission: 15 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,585 rows, 2,394 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
 | Intent | Rows | Eligible | Waiting under a limit | Pool contributors |
 |---|---|---|---|---|
-| [CORPORATE_REGISTRY_LOOKUP_GENERAL](../intents/CORPORATE_REGISTRY_LOOKUP_GENERAL.md) | 839 | 562 | 277 | 8 |
+| [CORPORATE_REGISTRY_LOOKUP_GENERAL](../intents/CORPORATE_REGISTRY_LOOKUP_GENERAL.md) | 839 | 612 | 227 | 9 |
 | [SENSOR_TELEMETRY_VERIFY_GENERAL](../intents/SENSOR_TELEMETRY_VERIFY_GENERAL.md) | 590 | 199 | 390 | 3 |
 | [SLA_COMPLIANCE_GENERAL](../intents/SLA_COMPLIANCE_GENERAL.md) | 520 | 199 | 321 | 4 |
 | [DATACENTER_TELEMETRY_VERIFY_GENERAL](../intents/DATACENTER_TELEMETRY_VERIFY_GENERAL.md) | 400 | 199 | 201 | 3 |

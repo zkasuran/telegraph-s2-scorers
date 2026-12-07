@@ -1,7 +1,7 @@
 $ python3 verify_eval.py
 (run against the live node when these documents were written; exit code 0)
 
-ok: wallet 0xDB6c...7777 holds 24611 rows in 102 Intents (documented: 24611 in 102) now. The documents were measured 2026-12-07 19:16 UTC.
+ok: wallet 0xDB6c...7777 holds 24611 rows in 102 Intents (documented: 24611 in 102) now. The documents were measured 2026-12-07 22:54 UTC.
 ok: ACADEMIC_SEARCH_GENERAL anchor row 38672f7679466625 is under the wallet (state eligible, uploaded 2026-11-02)
 same: ACADEMIC_SEARCH_GENERAL 150 rows: 150 eligible
 ok: AIR_QUALITY_INDEX_GENERAL anchor row fe30b4ce0716ef64 is under the wallet (state eligible, uploaded 2026-11-01)
@@ -33,7 +33,7 @@ same: CONTENT_EXTRACTION_GENERAL 445 rows: 199 eligible, 155 quarantine, 91 supe
 ok: CONTENT_MODERATION_GENERAL anchor row dd1e2722df0e4989 is under the wallet (state eligible, uploaded 2026-11-07)
 same: CONTENT_MODERATION_GENERAL 120 rows: 120 eligible
 ok: CORPORATE_REGISTRY_LOOKUP_GENERAL anchor row b1d2855e9218fc38 is under the wallet (state eligible, uploaded 2026-11-01)
-same: CORPORATE_REGISTRY_LOOKUP_GENERAL 839 rows: 562 eligible, 277 quarantine
+same: CORPORATE_REGISTRY_LOOKUP_GENERAL 839 rows: 612 eligible, 227 quarantine
 ok: CREDIT_SCORE_VERIFY_GENERAL anchor row 5054a3a739cd208b is under the wallet (state eligible, uploaded 2026-11-01)
 same: CREDIT_SCORE_VERIFY_GENERAL 264 rows: 199 eligible, 6 quarantine, 59 rejected
 ok: CROSS_CHAIN_STATE_VERIFY_GENERAL anchor row fe589616178aacbe is under the wallet (state eligible, uploaded 2026-11-14)
