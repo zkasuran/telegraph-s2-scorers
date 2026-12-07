@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 14:39 UTC",
- "canonical_total": 28,
+ "generated_at": "2026-12-07 22:08 UTC",
+ "canonical_total": 38,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 21,
-  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 6,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 30,
+  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 7,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
  },
  "champions": [
@@ -26,6 +26,15 @@
    "updated_at": "2026-12-06T16:35:30Z"
   },
   {
+   "family": "CONTENT_MODERATION",
+   "registration_id": 1039,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "bc0ac895a453047e3df9dd4d49f33d82d0f25da761c30756039d84f237cb74f3",
+   "win_rate": 0.8888888888888888,
+   "pairs": 27,
+   "updated_at": "2026-12-07T15:42:03Z"
+  },
+  {
    "family": "CROSS_CHAIN_STATE_VERIFY",
    "registration_id": 1022,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -42,6 +51,15 @@
    "win_rate": null,
    "pairs": null,
    "updated_at": "2026-11-19T22:10:51Z"
+  },
+  {
+   "family": "CRYPTO_YIELD_RATE",
+   "registration_id": 1041,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "df73399950e84fbb8d8d0cd6eaf42d8a11c2009cfae62a91f9e301525c3f4023",
+   "win_rate": 0.8666666666666667,
+   "pairs": 30,
+   "updated_at": "2026-12-07T16:16:42Z"
   },
   {
    "family": "CURRENCY_EXCHANGE",
@@ -71,6 +89,15 @@
    "updated_at": "2026-12-06T11:04:47Z"
   },
   {
+   "family": "FRAUD_RISK",
+   "registration_id": 1062,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "194b3a048fb4900cd562f8e4289d8d4f7cb9f74fa86420ecc52ed74314207b4c",
+   "win_rate": 0.875,
+   "pairs": 24,
+   "updated_at": "2026-12-07T19:00:34Z"
+  },
+  {
    "family": "FX_NOW",
    "registration_id": 148,
    "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
@@ -87,6 +114,15 @@
    "win_rate": 0.8695652173913043,
    "pairs": 23,
    "updated_at": "2026-12-06T17:14:35Z"
+  },
+  {
+   "family": "IMAGE_CAPTIONING",
+   "registration_id": 1071,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "191f7570658e78be68086708e6655cf67def9bdd8460d9192717f4cdc885a164",
+   "win_rate": 0.7083333333333334,
+   "pairs": 24,
+   "updated_at": "2026-12-07T20:38:31Z"
   },
   {
    "family": "LIQUIDITY_DEPTH_VERIFY",
@@ -107,6 +143,15 @@
    "updated_at": "2026-12-06T10:14:19Z"
   },
   {
+   "family": "LOAN_INTEREST_RATE_QUOTE",
+   "registration_id": 1044,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "5711abceb6a6ae6bf121e2174a411bc041e376340a756020cb425b6b31de8e45",
+   "win_rate": 0.75,
+   "pairs": 24,
+   "updated_at": "2026-12-07T16:31:12Z"
+  },
+  {
    "family": "MINING_HASHPRICE_VERIFY",
    "registration_id": 1020,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -116,6 +161,15 @@
    "updated_at": "2026-12-07T06:50:11Z"
   },
   {
+   "family": "NEWS_SEARCH",
+   "registration_id": 1052,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "ce97cbf95445c63bd7fa93a2476de687b537008bf6f965b979cea34d6ec42bc7",
+   "win_rate": 0.9,
+   "pairs": 30,
+   "updated_at": "2026-12-07T18:01:30Z"
+  },
+  {
    "family": "ONCHAIN_METRIC_VERIFY",
    "registration_id": 1012,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -123,6 +177,33 @@
    "win_rate": 0.76,
    "pairs": 25,
    "updated_at": "2026-12-07T04:14:27Z"
+  },
+  {
+   "family": "PRODUCT_AUTHENTICITY",
+   "registration_id": 1049,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "0e4504d72ead88f90b794f2fd5a1a4bbb49c9e89b8e2ffe5641f00cee903917f",
+   "win_rate": 0.9333333333333333,
+   "pairs": 30,
+   "updated_at": "2026-12-07T17:18:05Z"
+  },
+  {
+   "family": "SECURITY_REVIEW",
+   "registration_id": 1059,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "515bf7eb34315d92d214711706bb76344888727e2767bc9aa782e35f68d00261",
+   "win_rate": 0.7142857142857143,
+   "pairs": 28,
+   "updated_at": "2026-12-07T18:41:56Z"
+  },
+  {
+   "family": "SENSOR_TELEMETRY_VERIFY",
+   "registration_id": 1034,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "307bf66b7dfc1a78497069451b488007ed64ac65a2590bccfb5a0586488c3e50",
+   "win_rate": 0.8666666666666667,
+   "pairs": 30,
+   "updated_at": "2026-12-07T15:00:29Z"
   },
   {
    "family": "SLA_COMPLIANCE",
@@ -195,6 +276,15 @@
    "win_rate": 1,
    "pairs": 23,
    "updated_at": "2026-12-05T07:09:46Z"
+  },
+  {
+   "family": "TOKEN_TOTAL_SUPPLY_VERIFY",
+   "registration_id": 1070,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "adc249f8f94ac7493c29a4a1f21b7477d442c6629ea2e3f2bfe3626bf70e24f6",
+   "win_rate": 0.7666666666666667,
+   "pairs": 30,
+   "updated_at": "2026-12-07T20:38:39Z"
   },
   {
    "family": "TVL_LOOKUP",

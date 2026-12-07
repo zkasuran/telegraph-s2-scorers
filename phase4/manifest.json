@@ -1,12 +1,12 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-07 14:39 UTC",
- "stamp": "20261207T143916Z",
+ "generated_at": "2026-12-07 22:08 UTC",
+ "stamp": "20261207T220827Z",
  "phase": 4,
  "snapshot": {
-  "champions_total": 28,
-  "ours": 21,
+  "champions_total": 38,
+  "ours": 30,
   "held_now": [
    885,
    889,
@@ -28,10 +28,19 @@
    1020,
    1021,
    1022,
-   1023
+   1023,
+   1034,
+   1041,
+   1044,
+   1049,
+   1052,
+   1059,
+   1062,
+   1070,
+   1071
   ],
-  "next": 6,
-  "file": "phase4/evidence/champions-20261207T143916Z.json"
+  "next": 7,
+  "file": "phase4/evidence/champions-20261207T220827Z.json"
  },
  "also_in_main_packet": [],
  "scorers": [
@@ -110,7 +119,7 @@
     "since": "2026-12-06T16:26:49Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 889,
@@ -188,7 +197,7 @@
     "since": "2026-12-06T16:35:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 1022,
@@ -260,7 +269,78 @@
     "since": "2026-12-07T08:40:18Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
+  },
+  {
+   "registration_id": 1041,
+   "intent": "CRYPTO_YIELD_RATE",
+   "class": "judgment",
+   "description": "Tracks annualized percentage yields (APY), staking reward rates, and lending pool yields across DeFi protocols.",
+   "keccak256": "df73399950e84fbb8d8d0cd6eaf42d8a11c2009cfae62a91f9e301525c3f4023",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/df73399950e84fbb8d8d0cd6eaf42d8a11c2009cfae62a91f9e301525c3f4023.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_crypto_yield_rate_df733999/runnable",
+   "registered_at": "2026-12-07T07:10:34Z",
+   "promoted_at": "2026-12-07T16:16:42Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for CRYPTO_YIELD_RATE at 26 of 30 pairs, beating the foundation (its own score, no adapter) at 15 of 30 (margin 2 pairs, corpus f130d9863d7b)",
+   "win_rate": 0.8666666666666667,
+   "pairs": 30,
+   "wins": 26,
+   "wilson95": [
+    0.703,
+    0.947
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.5,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 137,
+   "corpus_version": "f130d9863d7b45fe1ac6029255a5be7ccdc4b9a88d99a25a34e00fdb339e47fc",
+   "sample_root": "4a56da65e66fadc66977d2a98852ba23b36a0198ab206ed31677567d97d1d909",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R3-s34-CRYPTO_YIELD_RATE.safetensors",
+    "bytes": 6316992,
+    "sha256": "daccae790482107e6a55f823b105a7f736cbdcbb20988ca0d09cab72197f0fed",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "CRYPTO_YIELD_RATE",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "asset-management",
+    "stablecoin"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists CRYPTO_YIELD_RATE",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T16:16:42Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 1023,
@@ -330,7 +410,7 @@
     "since": "2026-12-07T07:17:14Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 947,
@@ -408,7 +488,78 @@
     "since": "2026-12-06T11:04:47Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
+  },
+  {
+   "registration_id": 1062,
+   "intent": "FRAUD_RISK",
+   "class": "judgment",
+   "description": "Query supplies actor context - device fingerprint, IP, email, signup or session behaviour - and asks for a forward-looking probability that the actor is fraudulent. There is no ground truth at query time; the answer is a score. Example: \"Score the fraud risk of this signup: IP 45.83.x.x, headless browser fingerprint, disposable email domain.\" \u2192 FRAUD_RISK_GENERAL. Not: \"Is this specific transaction from 0xabc... fraudulent?\" (an assessment of one concrete thing that already happened) \u2192 FRAUD_DETECTION_GENERAL. Not: \"Where is IP 45.83.x.x located?\" (a plain geolocation lookup) \u2192 IP_GEOLOCATION_GENERAL.",
+   "keccak256": "194b3a048fb4900cd562f8e4289d8d4f7cb9f74fa86420ecc52ed74314207b4c",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/194b3a048fb4900cd562f8e4289d8d4f7cb9f74fa86420ecc52ed74314207b4c.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_fraud_risk_194b3a04/runnable",
+   "registered_at": "2026-12-07T10:54:24Z",
+   "promoted_at": "2026-12-07T19:00:34Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for FRAUD_RISK at 21 of 24 pairs, beating the foundation (its own score, no adapter) at 16 of 24 (margin 2 pairs, corpus e4644f30d740)",
+   "win_rate": 0.875,
+   "pairs": 24,
+   "wins": 21,
+   "wilson95": [
+    0.69,
+    0.957
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.6666666666666666,
+    "pairs": 24
+   },
+   "incumbent": null,
+   "seed_epoch": 137,
+   "corpus_version": "e4644f30d74020d4aa1ce8fb0f39b546d3897301c01dba22160db7afd58a6689",
+   "sample_root": "2b4b12e16453bb2a329eb9054b700e2134531d59d4c5f9ee2f6174d6e44cba26",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R4-e3-prod-e5-FRAUD_RISK.safetensors",
+    "bytes": 6316992,
+    "sha256": "f33a8d0705b0fa18d67d6b6e014a717edeefc29ef26272a7fcf9b729f850699b",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "FRAUD_RISK",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "consumer-platform",
+    "stablecoin"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists FRAUD_RISK",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T19:00:34Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 901,
@@ -487,7 +638,79 @@
     "since": "2026-12-06T17:14:35Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
+  },
+  {
+   "registration_id": 1071,
+   "intent": "IMAGE_CAPTIONING",
+   "class": "judgment",
+   "description": "Generates descriptive, contextual alt-text captions describing the primary subjects and scenes in image files.",
+   "keccak256": "191f7570658e78be68086708e6655cf67def9bdd8460d9192717f4cdc885a164",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/191f7570658e78be68086708e6655cf67def9bdd8460d9192717f4cdc885a164.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_image_captioning_191f7570/runnable",
+   "registered_at": "2026-12-07T11:00:48Z",
+   "promoted_at": "2026-12-07T20:38:31Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for IMAGE_CAPTIONING at 17 of 24 pairs, beating the foundation (its own score, no adapter) at 15 of 24 (margin 2 pairs, corpus 2c207d8ce2ba)",
+   "win_rate": 0.7083333333333334,
+   "pairs": 24,
+   "wins": 17,
+   "wilson95": [
+    0.508,
+    0.851
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.625,
+    "pairs": 24
+   },
+   "incumbent": null,
+   "seed_epoch": 137,
+   "corpus_version": "2c207d8ce2ba9f2c6613da760026f87d8b87484d0180d443ff23d1c67ea9ba70",
+   "sample_root": "2842c8fe964802da7c3f507b70d536894cd4a0668e90f4d893b9c2c1e11c854b",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R4-e3-prod-e5-IMAGE_CAPTIONING.safetensors",
+    "bytes": 6316992,
+    "sha256": "a1c29ba5d65bafff8044f591aa4d9b9e6da65738a57ab6eb0ba890140261716e",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "IMAGE_CAPTIONING",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "autonomous-systems",
+    "conflict-intelligence",
+    "consumer-platform"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists IMAGE_CAPTIONING",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T20:38:31Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 948,
@@ -567,7 +790,7 @@
     "since": "2026-12-06T10:44:26Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 951,
@@ -647,7 +870,78 @@
     "since": "2026-12-06T10:14:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
+  },
+  {
+   "registration_id": 1044,
+   "intent": "LOAN_INTEREST_RATE_QUOTE",
+   "class": "judgment",
+   "description": "Aggregates residential mortgage APRs, prime lending rates, and personal loan interest quotes.",
+   "keccak256": "5711abceb6a6ae6bf121e2174a411bc041e376340a756020cb425b6b31de8e45",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/5711abceb6a6ae6bf121e2174a411bc041e376340a756020cb425b6b31de8e45.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_loan_interest_rate_quote_5711abce/runnable",
+   "registered_at": "2026-12-07T07:16:53Z",
+   "promoted_at": "2026-12-07T16:31:12Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for LOAN_INTEREST_RATE_QUOTE at 18 of 24 pairs, beating the foundation (its own score, no adapter) at 14 of 24 (margin 2 pairs, corpus cccfa87b3eb8)",
+   "win_rate": 0.75,
+   "pairs": 24,
+   "wins": 18,
+   "wilson95": [
+    0.551,
+    0.88
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.5833333333333334,
+    "pairs": 24
+   },
+   "incumbent": null,
+   "seed_epoch": 137,
+   "corpus_version": "cccfa87b3eb8b627686e380e15295faa84198d8986c7f64a16dae3049ed7354d",
+   "sample_root": "ddae0f126b8804b45e9019717fd9daf0eca8ac7c1039aaf9ddef57810f31e9e5",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R3-s34-LOAN_INTEREST_RATE_QUOTE.safetensors",
+    "bytes": 6317000,
+    "sha256": "953c2b927dbe8467e2fd926a695887c7c3aa61798c6b0c8f2df7a284c9a3e708",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "LOAN_INTEREST_RATE_QUOTE",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "conflict-intelligence",
+    "institutional-markets"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists LOAN_INTEREST_RATE_QUOTE",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T16:31:12Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 1020,
@@ -717,7 +1011,77 @@
     "since": "2026-12-07T06:50:11Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
+  },
+  {
+   "registration_id": 1052,
+   "intent": "NEWS_SEARCH",
+   "class": "judgment",
+   "description": "Query asks for news articles or coverage matching a topic, entity or time period. Prefer NEWS_HEADLINES_GENERAL when the user wants a headline list rather than article results. Example: \"Find recent articles covering the merger between company X and company Y.\" \u2192 NEWS_SEARCH_GENERAL. Not: \"Just give me the top headlines about company X.\" (wants a headline list, not article coverage) \u2192 NEWS_HEADLINES_GENERAL.",
+   "keccak256": "ce97cbf95445c63bd7fa93a2476de687b537008bf6f965b979cea34d6ec42bc7",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/ce97cbf95445c63bd7fa93a2476de687b537008bf6f965b979cea34d6ec42bc7.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_news_search_ce97cbf9/runnable",
+   "registered_at": "2026-12-07T07:16:53Z",
+   "promoted_at": "2026-12-07T18:01:30Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for NEWS_SEARCH at 27 of 30 pairs, beating the foundation (its own score, no adapter) at 24 of 30 (margin 2 pairs, corpus a61ebc347bae)",
+   "win_rate": 0.9,
+   "pairs": 30,
+   "wins": 27,
+   "wilson95": [
+    0.744,
+    0.965
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.8,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 137,
+   "corpus_version": "a61ebc347bae2398f056e5aafe4b665d04a1b66074b24aa2a5bb4d5e88365ced",
+   "sample_root": "548ac477c507a864cbd25c03255aed5c800e0420658d0445aa331062046e9959",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R3-s34-NEWS_SEARCH.safetensors",
+    "bytes": 6316992,
+    "sha256": "4a9689e9552ecb304b94fa52e76fe6f1b87ea275b85f98168f7374ff24468305",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "NEWS_SEARCH",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "personal-agent"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "NEWS_SEARCH is not in any mission list. Closest fit: answers an assistant buys to finish a task",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T18:01:30Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 1012,
@@ -789,7 +1153,222 @@
     "since": "2026-12-07T04:14:27Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
+  },
+  {
+   "registration_id": 1049,
+   "intent": "PRODUCT_AUTHENTICITY",
+   "class": "judgment",
+   "description": "Query supplies a serial number, barcode, GTIN or product identifier and asks whether the item is genuine according to the manufacturer or an authorized registry. Example: \"Is serial 8F2K-99213 a genuine unit in the brand registry, and does GTIN 00012345600012 resolve to this product?\" \u2192 PRODUCT_AUTHENTICITY_GENERAL. Not: \"Is this photo of the product AI-generated?\" (media forensics) \u2192 MEDIA_FORENSIC_VERIFY_GENERAL. Not: \"Is this certificate of authenticity document genuine?\" (document integrity) \u2192 DOCUMENT_AUTHENTICITY_GENERAL.",
+   "keccak256": "0e4504d72ead88f90b794f2fd5a1a4bbb49c9e89b8e2ffe5641f00cee903917f",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/0e4504d72ead88f90b794f2fd5a1a4bbb49c9e89b8e2ffe5641f00cee903917f.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_product_authenticity_0e4504d7/runnable",
+   "registered_at": "2026-12-07T07:16:53Z",
+   "promoted_at": "2026-12-07T17:18:05Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for PRODUCT_AUTHENTICITY at 28 of 30 pairs, beating the foundation (its own score, no adapter) at 21 of 30 (margin 2 pairs, corpus a94517a77dce)",
+   "win_rate": 0.9333333333333333,
+   "pairs": 30,
+   "wins": 28,
+   "wilson95": [
+    0.787,
+    0.982
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.7,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 137,
+   "corpus_version": "a94517a77dcef6de42623f5ba84aacc443d33e9bb03feb18c4ed1578dba76a64",
+   "sample_root": "8be6602dbbd1318a17c2834154e9994c785f08c139effa5b2d2a79c19ada57d7",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R3-s34-PRODUCT_AUTHENTICITY.safetensors",
+    "bytes": 6317000,
+    "sha256": "08a6eafbb443659e5866d420aad56917cf0bd43e507bc9de533ec4b1844bc098",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "PRODUCT_AUTHENTICITY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "consumer-automation",
+    "consumer-platform"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists PRODUCT_AUTHENTICITY",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T17:18:05Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 22:08 UTC"
+  },
+  {
+   "registration_id": 1059,
+   "intent": "SECURITY_REVIEW",
+   "class": "judgment",
+   "description": "Query supplies code, dependencies, endpoints or configuration and asks for security findings with severity: known CVEs in dependencies, leaked credentials, misconfiguration, injection-prone patterns. Example: \"Scan this repository's dependencies and config for known CVEs, committed secrets and misconfigurations, with severities.\" \u2192 SECURITY_REVIEW_GENERAL. Not: \"Is this code well structured and readable?\" (a quality opinion with no security question) \u2192 CODE_REVIEW_GENERAL. Not: \"What is the severity of CVE-2024-3094?\" (one CVE record, no codebase supplied) \u2192 CVE_LOOKUP_CVSS.",
+   "keccak256": "515bf7eb34315d92d214711706bb76344888727e2767bc9aa782e35f68d00261",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/515bf7eb34315d92d214711706bb76344888727e2767bc9aa782e35f68d00261.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_security_review_515bf7eb/runnable",
+   "registered_at": "2026-12-07T10:54:24Z",
+   "promoted_at": "2026-12-07T18:41:56Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for SECURITY_REVIEW at 20 of 28 pairs, beating the foundation (its own score, no adapter) at 15 of 28 (margin 2 pairs, corpus bdf39002e458)",
+   "win_rate": 0.7142857142857143,
+   "pairs": 28,
+   "wins": 20,
+   "wilson95": [
+    0.529,
+    0.847
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.5357142857142857,
+    "pairs": 28
+   },
+   "incumbent": null,
+   "seed_epoch": 137,
+   "corpus_version": "bdf39002e458707c29625900046a32ce20f3a41b0531607decd4b62f2fc40bbd",
+   "sample_root": "8e585ee616667eaedfa71c8d9a5242a8e2b2873d0c5991be9c7bb708929b4757",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R4-e3-prod-e5-SECURITY_REVIEW.safetensors",
+    "bytes": 6316992,
+    "sha256": "92653a8bd1d5c1e5667b75118e1e5e3479ece202948e3c0c5840a12808498c67",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "SECURITY_REVIEW",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "exchange",
+    "model-economy",
+    "web3-defi"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists SECURITY_REVIEW",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T18:41:56Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 22:08 UTC"
+  },
+  {
+   "registration_id": 1034,
+   "intent": "SENSOR_TELEMETRY_VERIFY",
+   "class": "judgment",
+   "description": "Query names an IoT device, MQTT topic or sensor feed and asks whether its readings are live, within calibration bounds and cryptographically intact. Example: \"Is device 44 on this MQTT topic still reporting, are its readings within calibration range, and does the payload HMAC verify?\" \u2192 SENSOR_TELEMETRY_VERIFY_GENERAL. Not: \"What is the PUE of the data hall?\" (facility-level metrics) \u2192 DATACENTER_TELEMETRY_VERIFY_GENERAL.",
+   "keccak256": "307bf66b7dfc1a78497069451b488007ed64ac65a2590bccfb5a0586488c3e50",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/307bf66b7dfc1a78497069451b488007ed64ac65a2590bccfb5a0586488c3e50.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_sensor_telemetry_verify_307bf66b/runnable",
+   "registered_at": "2026-12-07T06:38:24Z",
+   "promoted_at": "2026-12-07T15:00:29Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for SENSOR_TELEMETRY_VERIFY at 26 of 30 pairs, beating the foundation (its own score, no adapter) at 18 of 30 (margin 2 pairs, corpus 5b90bd43e6f9)",
+   "win_rate": 0.8666666666666667,
+   "pairs": 30,
+   "wins": 26,
+   "wilson95": [
+    0.703,
+    0.947
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.6,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 137,
+   "corpus_version": "5b90bd43e6f9572d6a89bb6600172f6a13be6f90d05bd0a0f2d1a227002b3573",
+   "sample_root": "8919374ac5158dac12bdbb486de9ca0d8d8a8601e02862dfcf747f45aec24a8e",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R1B-s34-SENSOR_TELEMETRY_VERIFY.safetensors",
+    "bytes": 6317000,
+    "sha256": "ec9066375c8557441058be6e2cec7dde25bd281e9ea7a74ed7c65b069a630090",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "SENSOR_TELEMETRY_VERIFY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "autonomous-systems",
+    "consumer-platform",
+    "mining-and-power"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists SENSOR_TELEMETRY_VERIFY",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T15:00:29Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 1011,
@@ -860,7 +1439,7 @@
     "since": "2026-12-07T04:45:38Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 939,
@@ -938,7 +1517,7 @@
     "since": "2026-12-06T13:31:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 1021,
@@ -1012,7 +1591,7 @@
     "since": "2026-12-07T07:01:20Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 1010,
@@ -1082,7 +1661,7 @@
     "since": "2026-12-07T04:34:11Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 943,
@@ -1161,7 +1740,78 @@
     "since": "2026-12-06T13:08:58Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
+  },
+  {
+   "registration_id": 1070,
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY",
+   "class": "judgment",
+   "description": "Verifies token circulating supply, burnt token balances, and total minted token counts on-chain.",
+   "keccak256": "adc249f8f94ac7493c29a4a1f21b7477d442c6629ea2e3f2bfe3626bf70e24f6",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/adc249f8f94ac7493c29a4a1f21b7477d442c6629ea2e3f2bfe3626bf70e24f6.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_token_total_supply_verify_adc249f8/runnable",
+   "registered_at": "2026-12-07T11:00:48Z",
+   "promoted_at": "2026-12-07T20:38:39Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for TOKEN_TOTAL_SUPPLY_VERIFY at 23 of 30 pairs, beating the foundation (its own score, no adapter) at 21 of 30 (margin 2 pairs, corpus b9ff5dcecf1a)",
+   "win_rate": 0.7666666666666667,
+   "pairs": 30,
+   "wins": 23,
+   "wilson95": [
+    0.591,
+    0.882
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.7,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 137,
+   "corpus_version": "b9ff5dcecf1a9551477e491a1e1238f46ced3a6e6e6c705b755234649c3d2edb",
+   "sample_root": "924d4c66eeafbd7f5ec789ccdb1b7bebef71570abb8c23bf29bb2653564a6f77",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R4-e3-prod-e5-TOKEN_TOTAL_SUPPLY_VERIFY.safetensors",
+    "bytes": 6317000,
+    "sha256": "455a5dd811624b01daf1c07653f7a3ca70574f3836d8349ce2b6063e0d55c66d",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "TOKEN_TOTAL_SUPPLY_VERIFY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "asset-management",
+    "exchange"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists TOKEN_TOTAL_SUPPLY_VERIFY",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T20:38:39Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 1014,
@@ -1231,7 +1881,7 @@
     "since": "2026-12-07T03:57:09Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 954,
@@ -1312,7 +1962,7 @@
     "since": "2026-12-06T10:10:16Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 965,
@@ -1389,7 +2039,7 @@
     "since": "2026-12-06T19:53:10Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 981,
@@ -1461,7 +2111,7 @@
     "since": "2026-12-07T05:16:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 980,
@@ -1531,7 +2181,7 @@
     "since": "2026-12-06T22:10:00Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   },
   {
    "registration_id": 964,
@@ -1610,7 +2260,7 @@
     "since": "2026-12-06T19:47:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 14:39 UTC"
+   "built_at": "2026-12-07 22:08 UTC"
   }
  ]
 }

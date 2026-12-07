@@ -1,0 +1,46 @@
+{
+ "wasm": {
+  "registration_id": 1044,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "LOAN_INTEREST_RATE_QUOTE",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/5711abceb6a6ae6bf121e2174a411bc041e376340a756020cb425b6b31de8e45.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_loan_interest_rate_quote_5711abce/runnable",
+  "wasm_hash": "5711abceb6a6ae6bf121e2174a411bc041e376340a756020cb425b6b31de8e45",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.75,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for LOAN_INTEREST_RATE_QUOTE at 18 of 24 pairs, beating the foundation (its own score, no adapter) at 14 of 24 (margin 2 pairs, corpus cccfa87b3eb8)",
+   "corpus_version": "cccfa87b3eb8b627686e380e15295faa84198d8986c7f64a16dae3049ed7354d",
+   "sample_root": "ddae0f126b8804b45e9019717fd9daf0eca8ac7c1039aaf9ddef57810f31e9e5",
+   "seed": {
+    "epoch_id": 137,
+    "block_hash": "c6bced692aade6ab3bc0afc411932e0073bf5be23af5eff64609fba0fc57e1c6",
+    "intent_id": "LOAN_INTEREST_RATE_QUOTE",
+    "corpus_version": "cccfa87b3eb8b627686e380e15295faa84198d8986c7f64a16dae3049ed7354d",
+    "seed": "f9086c37e3da53ce825c9f9ebfda0c8c8940cdbbfa4937192de2c61552fe1ce3"
+   },
+   "candidate_win_rate": 0.75,
+   "candidate_pairs": 24,
+   "opponent": "foundation",
+   "baseline_hash": "f9cc146cdae9f36df1829dddf99752aa044111e36e19bfc1d381d43c754192a8",
+   "incumbent_win_rate": 0.5833333333333334,
+   "incumbent_pairs": 24,
+   "replacement_margin_pairs": 2,
+   "min_win_rate": 0,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "3064382deaf4318113c46cee7ede277437ef4b820dc47c1a18007e0dc5b982b3"
+  },
+  "registered_at": "2026-12-07T07:16:53Z",
+  "updated_at": "2026-12-07T16:31:12Z"
+ }
+}
