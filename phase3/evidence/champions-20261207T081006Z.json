@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 06:10 UTC",
- "canonical_total": 25,
+ "generated_at": "2026-12-07 08:10 UTC",
+ "canonical_total": 27,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 17,
-  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 7,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 20,
+  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 6,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
  },
  "champions": [
@@ -42,6 +42,15 @@
    "win_rate": null,
    "pairs": null,
    "updated_at": "2026-11-19T22:10:52Z"
+  },
+  {
+   "family": "DNS_RECORD_LOOKUP",
+   "registration_id": 1023,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "5d7ef95964de80562378e7a2ff442c44e1885a4d002495397b7836e5bf7e41b7",
+   "win_rate": 0.7916666666666666,
+   "pairs": 24,
+   "updated_at": "2026-12-07T07:17:14Z"
   },
   {
    "family": "EMAIL_SECURITY",
@@ -89,6 +98,15 @@
    "updated_at": "2026-12-06T10:14:19Z"
   },
   {
+   "family": "MINING_HASHPRICE_VERIFY",
+   "registration_id": 1020,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "257e00644d86b555c8d29a5336d984b8460b68cee9114410f86548138cbe2e21",
+   "win_rate": 0.6666666666666666,
+   "pairs": 30,
+   "updated_at": "2026-12-07T06:50:11Z"
+  },
+  {
    "family": "ONCHAIN_METRIC_VERIFY",
    "registration_id": 1012,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -117,12 +135,12 @@
   },
   {
    "family": "SOCIAL_BOT_DETECTION",
-   "registration_id": 873,
-   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
-   "wasm_hash": "da8fab79055f4e71e5f8ba5561cd0555b92aa5c8db38a92899c36256de202dfb",
-   "win_rate": 0.6666666666666666,
+   "registration_id": 1021,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "b137b9965a703337d96ea68e7ffbe31a5560ebbe64adac585532d18c1e486041",
+   "win_rate": 0.7916666666666666,
    "pairs": 24,
-   "updated_at": "2026-12-07T01:46:56Z"
+   "updated_at": "2026-12-07T07:01:20Z"
   },
   {
    "family": "SSL_VERIFICATION",

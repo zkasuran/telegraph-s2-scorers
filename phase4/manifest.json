@@ -1,12 +1,12 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-07 06:10 UTC",
- "stamp": "20261207T061039Z",
+ "generated_at": "2026-12-07 08:10 UTC",
+ "stamp": "20261207T081006Z",
  "phase": 4,
  "snapshot": {
-  "champions_total": 25,
-  "ours": 17,
+  "champions_total": 27,
+  "ours": 20,
   "held_now": [
    885,
    889,
@@ -24,10 +24,13 @@
    1010,
    1011,
    1012,
-   1014
+   1014,
+   1020,
+   1021,
+   1023
   ],
-  "next": 7,
-  "file": "phase4/evidence/champions-20261207T061039Z.json"
+  "next": 6,
+  "file": "phase4/evidence/champions-20261207T081006Z.json"
  },
  "also_in_main_packet": [],
  "scorers": [
@@ -106,7 +109,7 @@
     "since": "2026-12-06T16:26:49Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 889,
@@ -184,7 +187,77 @@
     "since": "2026-12-06T16:35:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
+  },
+  {
+   "registration_id": 1023,
+   "intent": "DNS_RECORD_LOOKUP",
+   "class": "judgment",
+   "description": "Resolves and validates authoritative DNS records (A, AAAA, CNAME, MX, TXT) across global resolvers.",
+   "keccak256": "5d7ef95964de80562378e7a2ff442c44e1885a4d002495397b7836e5bf7e41b7",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/5d7ef95964de80562378e7a2ff442c44e1885a4d002495397b7836e5bf7e41b7.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_dns_record_lookup_5d7ef959/runnable",
+   "registered_at": "2026-12-07T04:43:16Z",
+   "promoted_at": "2026-12-07T07:17:14Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for DNS_RECORD_LOOKUP at 19 of 24 pairs, beating the foundation (its own score, no adapter) at 14 of 24 (margin 2 pairs, corpus c4f19b50bb2d)",
+   "win_rate": 0.7916666666666666,
+   "pairs": 24,
+   "wins": 19,
+   "wilson95": [
+    0.595,
+    0.908
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.5833333333333334,
+    "pairs": 24
+   },
+   "incumbent": null,
+   "seed_epoch": 136,
+   "corpus_version": "c4f19b50bb2dd749edd13e761810d836170c471e95e1b93dab9ee8fd8569d818",
+   "sample_root": "a1c4bf1b070d10152458afdf2b2329d3a5087fabb2c2a1f6d8e05ff3abd5dc12",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R2-s34-DNS_RECORD_LOOKUP.safetensors",
+    "bytes": 6316992,
+    "sha256": "f06d5cf69652d20f1153002186ccd25e156b18dbf0c68dd001df4aca3ab979d4",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "DNS_RECORD_LOOKUP",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "model-economy"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "DNS_RECORD_LOOKUP is not in any mission list. Closest fit: supply-chain and code checks priced per request",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T07:17:14Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 947,
@@ -262,7 +335,7 @@
     "since": "2026-12-06T11:04:47Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 901,
@@ -341,7 +414,7 @@
     "since": "2026-12-06T17:14:35Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 948,
@@ -421,7 +494,7 @@
     "since": "2026-12-06T10:44:26Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 951,
@@ -501,7 +574,77 @@
     "since": "2026-12-06T10:14:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
+  },
+  {
+   "registration_id": 1020,
+   "intent": "MINING_HASHPRICE_VERIFY",
+   "class": "judgment",
+   "description": "Query asks what a unit of hashing power currently earns on a proof-of-work network, derived from block reward, fees and network difficulty. Example: \"What is Bitcoin hashprice per PH/s per day at current difficulty and fee levels?\" \u2192 MINING_HASHPRICE_VERIFY_GENERAL. Not: \"What is Bitcoin trading at?\" (an asset quote) \u2192 CRYPTO_PRICE_USD. Not: \"What is power costing at that hub?\" (electricity prices) \u2192 GRID_POWER_PRICE_GENERAL.",
+   "keccak256": "257e00644d86b555c8d29a5336d984b8460b68cee9114410f86548138cbe2e21",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/257e00644d86b555c8d29a5336d984b8460b68cee9114410f86548138cbe2e21.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_mining_hashprice_verify_257e0064/runnable",
+   "registered_at": "2026-12-07T04:36:52Z",
+   "promoted_at": "2026-12-07T06:50:11Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for MINING_HASHPRICE_VERIFY at 20 of 30 pairs, beating the foundation (its own score, no adapter) at 18 of 30 (margin 2 pairs, corpus fb46f7b56028)",
+   "win_rate": 0.6666666666666666,
+   "pairs": 30,
+   "wins": 20,
+   "wilson95": [
+    0.488,
+    0.808
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.6,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 136,
+   "corpus_version": "fb46f7b56028c7f988e18f8bcdba0e5d31796ef70a7e46cd9a65f1ca6311c5f0",
+   "sample_root": "1183322b25157ed854b8de07a56a76aac5f803657d9cd0197d6957522323e5ef",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R2-s34-MINING_HASHPRICE_VERIFY.safetensors",
+    "bytes": 6317000,
+    "sha256": "e65edc020adcef043a907c9db5677886a20a6599a195732007159b8be2eef1aa",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "MINING_HASHPRICE_VERIFY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "mining-and-power"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists MINING_HASHPRICE_VERIFY",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T06:50:11Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 1012,
@@ -573,7 +716,7 @@
     "since": "2026-12-07T04:14:27Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 1011,
@@ -644,7 +787,7 @@
     "since": "2026-12-07T04:45:38Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 939,
@@ -722,7 +865,81 @@
     "since": "2026-12-06T13:31:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
+  },
+  {
+   "registration_id": 1021,
+   "intent": "SOCIAL_BOT_DETECTION",
+   "class": "judgment",
+   "description": "Query names a social account or a set of accounts and asks whether they are automated or coordinated: posting cadence anomalies, follower-graph clustering, inauthentic behaviour. There is no authoritative label; the answer is an inference. Example: \"Is @handle a bot? Check posting cadence, follower-graph clustering and coordination with other accounts.\" \u2192 SOCIAL_BOT_DETECTION_GENERAL. Not: \"What are people saying about the iPhone launch on X?\" (a platform search) \u2192 TWITTER_SEARCH_GENERAL.",
+   "keccak256": "b137b9965a703337d96ea68e7ffbe31a5560ebbe64adac585532d18c1e486041",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/b137b9965a703337d96ea68e7ffbe31a5560ebbe64adac585532d18c1e486041.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_social_bot_detection_b137b996/runnable",
+   "registered_at": "2026-12-07T04:36:52Z",
+   "promoted_at": "2026-12-07T07:01:20Z",
+   "decision": "won",
+   "reason": "promoted: won the competition for SOCIAL_BOT_DETECTION at 19 of 24 pairs vs the incumbent (registration 873) at 14 of 24 (margin 2 pairs, corpus ceb5a2998d5b)",
+   "win_rate": 0.7916666666666666,
+   "pairs": 24,
+   "wins": 19,
+   "wilson95": [
+    0.595,
+    0.908
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "incumbent",
+   "foundation_baseline": null,
+   "incumbent": {
+    "registration_id": "873",
+    "win_rate": 0.5833333333333334,
+    "pairs": 24,
+    "ours": false
+   },
+   "seed_epoch": 136,
+   "corpus_version": "ceb5a2998d5bc3ff726243d6c3514d420619c7c3b91eab6bde5b20662a0699be",
+   "sample_root": "c5f2d986c80868560e4d979ad5b78723178b62cb08df563a731d07a9cbfe2fb4",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R2-s34-SOCIAL_BOT_DETECTION.safetensors",
+    "bytes": 6317000,
+    "sha256": "b763b590d1cf2a2b79c3cb3fe8774b2e8fb1f765583f5941b524510c2f88d08a",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "SOCIAL_BOT_DETECTION",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "conflict-intelligence",
+    "consumer-platform",
+    "exchange"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists SOCIAL_BOT_DETECTION",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-07T07:01:20Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 1010,
@@ -792,7 +1009,7 @@
     "since": "2026-12-07T04:34:11Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 943,
@@ -871,7 +1088,7 @@
     "since": "2026-12-06T13:08:58Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 1014,
@@ -941,7 +1158,7 @@
     "since": "2026-12-07T03:57:09Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 954,
@@ -1022,7 +1239,7 @@
     "since": "2026-12-06T10:10:16Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 965,
@@ -1099,7 +1316,7 @@
     "since": "2026-12-06T19:53:10Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 981,
@@ -1171,7 +1388,7 @@
     "since": "2026-12-07T05:16:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 980,
@@ -1241,7 +1458,7 @@
     "since": "2026-12-06T22:10:00Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   },
   {
    "registration_id": 964,
@@ -1320,7 +1537,7 @@
     "since": "2026-12-06T19:47:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-07 06:10 UTC"
+   "built_at": "2026-12-07 08:10 UTC"
   }
  ]
 }

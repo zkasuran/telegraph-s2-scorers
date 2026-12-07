@@ -1,0 +1,46 @@
+{
+ "wasm": {
+  "registration_id": 1021,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "SOCIAL_BOT_DETECTION",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/b137b9965a703337d96ea68e7ffbe31a5560ebbe64adac585532d18c1e486041.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_social_bot_detection_b137b996/runnable",
+  "wasm_hash": "b137b9965a703337d96ea68e7ffbe31a5560ebbe64adac585532d18c1e486041",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.7916667,
+  "eval": {
+   "decision": "won",
+   "reason": "promoted: won the competition for SOCIAL_BOT_DETECTION at 19 of 24 pairs vs the incumbent (registration 873) at 14 of 24 (margin 2 pairs, corpus ceb5a2998d5b)",
+   "corpus_version": "ceb5a2998d5bc3ff726243d6c3514d420619c7c3b91eab6bde5b20662a0699be",
+   "sample_root": "c5f2d986c80868560e4d979ad5b78723178b62cb08df563a731d07a9cbfe2fb4",
+   "seed": {
+    "epoch_id": 136,
+    "block_hash": "80918c6887c8fc1afc55ad0c7f759319319622953e554bfe3c70c31c445e6074",
+    "intent_id": "SOCIAL_BOT_DETECTION",
+    "corpus_version": "ceb5a2998d5bc3ff726243d6c3514d420619c7c3b91eab6bde5b20662a0699be",
+    "seed": "9a8fccc31eae893f08f5ff821f4a5e55e364145ecd32211e07c5765b2ef55733"
+   },
+   "candidate_win_rate": 0.7916666666666666,
+   "candidate_pairs": 24,
+   "opponent": "incumbent",
+   "incumbent_registration_id": "873",
+   "incumbent_win_rate": 0.5833333333333334,
+   "incumbent_pairs": 24,
+   "replacement_margin_pairs": 2,
+   "min_win_rate": 0,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "29102f93e207c399d51cf262e8989f60345586c3851a1eb6a788d75ca98e9dc0"
+  },
+  "registered_at": "2026-12-07T04:36:52Z",
+  "updated_at": "2026-12-07T07:01:20Z"
+ }
+}
