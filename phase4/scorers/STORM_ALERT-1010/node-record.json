@@ -1,0 +1,46 @@
+{
+ "wasm": {
+  "registration_id": 1010,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "STORM_ALERT",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/30f90e49cf170c1dbcdf4d4307acf83495cca3ef2c2c0cfdb6c4b5e3f90f7b2a.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_storm_alert_30f90e49/runnable",
+  "wasm_hash": "30f90e49cf170c1dbcdf4d4307acf83495cca3ef2c2c0cfdb6c4b5e3f90f7b2a",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.8333333,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for STORM_ALERT at 25 of 30 pairs, beating the foundation (its own score, no adapter) at 18 of 30 (margin 2 pairs, corpus 68f59cb92cff)",
+   "corpus_version": "68f59cb92cff7d41fb6159c700b7d927a318495bab10960b885a7df741b4c711",
+   "sample_root": "6cacfdaa0f72c953e926aa765f36a710d8419a5c5198554243379db9c87b8d00",
+   "seed": {
+    "epoch_id": 135,
+    "block_hash": "0cfac2edd7174a9bd87e2a3266d356ec0e0248026b3ad6f076b9a7fb3e16c135",
+    "intent_id": "STORM_ALERT",
+    "corpus_version": "68f59cb92cff7d41fb6159c700b7d927a318495bab10960b885a7df741b4c711",
+    "seed": "5fa3e45b64b9198aa7e3c0b6068e020db19e37ae50f2c07a6d0ce71ab5baca48"
+   },
+   "candidate_win_rate": 0.8333333333333334,
+   "candidate_pairs": 30,
+   "opponent": "foundation",
+   "baseline_hash": "f9cc146cdae9f36df1829dddf99752aa044111e36e19bfc1d381d43c754192a8",
+   "incumbent_win_rate": 0.6,
+   "incumbent_pairs": 30,
+   "replacement_margin_pairs": 2,
+   "min_win_rate": 0,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "9473350730d4e6aa1c63720eeee277215d74b41604951cd2fbac6d4deebdb09f"
+  },
+  "registered_at": "2026-12-07T02:16:04Z",
+  "updated_at": "2026-12-07T04:34:11Z"
+ }
+}

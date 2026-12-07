@@ -1,0 +1,46 @@
+{
+ "wasm": {
+  "registration_id": 1014,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "TVL_LOOKUP",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/6626e2aec75806cca64520628cf8ba0f9850533cc5b87bcc93504adcf0acf48b.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_tvl_lookup_6626e2ae/runnable",
+  "wasm_hash": "6626e2aec75806cca64520628cf8ba0f9850533cc5b87bcc93504adcf0acf48b",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.85,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for TVL_LOOKUP at 17 of 20 pairs, beating the foundation (its own score, no adapter) at 11 of 20 (margin 2 pairs, corpus 306e777f0fd9)",
+   "corpus_version": "306e777f0fd90d1b82f268cf1c52117a414a55e7c5fcf231d7ed578cc61a2345",
+   "sample_root": "ac7ec08f6a775438760569a2e0c04fba36ef2418c33fc7037fba40bc16853f78",
+   "seed": {
+    "epoch_id": 135,
+    "block_hash": "0cfac2edd7174a9bd87e2a3266d356ec0e0248026b3ad6f076b9a7fb3e16c135",
+    "intent_id": "TVL_LOOKUP",
+    "corpus_version": "306e777f0fd90d1b82f268cf1c52117a414a55e7c5fcf231d7ed578cc61a2345",
+    "seed": "60dbf01c7a737c34e201f228f5f3e4b4f8527d0a2774d199f2050cc688bbea9a"
+   },
+   "candidate_win_rate": 0.85,
+   "candidate_pairs": 20,
+   "opponent": "foundation",
+   "baseline_hash": "f9cc146cdae9f36df1829dddf99752aa044111e36e19bfc1d381d43c754192a8",
+   "incumbent_win_rate": 0.55,
+   "incumbent_pairs": 20,
+   "replacement_margin_pairs": 2,
+   "min_win_rate": 0,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "2a13bfa0d953173039536862d2b6239bdfa0e27743c020a3824fac763c910984"
+  },
+  "registered_at": "2026-12-07T02:16:04Z",
+  "updated_at": "2026-12-07T03:57:09Z"
+ }
+}

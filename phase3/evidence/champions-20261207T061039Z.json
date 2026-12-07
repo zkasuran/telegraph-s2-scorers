@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06 23:10 UTC",
- "canonical_total": 19,
+ "generated_at": "2026-12-07 06:10 UTC",
+ "canonical_total": 25,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 12,
-  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 6,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 17,
+  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 7,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
  },
  "champions": [
@@ -89,6 +89,24 @@
    "updated_at": "2026-12-06T10:14:19Z"
   },
   {
+   "family": "ONCHAIN_METRIC_VERIFY",
+   "registration_id": 1012,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "5f2326292f607f8b7c1ce83ad647e27dbbd0e46188813247e1e7b39e69814e6f",
+   "win_rate": 0.76,
+   "pairs": 25,
+   "updated_at": "2026-12-07T04:14:27Z"
+  },
+  {
+   "family": "SLA_COMPLIANCE",
+   "registration_id": 1011,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "611e83799c9d40ead7e79ee1df875d9a46bc79ad3039ac72677ad931142ac545",
+   "win_rate": 0.8333333333333334,
+   "pairs": 24,
+   "updated_at": "2026-12-07T04:45:38Z"
+  },
+  {
    "family": "SMART_CONTRACT_AUDIT",
    "registration_id": 939,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -96,6 +114,15 @@
    "win_rate": 0.9310344827586207,
    "pairs": 29,
    "updated_at": "2026-12-06T13:31:56Z"
+  },
+  {
+   "family": "SOCIAL_BOT_DETECTION",
+   "registration_id": 873,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "da8fab79055f4e71e5f8ba5561cd0555b92aa5c8db38a92899c36256de202dfb",
+   "win_rate": 0.6666666666666666,
+   "pairs": 24,
+   "updated_at": "2026-12-07T01:46:56Z"
   },
   {
    "family": "SSL_VERIFICATION",
@@ -116,6 +143,15 @@
    "updated_at": "2026-11-19T22:10:53Z"
   },
   {
+   "family": "STORM_ALERT",
+   "registration_id": 1010,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "30f90e49cf170c1dbcdf4d4307acf83495cca3ef2c2c0cfdb6c4b5e3f90f7b2a",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "updated_at": "2026-12-07T04:34:11Z"
+  },
+  {
    "family": "TASK_EXECUTION_QUALITY",
    "registration_id": 943,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -134,6 +170,15 @@
    "updated_at": "2026-12-05T07:09:46Z"
   },
   {
+   "family": "TVL_LOOKUP",
+   "registration_id": 1014,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "6626e2aec75806cca64520628cf8ba0f9850533cc5b87bcc93504adcf0acf48b",
+   "win_rate": 0.85,
+   "pairs": 20,
+   "updated_at": "2026-12-07T03:57:09Z"
+  },
+  {
    "family": "URL_SAFE",
    "registration_id": 954,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -150,6 +195,15 @@
    "win_rate": 0.84,
    "pairs": 25,
    "updated_at": "2026-12-06T19:53:10Z"
+  },
+  {
+   "family": "WASH_TRADING_DETECTION",
+   "registration_id": 981,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "079a82ca326244a568b0d3ba9fb6e2bd28c2dc61d8522dd019efed34b2410ee4",
+   "win_rate": 0.9,
+   "pairs": 30,
+   "updated_at": "2026-12-07T05:16:30Z"
   },
   {
    "family": "WEATHER_CHECK",

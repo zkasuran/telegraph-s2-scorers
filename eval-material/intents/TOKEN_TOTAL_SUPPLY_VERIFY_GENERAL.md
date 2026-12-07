@@ -1,14 +1,14 @@
 # TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL
 
-Numbers as of 2026-12-06 06:58 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-07 05:57 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
 | Rows signed by the wallet | 1 (2026-11-03) |
 | Eligible | 1 |
 | Provenance | 1 unverified |
-| Pool today | 336 eligible rows from 7 contributors, the node reports a minimum of 3 |
-| Active snapshot | 336 rows |
+| Pool today | 348 eligible rows from 8 contributors, the node reports a minimum of 3 |
+| Active snapshot | 348 rows |
 | Missions | [Asset Management](../missions/asset-management.md), [Exchange](../missions/exchange.md) (listed by the official mission map) |
 | Anchor row of the submission item | `575679af10b3de5aba76e38fc9ee6d8974021a508023eb3aff68bc4933af14c1` (eligible, uploaded 2026-11-03) |
 

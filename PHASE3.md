@@ -1,6 +1,6 @@
 # Phase 3: every scorer this wallet held after the foundation change of 27 November
 
-Written 2026-12-06 23:10 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
+Written 2026-12-07 06:10 UTC. Phase 1 and phase 2 stay in the main [README](README.md): the scorers held before the node changed its foundation model on 27 November, then registration 326 on the new one.
 This page is phase 3: every scorer this wallet held on the node from 28 November on, each with its status on the node today. The node changed its foundation model again on 2026-12-04 at 20:17:06 UTC and listed every scorer built for the earlier one as superseded. Scorers won on that later foundation model are phase 4: [PHASE4.md](PHASE4.md).
 
 ## The result in three lines

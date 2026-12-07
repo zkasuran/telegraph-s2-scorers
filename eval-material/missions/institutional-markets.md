@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/191
 
-Numbers as of 2026-12-06 06:58 UTC. 10 Intents with rows from wallet `0xDB6c...7777` serve this mission: 10 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,112 rows, 2,149 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-07 05:57 UTC. 10 Intents with rows from wallet `0xDB6c...7777` serve this mission: 10 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,112 rows, 2,149 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -15,6 +15,6 @@ Numbers as of 2026-12-06 06:58 UTC. 10 Intents with rows from wallet `0xDB6c...7
 | [FINANCIAL_DATA_GENERAL](../intents/FINANCIAL_DATA_GENERAL.md) | 240 | 199 | 41 | 5 |
 | [LOAN_INTEREST_RATE_QUOTE_GENERAL](../intents/LOAN_INTEREST_RATE_QUOTE_GENERAL.md) | 200 | 200 | 0 | 4 |
 | [QUESTION_ANSWERING_GENERAL](../intents/QUESTION_ANSWERING_GENERAL.md) | 101 | 101 | 0 | 6 |
-| [LIQUIDITY_DEPTH_VERIFY_GENERAL](../intents/LIQUIDITY_DEPTH_VERIFY_GENERAL.md) | 19 | 19 | 0 | 10 |
+| [LIQUIDITY_DEPTH_VERIFY_GENERAL](../intents/LIQUIDITY_DEPTH_VERIFY_GENERAL.md) | 19 | 19 | 0 | 11 |
 | [MACRO_ECONOMIC_INDICATOR_GENERAL](../intents/MACRO_ECONOMIC_INDICATOR_GENERAL.md) | 2 | 2 | 0 | 8 |
 | [REGULATORY_FILING_MONITOR_GENERAL](../intents/REGULATORY_FILING_MONITOR_GENERAL.md) | 1 | 1 | 0 | 5 |

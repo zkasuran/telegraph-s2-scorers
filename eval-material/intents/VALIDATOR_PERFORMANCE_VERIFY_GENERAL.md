@@ -1,6 +1,6 @@
 # VALIDATOR_PERFORMANCE_VERIFY_GENERAL
 
-Numbers as of 2026-12-06 06:58 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-07 05:57 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@ Numbers as of 2026-12-06 06:58 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 1 |
 | Rejected | 2 |
 | Provenance | 3 unverified |
-| Pool today | 323 eligible rows from 7 contributors, the node reports a minimum of 3 |
-| Active snapshot | 323 rows |
+| Pool today | 335 eligible rows from 8 contributors, the node reports a minimum of 3 |
+| Active snapshot | 335 rows |
 | Missions | [Asset Management](../missions/asset-management.md), [Mining and Power](../missions/mining-and-power.md) (listed by the official mission map) |
 | Anchor row of the submission item | `424f51688d02a231c2d44065b0c98503d3b03c36e1dad8989e39df1726017cb9` (eligible, uploaded 2026-11-19) |
 

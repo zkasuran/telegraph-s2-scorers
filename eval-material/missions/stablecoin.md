@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/190
 
-Numbers as of 2026-12-06 06:58 UTC. 21 Intents with rows from wallet `0xDB6c...7777` serve this mission: 16 listed by the official mission map and 5 matched by us as the closest fit. Together they hold 3,628 rows, 2,485 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-07 05:57 UTC. 21 Intents with rows from wallet `0xDB6c...7777` serve this mission: 16 listed by the official mission map and 5 matched by us as the closest fit. Together they hold 3,628 rows, 2,485 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -16,12 +16,12 @@ Numbers as of 2026-12-06 06:58 UTC. 21 Intents with rows from wallet `0xDB6c...7
 | [FINANCIAL_DATA_GENERAL](../intents/FINANCIAL_DATA_GENERAL.md) | 240 | 199 | 41 | 5 |
 | [TEXT_SUMMARIZATION_GENERAL](../intents/TEXT_SUMMARIZATION_GENERAL.md) | 187 | 163 | 24 | 3 |
 | [QUESTION_ANSWERING_GENERAL](../intents/QUESTION_ANSWERING_GENERAL.md) | 101 | 101 | 0 | 6 |
-| [LIQUIDITY_DEPTH_VERIFY_GENERAL](../intents/LIQUIDITY_DEPTH_VERIFY_GENERAL.md) | 19 | 19 | 0 | 10 |
+| [LIQUIDITY_DEPTH_VERIFY_GENERAL](../intents/LIQUIDITY_DEPTH_VERIFY_GENERAL.md) | 19 | 19 | 0 | 11 |
 | [CROSS_CHAIN_STATE_VERIFY_GENERAL](../intents/CROSS_CHAIN_STATE_VERIFY_GENERAL.md) | 2 | 2 | 0 | 4 |
 | [MACRO_ECONOMIC_INDICATOR_GENERAL](../intents/MACRO_ECONOMIC_INDICATOR_GENERAL.md) | 2 | 2 | 0 | 8 |
 | [ASSET_RESERVE_ATTESTATION_GENERAL](../intents/ASSET_RESERVE_ATTESTATION_GENERAL.md) | 1 | 1 | 0 | 5 |
 | [CRYPTO_YIELD_RATE_GENERAL](../intents/CRYPTO_YIELD_RATE_GENERAL.md) | 1 | 1 | 0 | 5 |
-| [GAS_PRICE_GENERAL](../intents/GAS_PRICE_GENERAL.md) | 1 | 1 | 0 | 7 |
+| [GAS_PRICE_GENERAL](../intents/GAS_PRICE_GENERAL.md) | 1 | 1 | 0 | 8 |
 | [REGULATORY_FILING_MONITOR_GENERAL](../intents/REGULATORY_FILING_MONITOR_GENERAL.md) | 1 | 1 | 0 | 5 |
 | [VESSEL_TELEMETRY_VERIFY_GENERAL](../intents/VESSEL_TELEMETRY_VERIFY_GENERAL.md) | 1 | 1 | 0 | 5 |
 
