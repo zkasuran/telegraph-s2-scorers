@@ -1,12 +1,12 @@
 # Phase 4: every scorer this wallet won on the node's later foundation model
 
-Written 2026-12-07 08:10 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
+Written 2026-12-07 10:42 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
 This page is phase 4: every scorer this wallet won after the node changed its foundation model again on 2026-12-04 at 20:17:06 UTC. That model is MiniCheck DeBERTa v3 large, full fine-tune with reference (hash ec915083...). Each new win is added here when the node decides it.
 
 ## The result in three lines
 
-- This wallet won **20 scorers** in this phase. **20** are canonical today: this wallet holds 20 of the 27 canonical scorers on the node and the next wallet holds 6. Counted from the node's own list at the time above.
-- Every one of the 20 was promoted by the node on its hidden sample, with a result of at least 67% on 20 to 30 pairs. The node's record for each is in its folder.
+- This wallet won **21 scorers** in this phase. **21** are canonical today: this wallet holds 21 of the 28 canonical scorers on the node and the next wallet holds 6. Counted from the node's own list at the time above.
+- Every one of the 21 was promoted by the node on its hidden sample, with a result of at least 67% on 12 to 30 pairs. The node's record for each is in its folder.
 - None of them shows rows of our own uploads in its lineage by our check, which found such rows elsewhere on 2 December. [INTEGRITY.md](phase4/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
@@ -21,12 +21,13 @@ python3 verify_phase4.py --dominance     # canonical scorers per wallet, from th
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 20 scorers
+## The 21 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage | Status today |
 |---|---|---|---|---|---|---|
 | [API_HEALTH_CHECK](phase4/scorers/API_HEALTH_CHECK-885) | 885 | 27 of 30 = 90.00% | first Canonical, foundation alone at 80.00% | synth-g1a | 0 | canonical |
 | [CONTENT_EXTRACTION](phase4/scorers/CONTENT_EXTRACTION-889) | 889 | 22 of 22 = 100.00% | first Canonical, foundation alone at 81.82% | synth-g1a | 0 | canonical |
+| [CROSS_CHAIN_STATE_VERIFY](phase4/scorers/CROSS_CHAIN_STATE_VERIFY-1022) | 1022 | 11 of 12 = 91.67% | first Canonical, foundation alone at 58.33% | ? | n/a | canonical |
 | [DNS_RECORD_LOOKUP](phase4/scorers/DNS_RECORD_LOOKUP-1023) | 1023 | 19 of 24 = 79.17% | first Canonical, foundation alone at 58.33% | ? | n/a | canonical |
 | [EMAIL_SECURITY](phase4/scorers/EMAIL_SECURITY-947) | 947 | 24 of 28 = 85.71% | first Canonical, foundation alone at 78.57% | synth-g1b | 0 | canonical |
 | [GRID_POWER_PRICE](phase4/scorers/GRID_POWER_PRICE-901) | 901 | 20 of 23 = 86.96% | first Canonical, foundation alone at 73.91% | synth-g1a | 0 | canonical |
