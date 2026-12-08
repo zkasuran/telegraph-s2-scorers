@@ -2,17 +2,17 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/202
 
-Numbers as of 2026-12-07 22:54 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 9 listed by the official mission map and 7 matched by us as the closest fit. Together they hold 3,848 rows, 3,069 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-08 13:45 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 9 listed by the official mission map and 7 matched by us as the closest fit. Together they hold 3,848 rows, 3,071 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
 | Intent | Rows | Eligible | Waiting under a limit | Pool contributors |
 |---|---|---|---|---|
-| [SECURITY_REVIEW_GENERAL](../intents/SECURITY_REVIEW_GENERAL.md) | 676 | 632 | 0 | 12 |
+| [SECURITY_REVIEW_GENERAL](../intents/SECURITY_REVIEW_GENERAL.md) | 676 | 632 | 0 | 13 |
 | [ONCHAIN_METRIC_VERIFY_GENERAL](../intents/ONCHAIN_METRIC_VERIFY_GENERAL.md) | 511 | 258 | 253 | 8 |
 | [CODE_PATCH_VERIFY_GENERAL](../intents/CODE_PATCH_VERIFY_GENERAL.md) | 329 | 215 | 114 | 4 |
 | [CRYPTO_TRANSFER_VERIFY_GENERAL](../intents/CRYPTO_TRANSFER_VERIFY_GENERAL.md) | 300 | 300 | 0 | 6 |
-| [SMART_CONTRACT_AUDIT_GENERAL](../intents/SMART_CONTRACT_AUDIT_GENERAL.md) | 270 | 217 | 53 | 7 |
+| [SMART_CONTRACT_AUDIT_GENERAL](../intents/SMART_CONTRACT_AUDIT_GENERAL.md) | 270 | 219 | 51 | 8 |
 | [WASH_TRADING_DETECTION_GENERAL](../intents/WASH_TRADING_DETECTION_GENERAL.md) | 240 | 240 | 0 | 10 |
 | [EVENT_OUTCOME_RESOLUTION_GENERAL](../intents/EVENT_OUTCOME_RESOLUTION_GENERAL.md) | 180 | 180 | 0 | 9 |
 | [VULNERABILITY_TRIAGE_GENERAL](../intents/VULNERABILITY_TRIAGE_GENERAL.md) | 180 | 180 | 0 | 14 |

@@ -1,14 +1,14 @@
 # CODE_REVIEW_GENERAL
 
-Numbers as of 2026-12-07 22:54 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-08 13:45 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
 | Rows signed by the wallet | 328 (2026-11-14) |
 | Eligible | 328 |
 | Provenance | 328 attested (a source URL is recorded) |
-| Pool today | 920 eligible rows from 16 contributors, the node reports a minimum of 3 |
-| Active snapshot | 920 rows |
+| Pool today | 922 eligible rows from 17 contributors, the node reports a minimum of 3 |
+| Active snapshot | 922 rows |
 | Missions | [Exchange](../missions/exchange.md), [Model Economy](../missions/model-economy.md) (listed by the official mission map) |
 | Anchor row of the submission item | `9c2f612ce307041eb088d964be4d81c6abb228a4032343e9521b634d58b20bd2` (eligible, uploaded 2026-11-14) |
 

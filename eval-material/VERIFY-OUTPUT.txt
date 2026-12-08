@@ -1,7 +1,7 @@
 $ python3 verify_eval.py
 (run against the live node when these documents were written; exit code 0)
 
-ok: wallet 0xDB6c...7777 holds 24611 rows in 102 Intents (documented: 24611 in 102) now. The documents were measured 2026-12-07 22:54 UTC.
+ok: wallet 0xDB6c...7777 holds 24611 rows in 102 Intents (documented: 24611 in 102) now. The documents were measured 2026-12-08 13:45 UTC.
 ok: ACADEMIC_SEARCH_GENERAL anchor row 38672f7679466625 is under the wallet (state eligible, uploaded 2026-11-02)
 same: ACADEMIC_SEARCH_GENERAL 150 rows: 150 eligible
 ok: AIR_QUALITY_INDEX_GENERAL anchor row fe30b4ce0716ef64 is under the wallet (state eligible, uploaded 2026-11-01)
@@ -155,7 +155,7 @@ same: SKU_IN_STOCK_GENERAL 1 row: 1 eligible
 ok: SLA_COMPLIANCE_GENERAL anchor row 0abb0f918aa11e47 is under the wallet (state eligible, uploaded 2026-11-11)
 same: SLA_COMPLIANCE_GENERAL 520 rows: 199 eligible, 321 quarantine
 ok: SMART_CONTRACT_AUDIT_GENERAL anchor row f12926123353a096 is under the wallet (state eligible, uploaded 2026-11-11)
-same: SMART_CONTRACT_AUDIT_GENERAL 270 rows: 217 eligible, 53 quarantine
+same: SMART_CONTRACT_AUDIT_GENERAL 270 rows: 219 eligible, 51 quarantine
 ok: SOCIAL_BOT_DETECTION_GENERAL anchor row 1906550f0ce68f1b is under the wallet (state eligible, uploaded 2026-11-11)
 same: SOCIAL_BOT_DETECTION_GENERAL 960 rows: 174 eligible, 786 quarantine
 ok: SPEECH_TO_TEXT_GENERAL anchor row 2aef6b20cd9fa60d is under the wallet (state eligible, uploaded 2026-11-11)

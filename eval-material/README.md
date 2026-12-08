@@ -6,15 +6,15 @@ Season II of the Telegraph hackathon, the optional Eval material section. Solo e
 
 The rows are credited to `0xDB6c6340342e71A63cD11Ebac2185204b7777777`, a second wallet of the same owner. The entry's registration wallet, `0x8b224783fe5b3c52b7db0cb9b1754f8812b75287`, holds none of them. The submission form lists eval rows by the wallet that is signed in, so this section is sent from a sign-in with the wallet that signed the rows.
 
-## What is here (numbers as of 2026-12-07 22:54 UTC)
+## What is here (numbers as of 2026-12-08 13:45 UTC)
 
 | | |
 |---|---|
 | Rows signed by the wallet | 24,611 (2026-11-01 to 2026-11-27) |
 | Intents with rows | 102 |
 | Intents with at least one eligible row (one submission item each) | 101 |
-| Eligible rows | 15,124 |
-| Waiting under a limit (quarantine, rate_limited) | 9,114 |
+| Eligible rows | 15,126 |
+| Waiting under a limit (quarantine, rate_limited) | 9,112 |
 | Rejected | 246 |
 | Superseded | 127 |
 | Attested (a source URL is recorded) | 24,543 |
@@ -26,7 +26,7 @@ The rows are credited to `0xDB6c6340342e71A63cD11Ebac2185204b7777777`, a second 
 
 | Mission | Listed Intents with rows | Closest-fit Intents with rows | Rows | Eligible |
 |---|---|---|---|---|
-| [Exchange](missions/exchange.md) | 11 | 0 | 3,718 | 2,579 |
+| [Exchange](missions/exchange.md) | 11 | 0 | 3,718 | 2,581 |
 | [Stablecoin](missions/stablecoin.md) | 16 | 5 | 3,628 | 2,535 |
 | [Institutional Markets](missions/institutional-markets.md) | 10 | 0 | 3,112 | 2,199 |
 | [Legal](missions/legal.md) | 12 | 0 | 4,083 | 2,827 |
@@ -39,7 +39,7 @@ The rows are credited to `0xDB6c6340342e71A63cD11Ebac2185204b7777777`, a second 
 | [Autonomous Systems](missions/autonomous-systems.md) | 11 | 0 | 3,860 | 1,918 |
 | [Mining and Power](missions/mining-and-power.md) | 15 | 0 | 3,585 | 2,394 |
 | [Asset Management](missions/asset-management.md) | 15 | 1 | 2,604 | 2,097 |
-| [Web3 Native and DeFi](missions/web3-defi.md) | 9 | 7 | 3,848 | 3,069 |
+| [Web3 Native and DeFi](missions/web3-defi.md) | 9 | 7 | 3,848 | 3,071 |
 | [Consumer Automation](missions/consumer-automation.md) | 9 | 4 | 2,926 | 1,735 |
 
 An Intent can serve several missions, so the rows in this table add up to more than the total. 63 Intents are listed by the official mission map and 39 are our closest match. Each page says which.
@@ -63,7 +63,7 @@ The script reads the public node and prints one line per Intent: `same` when the
 
 ## What went wrong and what is not checked
 
-- 9,114 of the 24,611 rows (37 percent) are in quarantine with the reason `rate_limited`. The node's documents say rows held by the daily limit or the pool-share cap are released automatically. We do not know when. They are not counted as eligible here.
+- 9,112 of the 24,611 rows (37 percent) are in quarantine with the reason `rate_limited`. The node's documents say rows held by the daily limit or the pool-share cap are released automatically. We do not know when. They are not counted as eligible here.
 - 246 rows were rejected (234 near_duplicate, 10 source_unparseable, 2 source_url_rejected) and 127 were superseded (duplicate_case). They are listed on the Intent pages and claimed for nothing.
 - TOKEN_HOLDER_COUNT_GENERAL has no eligible row from this wallet, so it has no submission item.
 - 15 Intents have fewer contributors than the minimum the node reports (`min_submitters`): CARRIER_SERVICEABILITY, CLOUD_RESOURCE_USAGE, COMMERCE_PURCHASE_VERIFY, CREDIT_SCORE_VERIFY, EMBEDDING_GENERATION, ENTITY_EXTRACTION, FARE_RULE_VERIFY, FLIGHT_AVAILABILITY, HOTEL_AVAILABILITY, RETURN_POLICY_VERIFY, SEMANTIC_SIMILARITY, SHIP_RATE_ETA, SPEECH_TO_TEXT, TELEGRAPH_KNOWLEDGE and TEXT_TO_SPEECH. We do not know what that means for each Intent, because the node's documents treat truth-source rows and question rows differently.

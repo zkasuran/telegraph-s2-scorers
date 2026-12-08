@@ -1,12 +1,12 @@
 # Phase 4: every scorer this wallet won on the node's later foundation model
 
-Written 2026-12-08 07:31 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
+Written 2026-12-08 13:43 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
 This page is phase 4: every scorer this wallet won after the node changed its foundation model again on 2026-12-04 at 20:17:06 UTC. That model is MiniCheck DeBERTa v3 large, full fine-tune with reference (hash ec915083...). Each new win is added here when the node decides it.
 
 ## The result in three lines
 
-- This wallet won **36 scorers** in this phase. **36** are canonical today: this wallet holds 36 of the 47 canonical scorers on the node and the next wallet holds 10. Counted from the node's own list at the time above.
-- Every one of the 36 was promoted by the node on its hidden sample, with a result of at least 59% on 12 to 30 pairs. The node's record for each is in its folder.
+- This wallet won **39 scorers** in this phase. **39** are canonical today: this wallet holds 39 of the 51 canonical scorers on the node and the next wallet holds 11. Counted from the node's own list at the time above.
+- Every one of the 39 was promoted by the node on its hidden sample, with a result of at least 59% on 12 to 30 pairs. The node's record for each is in its folder.
 - None of them shows rows of our own uploads in its lineage by our check, which found such rows elsewhere on 2 December. [INTEGRITY.md](phase4/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
@@ -14,17 +14,18 @@ This page is phase 4: every scorer this wallet won after the node changed its fo
 ```sh
 git clone https://github.com/zkasuran/telegraph-s2-scorers && cd telegraph-s2-scorers
 python3 verify_phase4.py                 # every scorer below against the live node
-python3 verify_phase4.py --id 885        # one scorer
+python3 verify_phase4.py --id 1197        # one scorer
 python3 verify_phase4.py --download      # also fetch each package, compare keccak256 and read its format header
 python3 verify_phase4.py --dominance     # canonical scorers per wallet, from the node's own list
 ```
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 36 scorers
+## The 39 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage | Status today |
 |---|---|---|---|---|---|---|
+| [ACADEMIC_SEARCH](phase4/scorers/ACADEMIC_SEARCH-1197) | 1197 | 24 of 28 = 85.71% | first Canonical, foundation alone at 75.00% | ? | n/a | canonical |
 | [API_HEALTH_CHECK](phase4/scorers/API_HEALTH_CHECK-885) | 885 | 27 of 30 = 90.00% | first Canonical, foundation alone at 80.00% | synth-g1a | 0 | canonical |
 | [CONTENT_EXTRACTION](phase4/scorers/CONTENT_EXTRACTION-889) | 889 | 22 of 22 = 100.00% | first Canonical, foundation alone at 81.82% | synth-g1a | 0 | canonical |
 | [CROSS_CHAIN_STATE_VERIFY](phase4/scorers/CROSS_CHAIN_STATE_VERIFY-1022) | 1022 | 11 of 12 = 91.67% | first Canonical, foundation alone at 58.33% | ? | n/a | canonical |
@@ -32,12 +33,14 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [DNS_RECORD_LOOKUP](phase4/scorers/DNS_RECORD_LOOKUP-1023) | 1023 | 19 of 24 = 79.17% | first Canonical, foundation alone at 58.33% | ? | n/a | canonical |
 | [EMAIL_SECURITY](phase4/scorers/EMAIL_SECURITY-947) | 947 | 24 of 28 = 85.71% | first Canonical, foundation alone at 78.57% | synth-g1b | 0 | canonical |
 | [FRAUD_RISK](phase4/scorers/FRAUD_RISK-1062) | 1062 | 21 of 24 = 87.50% | first Canonical, foundation alone at 66.67% | ? | n/a | canonical |
+| [GAME_RESULT](phase4/scorers/GAME_RESULT-1200) | 1200 | 23 of 30 = 76.67% | first Canonical, foundation alone at 60.00% | ? | n/a | canonical |
 | [GRAMMAR_SPELL_CHECK](phase4/scorers/GRAMMAR_SPELL_CHECK-1109) | 1109 | 10 of 16 = 62.50% | first Canonical, foundation alone at 50.00% | ? | n/a | canonical |
 | [GRID_POWER_PRICE](phase4/scorers/GRID_POWER_PRICE-901) | 901 | 20 of 23 = 86.96% | first Canonical, foundation alone at 73.91% | synth-g1a | 0 | canonical |
 | [IMAGE_CAPTIONING](phase4/scorers/IMAGE_CAPTIONING-1071) | 1071 | 17 of 24 = 70.83% | first Canonical, foundation alone at 62.50% | ? | n/a | canonical |
 | [LIQUIDITY_DEPTH_VERIFY](phase4/scorers/LIQUIDITY_DEPTH_VERIFY-948) | 948 | 23 of 30 = 76.67% | first Canonical, foundation alone at 70.00% | synth-g1b | 0 | canonical |
 | [LLM_OUTPUT_EVALUATION](phase4/scorers/LLM_OUTPUT_EVALUATION-951) | 951 | 26 of 28 = 92.86% | first Canonical, foundation alone at 53.57% | synth-g1b | 0 | canonical |
 | [LOAN_INTEREST_RATE_QUOTE](phase4/scorers/LOAN_INTEREST_RATE_QUOTE-1044) | 1044 | 18 of 24 = 75.00% | first Canonical, foundation alone at 58.33% | ? | n/a | canonical |
+| [MALWARE_DETECTION](phase4/scorers/MALWARE_DETECTION-1204) | 1204 | 22 of 23 = 95.65% | first Canonical, foundation alone at 86.96% | ? | n/a | canonical |
 | [MINING_HASHPRICE_VERIFY](phase4/scorers/MINING_HASHPRICE_VERIFY-1020) | 1020 | 20 of 30 = 66.67% | first Canonical, foundation alone at 60.00% | ? | n/a | canonical |
 | [NEWS_SEARCH](phase4/scorers/NEWS_SEARCH-1052) | 1052 | 27 of 30 = 90.00% | first Canonical, foundation alone at 80.00% | ? | n/a | canonical |
 | [ONCHAIN_METRIC_VERIFY](phase4/scorers/ONCHAIN_METRIC_VERIFY-1012) | 1012 | 19 of 25 = 76.00% | first Canonical, foundation alone at 56.00% | ? | n/a | canonical |

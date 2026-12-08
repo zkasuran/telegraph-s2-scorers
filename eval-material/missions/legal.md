@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/192
 
-Numbers as of 2026-12-07 22:54 UTC. 12 Intents with rows from wallet `0xDB6c...7777` serve this mission: 12 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 4,083 rows, 2,827 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-08 13:45 UTC. 12 Intents with rows from wallet `0xDB6c...7777` serve this mission: 12 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 4,083 rows, 2,827 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -17,6 +17,6 @@ Numbers as of 2026-12-07 22:54 UTC. 12 Intents with rows from wallet `0xDB6c...7
 | [WEB_SEARCH_GENERAL](../intents/WEB_SEARCH_GENERAL.md) | 193 | 190 | 0 | 6 |
 | [TEXT_SUMMARIZATION_GENERAL](../intents/TEXT_SUMMARIZATION_GENERAL.md) | 187 | 163 | 24 | 3 |
 | [SENTIMENT_ANALYSIS_GENERAL](../intents/SENTIMENT_ANALYSIS_GENERAL.md) | 180 | 180 | 0 | 5 |
-| [FACT_CHECK_GENERAL](../intents/FACT_CHECK_GENERAL.md) | 147 | 147 | 0 | 6 |
+| [FACT_CHECK_GENERAL](../intents/FACT_CHECK_GENERAL.md) | 147 | 147 | 0 | 7 |
 | [QUESTION_ANSWERING_GENERAL](../intents/QUESTION_ANSWERING_GENERAL.md) | 101 | 101 | 0 | 6 |
 | [REGULATORY_FILING_MONITOR_GENERAL](../intents/REGULATORY_FILING_MONITOR_GENERAL.md) | 1 | 1 | 0 | 5 |

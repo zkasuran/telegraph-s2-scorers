@@ -1,12 +1,21 @@
 {
- "generated_at": "2026-12-08 07:31 UTC",
- "canonical_total": 47,
+ "generated_at": "2026-12-08 13:43 UTC",
+ "canonical_total": 51,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 36,
-  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 10,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 39,
+  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 11,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
  },
  "champions": [
+  {
+   "family": "ACADEMIC_SEARCH",
+   "registration_id": 1197,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "18d007b2d7d34270e17d9794a4aba926a310edd0f17cfa6f02dcb78abf657596",
+   "win_rate": 0.8571428571428571,
+   "pairs": 28,
+   "updated_at": "2026-12-08T09:16:52Z"
+  },
   {
    "family": "API_HEALTH_CHECK",
    "registration_id": 885,
@@ -15,6 +24,15 @@
    "win_rate": 0.9,
    "pairs": 30,
    "updated_at": "2026-12-06T16:26:49Z"
+  },
+  {
+   "family": "CODE_GENERATION",
+   "registration_id": 1206,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "fcd9ce7bac16f6a562488664ae437e23c8475517a5587a4081f6aba3423ae7f7",
+   "win_rate": 0.6818181818181818,
+   "pairs": 22,
+   "updated_at": "2026-12-08T10:32:10Z"
   },
   {
    "family": "CONTENT_EXTRACTION",
@@ -116,6 +134,15 @@
    "updated_at": "2026-11-19T22:10:52Z"
   },
   {
+   "family": "GAME_RESULT",
+   "registration_id": 1200,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "f0c526accc0acff058df7eee235dec2e3b275b5d73909a2e54cd74b674366e89",
+   "win_rate": 0.7666666666666667,
+   "pairs": 30,
+   "updated_at": "2026-12-08T09:37:27Z"
+  },
+  {
    "family": "GRAMMAR_SPELL_CHECK",
    "registration_id": 1109,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -168,6 +195,15 @@
    "win_rate": 0.75,
    "pairs": 24,
    "updated_at": "2026-12-07T16:31:12Z"
+  },
+  {
+   "family": "MALWARE_DETECTION",
+   "registration_id": 1204,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "67f51049fd6e4a5229f9a048cd3866607546a806b1897495c4a86ac44d6ccd85",
+   "win_rate": 0.9565217391304348,
+   "pairs": 23,
+   "updated_at": "2026-12-08T10:12:59Z"
   },
   {
    "family": "MINING_HASHPRICE_VERIFY",

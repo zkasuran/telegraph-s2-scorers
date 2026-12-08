@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/193
 
-Numbers as of 2026-12-07 22:54 UTC. 15 Intents with rows from wallet `0xDB6c...7777` serve this mission: 15 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,721 rows, 2,628 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-08 13:45 UTC. 15 Intents with rows from wallet `0xDB6c...7777` serve this mission: 15 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,721 rows, 2,628 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -19,7 +19,7 @@ Numbers as of 2026-12-07 22:54 UTC. 15 Intents with rows from wallet `0xDB6c...7
 | [EVENT_OUTCOME_RESOLUTION_GENERAL](../intents/EVENT_OUTCOME_RESOLUTION_GENERAL.md) | 180 | 180 | 0 | 9 |
 | [SENTIMENT_ANALYSIS_GENERAL](../intents/SENTIMENT_ANALYSIS_GENERAL.md) | 180 | 180 | 0 | 5 |
 | [WEATHER_FORECAST_VERIFY_GENERAL](../intents/WEATHER_FORECAST_VERIFY_GENERAL.md) | 159 | 156 | 0 | 10 |
-| [FACT_CHECK_GENERAL](../intents/FACT_CHECK_GENERAL.md) | 147 | 147 | 0 | 6 |
+| [FACT_CHECK_GENERAL](../intents/FACT_CHECK_GENERAL.md) | 147 | 147 | 0 | 7 |
 | [CROSS_CHAIN_STATE_VERIFY_GENERAL](../intents/CROSS_CHAIN_STATE_VERIFY_GENERAL.md) | 2 | 2 | 0 | 4 |
 | [MACRO_ECONOMIC_INDICATOR_GENERAL](../intents/MACRO_ECONOMIC_INDICATOR_GENERAL.md) | 2 | 2 | 0 | 8 |
 | [VESSEL_TELEMETRY_VERIFY_GENERAL](../intents/VESSEL_TELEMETRY_VERIFY_GENERAL.md) | 1 | 1 | 0 | 5 |

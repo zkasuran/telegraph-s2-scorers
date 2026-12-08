@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/197
 
-Numbers as of 2026-12-07 22:54 UTC. 25 Intents with rows from wallet `0xDB6c...7777` serve this mission: 13 listed by the official mission map and 12 matched by us as the closest fit. Together they hold 6,918 rows, 4,275 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-08 13:45 UTC. 25 Intents with rows from wallet `0xDB6c...7777` serve this mission: 13 listed by the official mission map and 12 matched by us as the closest fit. Together they hold 6,918 rows, 4,275 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -18,7 +18,7 @@ Numbers as of 2026-12-07 22:54 UTC. 25 Intents with rows from wallet `0xDB6c...7
 | [WEB_SEARCH_GENERAL](../intents/WEB_SEARCH_GENERAL.md) | 193 | 190 | 0 | 6 |
 | [TEXT_SUMMARIZATION_GENERAL](../intents/TEXT_SUMMARIZATION_GENERAL.md) | 187 | 163 | 24 | 3 |
 | [CLOUD_RESOURCE_USAGE_GENERAL](../intents/CLOUD_RESOURCE_USAGE_GENERAL.md) | 180 | 180 | 0 | 1 |
-| [URL_SAFE_GENERAL](../intents/URL_SAFE_GENERAL.md) | 116 | 116 | 0 | 6 |
+| [URL_SAFE_GENERAL](../intents/URL_SAFE_GENERAL.md) | 116 | 116 | 0 | 7 |
 | [QUESTION_ANSWERING_GENERAL](../intents/QUESTION_ANSWERING_GENERAL.md) | 101 | 101 | 0 | 6 |
 | [LIVE_SHELF_PRICE_GENERAL](../intents/LIVE_SHELF_PRICE_GENERAL.md) | 1 | 1 | 0 | 4 |
 

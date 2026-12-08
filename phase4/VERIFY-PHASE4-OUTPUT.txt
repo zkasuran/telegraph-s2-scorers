@@ -1,5 +1,13 @@
-python3 verify_phase4.py   (run 2026-12-08 07:31 UTC, exit code 0)
+python3 verify_phase4.py   (run 2026-12-08 13:43 UTC, exit code 0)
 
+#1197 ACADEMIC_SEARCH
+  ok    author is 0x8b22...5287
+  ok    intent is ACADEMIC_SEARCH
+  ok    registered package hash is 18d007b2d7d3...
+  ok    node decision is first_canonical
+  ok    node result is 24 of 28 pairs (85.71%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
 #885 API_HEALTH_CHECK
   ok    author is 0x8b22...5287
   ok    intent is API_HEALTH_CHECK
@@ -56,6 +64,14 @@ python3 verify_phase4.py   (run 2026-12-08 07:31 UTC, exit code 0)
   ok    node result is 21 of 24 pairs (87.50%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
+#1200 GAME_RESULT
+  ok    author is 0x8b22...5287
+  ok    intent is GAME_RESULT
+  ok    registered package hash is f0c526accc0a...
+  ok    node decision is first_canonical
+  ok    node result is 23 of 30 pairs (76.67%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
 #1109 GRAMMAR_SPELL_CHECK
   ok    author is 0x8b22...5287
   ok    intent is GRAMMAR_SPELL_CHECK
@@ -102,6 +118,14 @@ python3 verify_phase4.py   (run 2026-12-08 07:31 UTC, exit code 0)
   ok    registered package hash is 5711abceb6a6...
   ok    node decision is first_canonical
   ok    node result is 18 of 24 pairs (75.00%)
+  ok    node reason starts with 'promoted:'
+  ok    still canonical and active today
+#1204 MALWARE_DETECTION
+  ok    author is 0x8b22...5287
+  ok    intent is MALWARE_DETECTION
+  ok    registered package hash is 67f51049fd6e...
+  ok    node decision is first_canonical
+  ok    node result is 22 of 23 pairs (95.65%)
   ok    node reason starts with 'promoted:'
   ok    still canonical and active today
 #1020 MINING_HASHPRICE_VERIFY

@@ -1,12 +1,12 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-08 07:31 UTC",
- "stamp": "20261208T073112Z",
+ "generated_at": "2026-12-08 13:43 UTC",
+ "stamp": "20261208T134353Z",
  "phase": 4,
  "snapshot": {
-  "champions_total": 47,
-  "ours": 36,
+  "champions_total": 51,
+  "ours": 39,
   "held_now": [
    885,
    889,
@@ -43,13 +43,86 @@
    1102,
    1103,
    1109,
-   1110
+   1110,
+   1197,
+   1200,
+   1204
   ],
-  "next": 10,
-  "file": "phase4/evidence/champions-20261208T073112Z.json"
+  "next": 11,
+  "file": "phase4/evidence/champions-20261208T134353Z.json"
  },
  "also_in_main_packet": [],
  "scorers": [
+  {
+   "registration_id": 1197,
+   "intent": "ACADEMIC_SEARCH",
+   "class": "judgment",
+   "description": "Query asks to search scholarly papers, journals or academic literature specifically, rather than the general web. Example: \"Find peer-reviewed papers on CRISPR gene editing published in the last two years.\" \u2192 ACADEMIC_SEARCH_GENERAL. Not: \"What is CRISPR gene editing?\" (general knowledge question, not a request to search scholarly literature) \u2192 CHAT_COMPLETION_GENERAL or WEB_SEARCH_GENERAL.",
+   "keccak256": "18d007b2d7d34270e17d9794a4aba926a310edd0f17cfa6f02dcb78abf657596",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/18d007b2d7d34270e17d9794a4aba926a310edd0f17cfa6f02dcb78abf657596.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_academic_search_18d007b2/runnable",
+   "registered_at": "2026-12-07T23:42:49Z",
+   "promoted_at": "2026-12-08T09:16:52Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for ACADEMIC_SEARCH at 24 of 28 pairs, beating the foundation (its own score, no adapter) at 21 of 28 (margin 2 pairs, corpus 6c333f867e9b)",
+   "win_rate": 0.8571428571428571,
+   "pairs": 28,
+   "wins": 24,
+   "wilson95": [
+    0.685,
+    0.943
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.75,
+    "pairs": 28
+   },
+   "incumbent": null,
+   "seed_epoch": 139,
+   "corpus_version": "6c333f867e9b508532ad8b983e505fa6b2e193675eca5aaec4aec279f54022c7",
+   "sample_root": "a96e128850ad32c5a210388a728771417a0eb6a5d2c984acbba0d47b4b470d6c",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R7-e7a-e1-ACADEMIC_SEARCH.safetensors",
+    "bytes": 6316992,
+    "sha256": "2ff18c89ed7fc2694e5642b0b1416f9a66b66512f1e94d9b0e639f120eff2e3d",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "ACADEMIC_SEARCH",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "personal-agent"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "ACADEMIC_SEARCH is not in any mission list. Closest fit: answers an assistant buys to finish a task",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-08T09:16:52Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-08 13:43 UTC"
+  },
   {
    "registration_id": 885,
    "intent": "API_HEALTH_CHECK",
@@ -125,7 +198,7 @@
     "since": "2026-12-06T16:26:49Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 889,
@@ -203,7 +276,7 @@
     "since": "2026-12-06T16:35:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1022,
@@ -275,7 +348,7 @@
     "since": "2026-12-07T08:40:18Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1041,
@@ -346,7 +419,7 @@
     "since": "2026-12-07T16:16:42Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1023,
@@ -416,7 +489,7 @@
     "since": "2026-12-07T07:17:14Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 947,
@@ -494,7 +567,7 @@
     "since": "2026-12-06T11:04:47Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1062,
@@ -565,7 +638,77 @@
     "since": "2026-12-07T19:00:34Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
+  },
+  {
+   "registration_id": 1200,
+   "intent": "GAME_RESULT",
+   "class": "judgment",
+   "description": "Query names a specific completed sports fixture or competition and asks for its final outcome or winner. Distinct from an in-progress or live score, which is SPORTS_SCORE_GENERAL. Example: \"Who won the Lakers vs Celtics game last night?\" \u2192 GAME_RESULT_GENERAL. Not: \"What's the current score in the Lakers vs Celtics game right now?\" (still in progress) \u2192 SPORTS_SCORE_GENERAL.",
+   "keccak256": "f0c526accc0acff058df7eee235dec2e3b275b5d73909a2e54cd74b674366e89",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/f0c526accc0acff058df7eee235dec2e3b275b5d73909a2e54cd74b674366e89.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_game_result_f0c526ac/runnable",
+   "registered_at": "2026-12-07T23:42:49Z",
+   "promoted_at": "2026-12-08T09:37:27Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for GAME_RESULT at 23 of 30 pairs, beating the foundation (its own score, no adapter) at 18 of 30 (margin 2 pairs, corpus a9295f566c5a)",
+   "win_rate": 0.7666666666666667,
+   "pairs": 30,
+   "wins": 23,
+   "wilson95": [
+    0.591,
+    0.882
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.6,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 139,
+   "corpus_version": "a9295f566c5adfcdbf9aae9cf581f72b2a2a39b2ccea4d8fcd63d4e66b662a47",
+   "sample_root": "301ea8d74710dfd0de88942d43b574828a838479491a74811da770dd9f577601",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R7-e7a-e1-GAME_RESULT.safetensors",
+    "bytes": 6316992,
+    "sha256": "e4c52f0eeeef95add6df68a20895c382e3db984e16aaa2a181db943d3b5d2de2",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "GAME_RESULT",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "web3-defi"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "GAME_RESULT is not in any mission list. Closest fit: outcomes that settle conditional contracts",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-08T09:37:27Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1109,
@@ -635,7 +778,7 @@
     "since": "2026-12-08T04:20:34Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 901,
@@ -714,7 +857,7 @@
     "since": "2026-12-06T17:14:35Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1071,
@@ -786,7 +929,7 @@
     "since": "2026-12-07T20:38:31Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 948,
@@ -866,7 +1009,7 @@
     "since": "2026-12-06T10:44:26Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 951,
@@ -946,7 +1089,7 @@
     "since": "2026-12-06T10:14:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1044,
@@ -1017,7 +1160,77 @@
     "since": "2026-12-07T16:31:12Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
+  },
+  {
+   "registration_id": 1204,
+   "intent": "MALWARE_DETECTION",
+   "class": "hybrid",
+   "description": "Query supplies a file hash (SHA-256, SHA-1 or MD5) and asks whether the file is malicious according to antivirus engines or known-malware databases. Example: \"Is SHA-256 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f flagged as malware?\" \u2192 MALWARE_DETECTION_HASH. Not: \"Is this URL on a phishing blocklist?\" \u2192 URL_SCAN_VERDICT.",
+   "keccak256": "67f51049fd6e4a5229f9a048cd3866607546a806b1897495c4a86ac44d6ccd85",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/67f51049fd6e4a5229f9a048cd3866607546a806b1897495c4a86ac44d6ccd85.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_malware_detection_67f51049/runnable",
+   "registered_at": "2026-12-07T23:48:49Z",
+   "promoted_at": "2026-12-08T10:12:59Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for MALWARE_DETECTION at 22 of 23 pairs, beating the foundation (its own score, no adapter) at 20 of 23 (margin 2 pairs, corpus f4ee0ae8629b)",
+   "win_rate": 0.9565217391304348,
+   "pairs": 23,
+   "wins": 22,
+   "wilson95": [
+    0.79,
+    0.992
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.8695652173913043,
+    "pairs": 23
+   },
+   "incumbent": null,
+   "seed_epoch": 139,
+   "corpus_version": "f4ee0ae8629bbe49742c3bfe96fc0810c9352b24830328457c2063c815d784a8",
+   "sample_root": "99c929299c1057affdeb5bef841c681a2d71c7c01db8ff4a7ca0b8aac7ed1549",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R7-e7a-e1-MALWARE_DETECTION.safetensors",
+    "bytes": 6316992,
+    "sha256": "6a9be8bf49e8b8ee00a27c812b86b01e889d90357502d6ac91fbdab9da0bcae1",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "MALWARE_DETECTION",
+     "class": "hybrid"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "model-economy"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "MALWARE_DETECTION is not in any mission list. Closest fit: supply-chain and code checks priced per request",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-08T10:12:59Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1020,
@@ -1087,7 +1300,7 @@
     "since": "2026-12-07T06:50:11Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1052,
@@ -1157,7 +1370,7 @@
     "since": "2026-12-07T18:01:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1012,
@@ -1229,7 +1442,7 @@
     "since": "2026-12-07T04:14:27Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1049,
@@ -1300,7 +1513,7 @@
     "since": "2026-12-07T17:18:05Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1102,
@@ -1371,7 +1584,7 @@
     "since": "2026-12-08T03:27:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1059,
@@ -1443,7 +1656,7 @@
     "since": "2026-12-07T18:41:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1034,
@@ -1515,7 +1728,7 @@
     "since": "2026-12-07T15:00:29Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1011,
@@ -1586,7 +1799,7 @@
     "since": "2026-12-07T04:45:38Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 939,
@@ -1664,7 +1877,7 @@
     "since": "2026-12-06T13:31:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1021,
@@ -1738,7 +1951,7 @@
     "since": "2026-12-07T07:01:20Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1010,
@@ -1808,7 +2021,7 @@
     "since": "2026-12-07T04:34:11Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 943,
@@ -1887,7 +2100,7 @@
     "since": "2026-12-06T13:08:58Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1088,
@@ -1957,7 +2170,7 @@
     "since": "2026-12-08T00:33:23Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1070,
@@ -2028,7 +2241,7 @@
     "since": "2026-12-07T20:38:39Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1014,
@@ -2098,7 +2311,7 @@
     "since": "2026-12-07T03:57:09Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 954,
@@ -2179,7 +2392,7 @@
     "since": "2026-12-06T10:10:16Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1110,
@@ -2249,7 +2462,7 @@
     "since": "2026-12-08T04:41:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1089,
@@ -2320,7 +2533,7 @@
     "since": "2026-12-08T00:47:59Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 1103,
@@ -2392,7 +2605,7 @@
     "since": "2026-12-08T03:43:31Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 965,
@@ -2469,7 +2682,7 @@
     "since": "2026-12-06T19:53:10Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 981,
@@ -2541,7 +2754,7 @@
     "since": "2026-12-07T05:16:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 980,
@@ -2611,7 +2824,7 @@
     "since": "2026-12-06T22:10:00Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   },
   {
    "registration_id": 964,
@@ -2690,7 +2903,7 @@
     "since": "2026-12-06T19:47:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 07:31 UTC"
+   "built_at": "2026-12-08 13:43 UTC"
   }
  ]
 }

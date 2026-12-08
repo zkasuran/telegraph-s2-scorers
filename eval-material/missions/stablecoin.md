@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/190
 
-Numbers as of 2026-12-07 22:54 UTC. 21 Intents with rows from wallet `0xDB6c...7777` serve this mission: 16 listed by the official mission map and 5 matched by us as the closest fit. Together they hold 3,628 rows, 2,535 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-08 13:45 UTC. 21 Intents with rows from wallet `0xDB6c...7777` serve this mission: 16 listed by the official mission map and 5 matched by us as the closest fit. Together they hold 3,628 rows, 2,535 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -33,4 +33,4 @@ Numbers as of 2026-12-07 22:54 UTC. 21 Intents with rows from wallet `0xDB6c...7
 | [FX_NOW_CAD](../intents/FX_NOW_CAD.md) | 3 | 1 | 0 | 8 |
 | [FX_NOW_SEK](../intents/FX_NOW_SEK.md) | 3 | 1 | 0 | 8 |
 | [CURRENCY_EXCHANGE_CONVERT](../intents/CURRENCY_EXCHANGE_CONVERT.md) | 1 | 1 | 0 | 6 |
-| [FX_NOW_EUR](../intents/FX_NOW_EUR.md) | 1 | 1 | 0 | 13 |
+| [FX_NOW_EUR](../intents/FX_NOW_EUR.md) | 1 | 1 | 0 | 14 |
