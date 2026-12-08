@@ -1,8 +1,8 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-08 05:14 UTC",
- "stamp": "20261208T051435Z",
+ "generated_at": "2026-12-08 07:31 UTC",
+ "stamp": "20261208T073112Z",
  "phase": 4,
  "snapshot": {
   "champions_total": 47,
@@ -46,7 +46,7 @@
    1110
   ],
   "next": 10,
-  "file": "phase4/evidence/champions-20261208T051435Z.json"
+  "file": "phase4/evidence/champions-20261208T073112Z.json"
  },
  "also_in_main_packet": [],
  "scorers": [
@@ -125,7 +125,7 @@
     "since": "2026-12-06T16:26:49Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 889,
@@ -203,7 +203,7 @@
     "since": "2026-12-06T16:35:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1022,
@@ -275,7 +275,7 @@
     "since": "2026-12-07T08:40:18Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1041,
@@ -346,7 +346,7 @@
     "since": "2026-12-07T16:16:42Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1023,
@@ -416,7 +416,7 @@
     "since": "2026-12-07T07:17:14Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 947,
@@ -494,7 +494,7 @@
     "since": "2026-12-06T11:04:47Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1062,
@@ -565,7 +565,7 @@
     "since": "2026-12-07T19:00:34Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1109,
@@ -635,7 +635,7 @@
     "since": "2026-12-08T04:20:34Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 901,
@@ -714,7 +714,7 @@
     "since": "2026-12-06T17:14:35Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1071,
@@ -786,7 +786,7 @@
     "since": "2026-12-07T20:38:31Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 948,
@@ -866,7 +866,7 @@
     "since": "2026-12-06T10:44:26Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 951,
@@ -946,7 +946,7 @@
     "since": "2026-12-06T10:14:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1044,
@@ -1017,7 +1017,7 @@
     "since": "2026-12-07T16:31:12Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1020,
@@ -1087,7 +1087,7 @@
     "since": "2026-12-07T06:50:11Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1052,
@@ -1157,7 +1157,7 @@
     "since": "2026-12-07T18:01:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1012,
@@ -1229,7 +1229,7 @@
     "since": "2026-12-07T04:14:27Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1049,
@@ -1300,7 +1300,7 @@
     "since": "2026-12-07T17:18:05Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1102,
@@ -1371,7 +1371,7 @@
     "since": "2026-12-08T03:27:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1059,
@@ -1443,7 +1443,7 @@
     "since": "2026-12-07T18:41:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1034,
@@ -1515,7 +1515,7 @@
     "since": "2026-12-07T15:00:29Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1011,
@@ -1586,7 +1586,7 @@
     "since": "2026-12-07T04:45:38Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 939,
@@ -1664,7 +1664,7 @@
     "since": "2026-12-06T13:31:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1021,
@@ -1738,7 +1738,7 @@
     "since": "2026-12-07T07:01:20Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1010,
@@ -1808,7 +1808,7 @@
     "since": "2026-12-07T04:34:11Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 943,
@@ -1887,7 +1887,7 @@
     "since": "2026-12-06T13:08:58Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1088,
@@ -1957,7 +1957,7 @@
     "since": "2026-12-08T00:33:23Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1070,
@@ -2028,7 +2028,7 @@
     "since": "2026-12-07T20:38:39Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1014,
@@ -2098,7 +2098,7 @@
     "since": "2026-12-07T03:57:09Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 954,
@@ -2179,7 +2179,7 @@
     "since": "2026-12-06T10:10:16Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1110,
@@ -2249,7 +2249,7 @@
     "since": "2026-12-08T04:41:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1089,
@@ -2320,7 +2320,7 @@
     "since": "2026-12-08T00:47:59Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 1103,
@@ -2392,7 +2392,7 @@
     "since": "2026-12-08T03:43:31Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 965,
@@ -2469,7 +2469,7 @@
     "since": "2026-12-06T19:53:10Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 981,
@@ -2541,7 +2541,7 @@
     "since": "2026-12-07T05:16:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 980,
@@ -2611,7 +2611,7 @@
     "since": "2026-12-06T22:10:00Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   },
   {
    "registration_id": 964,
@@ -2690,7 +2690,7 @@
     "since": "2026-12-06T19:47:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 05:14 UTC"
+   "built_at": "2026-12-08 07:31 UTC"
   }
  ]
 }
