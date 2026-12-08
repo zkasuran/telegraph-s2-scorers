@@ -1,0 +1,46 @@
+{
+ "wasm": {
+  "registration_id": 1103,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "VESSEL_TELEMETRY_VERIFY",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/66c8a99452db9007bd5f46ecd90591613a42110f1224b6401d3273e94f28d4c9.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_vessel_telemetry_verify_66c8a994/runnable",
+  "wasm_hash": "66c8a99452db9007bd5f46ecd90591613a42110f1224b6401d3273e94f28d4c9",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.9375,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for VESSEL_TELEMETRY_VERIFY at 15 of 16 pairs, beating the foundation (its own score, no adapter) at 11 of 16 (margin 2 pairs, corpus ecaa5e6b64fd)",
+   "corpus_version": "ecaa5e6b64fd3492812d5cae0165b7c1923a6cdd3c3f41cb5c86b81756543df6",
+   "sample_root": "3c17fa04b1ff45861ca18441c9c1ce5e30ab1e0d74a0e02a3c810b33a0ba1557",
+   "seed": {
+    "epoch_id": 138,
+    "block_hash": "9621656f327c7bea036b10fedb6dd75206d16a0c3444f470f319ea1a3b42e4c1",
+    "intent_id": "VESSEL_TELEMETRY_VERIFY",
+    "corpus_version": "ecaa5e6b64fd3492812d5cae0165b7c1923a6cdd3c3f41cb5c86b81756543df6",
+    "seed": "6d2eca2952275a81cce42a8e911d41d290453d395bc983c6d55e01546c9865a9"
+   },
+   "candidate_win_rate": 0.9375,
+   "candidate_pairs": 16,
+   "opponent": "foundation",
+   "baseline_hash": "f9cc146cdae9f36df1829dddf99752aa044111e36e19bfc1d381d43c754192a8",
+   "incumbent_win_rate": 0.6875,
+   "incumbent_pairs": 16,
+   "replacement_margin_pairs": 2,
+   "min_win_rate": 0,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "9ba58c8642c8d693112037e9e04bb7c168296b0dd07e2148153ef1e437280ac0"
+  },
+  "registered_at": "2026-12-07T16:27:15Z",
+  "updated_at": "2026-12-08T03:43:31Z"
+ }
+}

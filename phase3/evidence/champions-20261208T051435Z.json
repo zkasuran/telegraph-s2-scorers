@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 22:53 UTC",
- "canonical_total": 38,
+ "generated_at": "2026-12-08 05:14 UTC",
+ "canonical_total": 47,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 30,
-  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 7,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 36,
+  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 10,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
  },
  "champions": [
@@ -89,6 +89,15 @@
    "updated_at": "2026-12-06T11:04:47Z"
   },
   {
+   "family": "FACT_CHECK",
+   "registration_id": 1114,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "b095d4a69c17bb26d0db8028bfc5aea5000169c8706241cd5636d377116c3ffe",
+   "win_rate": 0.8666666666666667,
+   "pairs": 30,
+   "updated_at": "2026-12-08T05:03:02Z"
+  },
+  {
    "family": "FRAUD_RISK",
    "registration_id": 1062,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -105,6 +114,15 @@
    "win_rate": null,
    "pairs": null,
    "updated_at": "2026-11-19T22:10:52Z"
+  },
+  {
+   "family": "GRAMMAR_SPELL_CHECK",
+   "registration_id": 1109,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "9cf364502892a7a2992c4ad0d71426043d559523b41ac2b97aa9464a26c5dec5",
+   "win_rate": 0.625,
+   "pairs": 16,
+   "updated_at": "2026-12-08T04:20:34Z"
   },
   {
    "family": "GRID_POWER_PRICE",
@@ -161,6 +179,15 @@
    "updated_at": "2026-12-07T06:50:11Z"
   },
   {
+   "family": "NEWS_HEADLINES",
+   "registration_id": 1100,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "508ee9b93ef71dcf5f8bec77df77f75c28bde5746d0b3e293767f91cfcc977ec",
+   "win_rate": 0.84,
+   "pairs": 25,
+   "updated_at": "2026-12-08T03:26:22Z"
+  },
+  {
    "family": "NEWS_SEARCH",
    "registration_id": 1052,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -186,6 +213,15 @@
    "win_rate": 0.9333333333333333,
    "pairs": 30,
    "updated_at": "2026-12-07T17:18:05Z"
+  },
+  {
+   "family": "ROUTE_ETA",
+   "registration_id": 1102,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "98fc23e7b426440567691f29ea3fdfbc24b1ef49026a2f217e4b31c4dc2701c1",
+   "win_rate": 0.6551724137931034,
+   "pairs": 29,
+   "updated_at": "2026-12-08T03:27:19Z"
   },
   {
    "family": "SECURITY_REVIEW",
@@ -278,6 +314,15 @@
    "updated_at": "2026-12-05T07:09:46Z"
   },
   {
+   "family": "TOKEN_HOLDER_COUNT",
+   "registration_id": 1088,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "033e113955c65538980c8ebc0a20ece1c80e15df3e086d46f82123b0592f6fac",
+   "win_rate": 1,
+   "pairs": 22,
+   "updated_at": "2026-12-08T00:33:23Z"
+  },
+  {
    "family": "TOKEN_TOTAL_SUPPLY_VERIFY",
    "registration_id": 1070,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -303,6 +348,42 @@
    "win_rate": 0.8695652173913043,
    "pairs": 23,
    "updated_at": "2026-12-06T10:10:16Z"
+  },
+  {
+   "family": "URL_SCAN",
+   "registration_id": 1110,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "e5224126e29fdfd69e1c3a765b45645f605f690c1c1171d4793f9b077b41a429",
+   "win_rate": 0.5925925925925926,
+   "pairs": 27,
+   "updated_at": "2026-12-08T04:41:56Z"
+  },
+  {
+   "family": "VALIDATOR_PERFORMANCE_VERIFY",
+   "registration_id": 1089,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "19d353452cabf1ac35480d3a8c390cf1423d954dd307024ab3485d165a3f8d29",
+   "win_rate": 0.8076923076923077,
+   "pairs": 26,
+   "updated_at": "2026-12-08T00:47:59Z"
+  },
+  {
+   "family": "VENDOR_VERIFY",
+   "registration_id": 1112,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "ac7242b7832e7014fad1faafdb6b83734faab050ccb4b8faaac0a0d985bf467d",
+   "win_rate": 0.5666666666666667,
+   "pairs": 30,
+   "updated_at": "2026-12-08T04:59:34Z"
+  },
+  {
+   "family": "VESSEL_TELEMETRY_VERIFY",
+   "registration_id": 1103,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "66c8a99452db9007bd5f46ecd90591613a42110f1224b6401d3273e94f28d4c9",
+   "win_rate": 0.9375,
+   "pairs": 16,
+   "updated_at": "2026-12-08T03:43:31Z"
   },
   {
    "family": "WALLET_BALANCE_CHECK",

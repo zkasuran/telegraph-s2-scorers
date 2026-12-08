@@ -1,0 +1,46 @@
+{
+ "wasm": {
+  "registration_id": 1102,
+  "author_address": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+  "intent_id": "ROUTE_ETA",
+  "wasm_url": "https://tga1.zkasuran.dev/_pkg/98fc23e7b426440567691f29ea3fdfbc24b1ef49026a2f217e4b31c4dc2701c1.safetensors",
+  "wasm_runnable_url": "https://tga1.zkasuran.dev/_s2o_route_eta_98fc23e7/runnable",
+  "wasm_hash": "98fc23e7b426440567691f29ea3fdfbc24b1ef49026a2f217e4b31c4dc2701c1",
+  "activation_status": "active",
+  "stage": "canonical",
+  "bond_amount": 0,
+  "is_champion": true,
+  "eval_score": 0.6551724,
+  "eval": {
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for ROUTE_ETA at 19 of 29 pairs, beating the foundation (its own score, no adapter) at 14 of 29 (margin 2 pairs, corpus e2bbda4109e1)",
+   "corpus_version": "e2bbda4109e1bfc9ca5b0af0ea553807c6745eb0afac1d9dfbe224f697ec849e",
+   "sample_root": "5d2d887ffdf499a5554544947dc3d46de7534b05c507746119facea7c6e0c72c",
+   "seed": {
+    "epoch_id": 138,
+    "block_hash": "9621656f327c7bea036b10fedb6dd75206d16a0c3444f470f319ea1a3b42e4c1",
+    "intent_id": "ROUTE_ETA",
+    "corpus_version": "e2bbda4109e1bfc9ca5b0af0ea553807c6745eb0afac1d9dfbe224f697ec849e",
+    "seed": "f570ee2e0fc78f9d66209426a591838bbf34af4bad45c07e2f0d37c9660bc1cc"
+   },
+   "candidate_win_rate": 0.6551724137931034,
+   "candidate_pairs": 29,
+   "opponent": "foundation",
+   "baseline_hash": "f9cc146cdae9f36df1829dddf99752aa044111e36e19bfc1d381d43c754192a8",
+   "incumbent_win_rate": 0.4827586206896552,
+   "incumbent_pairs": 29,
+   "replacement_margin_pairs": 2,
+   "min_win_rate": 0,
+   "child_min_win_rate": 0.6,
+   "rank": 1,
+   "round_candidates": 1,
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "tokenizer_hash": "8bfb874b90f3b3ea9481289bf351eef77462f0935f526ea107f53789708cc5d4",
+   "precision": "wasm-f32",
+   "input_root": "3972e3d0513c672329f6f82f3b105567ba233c428072d97a27cbcbab595b00ff"
+  },
+  "registered_at": "2026-12-07T16:27:15Z",
+  "updated_at": "2026-12-08T03:27:19Z"
+ }
+}
