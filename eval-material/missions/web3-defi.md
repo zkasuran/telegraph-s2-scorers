@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/202
 
-Numbers as of 2026-12-08 13:45 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 9 listed by the official mission map and 7 matched by us as the closest fit. Together they hold 3,848 rows, 3,071 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-08 16:14 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 9 listed by the official mission map and 7 matched by us as the closest fit. Together they hold 3,848 rows, 3,071 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -27,5 +27,5 @@ Numbers as of 2026-12-08 13:45 UTC. 16 Intents with rows from wallet `0xDB6c...7
 | [GAME_RESULT_GENERAL](../intents/GAME_RESULT_GENERAL.md) | 181 | 181 | 0 | 3 |
 | [SPORTS_SCORE_GENERAL](../intents/SPORTS_SCORE_GENERAL.md) | 3 | 1 | 0 | 3 |
 | [TOKEN_HOLDER_COUNT_GENERAL](../intents/TOKEN_HOLDER_COUNT_GENERAL.md) | 2 | 0 | 0 | 5 |
-| [WALLET_BALANCE_CHECK_GENERAL](../intents/WALLET_BALANCE_CHECK_GENERAL.md) | 2 | 2 | 0 | 9 |
+| [WALLET_BALANCE_CHECK_GENERAL](../intents/WALLET_BALANCE_CHECK_GENERAL.md) | 2 | 2 | 0 | 10 |
 | [CRYPTO_PRICE_USD](../intents/CRYPTO_PRICE_USD.md) | 1 | 1 | 0 | 9 |

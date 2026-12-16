@@ -1,14 +1,13 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-08 13:43 UTC",
- "stamp": "20261208T134353Z",
+ "generated_at": "2026-12-16 05:59 UTC",
+ "stamp": "20261216T055922Z",
  "phase": 4,
  "snapshot": {
-  "champions_total": 51,
-  "ours": 39,
+  "champions_total": 61,
+  "ours": 45,
   "held_now": [
-   885,
    889,
    901,
    939,
@@ -42,14 +41,19 @@
    1089,
    1102,
    1103,
-   1109,
    1110,
    1197,
    1200,
-   1204
+   1204,
+   1429,
+   1431,
+   1432,
+   1434,
+   1439,
+   1442
   ],
-  "next": 11,
-  "file": "phase4/evidence/champions-20261208T134353Z.json"
+  "next": 17,
+  "file": "phase4/evidence/champions-20261216T055922Z.json"
  },
  "also_in_main_packet": [],
  "scorers": [
@@ -121,7 +125,7 @@
     "since": "2026-12-08T09:16:52Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 885,
@@ -191,14 +195,14 @@
    "missions_kind": "closest",
    "missions_why": "API_HEALTH_CHECK is not in any mission list. Closest fit: supply-chain and code checks priced per request",
    "ledger_keccak_matches": true,
+   "built_at": "2026-12-10 09:13 UTC",
    "status_now": {
-    "canonical": true,
-    "stage": "canonical",
-    "activation": "active",
-    "since": "2026-12-06T16:26:49Z",
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-10T16:42:27Z",
     "foundation_updated": false
-   },
-   "built_at": "2026-12-08 13:43 UTC"
+   }
   },
   {
    "registration_id": 889,
@@ -276,7 +280,79 @@
     "since": "2026-12-06T16:35:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
+  },
+  {
+   "registration_id": 1434,
+   "intent": "CORPORATE_REGISTRY_LOOKUP",
+   "class": "judgment",
+   "description": "Query names a company and asks for its official register record: incorporation status, company number, registered address or agent, directors, beneficial owners. Example: \"What is the incorporation status and registered agent for UK company number 12345678?\" \u2192 CORPORATE_REGISTRY_LOOKUP_GENERAL. Not: \"Fill out this company record with its tax ID, headcount and executive contacts.\" (commercial enrichment beyond the register) \u2192 B2B_IDENTITY_ENRICHMENT_GENERAL.",
+   "keccak256": "ac2752d69e8e6c939501a20b4d732ee582f6146c5685e2e00b637d19f6382b22",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/ac2752d69e8e6c939501a20b4d732ee582f6146c5685e2e00b637d19f6382b22.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_corporate_registry_lookup_ac2752d6/runnable",
+   "registered_at": "2026-12-15T22:32:01Z",
+   "promoted_at": "2026-12-16T01:34:29Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for CORPORATE_REGISTRY_LOOKUP at 25 of 30 pairs, beating the foundation (its own score, no adapter) at 21 of 30 (margin 2 pairs, corpus 31c0eff1ed2b)",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "wins": 25,
+   "wilson95": [
+    0.664,
+    0.927
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.7,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 197,
+   "corpus_version": "31c0eff1ed2baced4e2d1d468d555fc9e66c7671aef759e9f1939b40075a4e2e",
+   "sample_root": "15385b0d8df97e36e21de050fbdd50178b7a3c8c0d4c18780d81b558435d9058",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R9-RE1261-CORPORATE_REGISTRY_LOOKUP.safetensors",
+    "bytes": 6317088,
+    "sha256": "b4cf368239a10aae7627178fc691a10c228e37cb36b806468be3ae3b6922e84e",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "CORPORATE_REGISTRY_LOOKUP",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "asset-management",
+    "commodities",
+    "institutional-markets"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists CORPORATE_REGISTRY_LOOKUP",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-16T01:34:29Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1022,
@@ -348,7 +424,7 @@
     "since": "2026-12-07T08:40:18Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1041,
@@ -419,7 +495,7 @@
     "since": "2026-12-07T16:16:42Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1023,
@@ -489,7 +565,7 @@
     "since": "2026-12-07T07:17:14Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 947,
@@ -567,7 +643,7 @@
     "since": "2026-12-06T11:04:47Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1062,
@@ -638,7 +714,7 @@
     "since": "2026-12-07T19:00:34Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1200,
@@ -708,7 +784,7 @@
     "since": "2026-12-08T09:37:27Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1109,
@@ -771,14 +847,14 @@
    "missions_kind": "closest",
    "missions_why": "GRAMMAR_SPELL_CHECK is not in any mission list. Closest fit: answers an assistant buys to finish a task",
    "ledger_keccak_matches": true,
+   "built_at": "2026-12-08 16:13 UTC",
    "status_now": {
-    "canonical": true,
-    "stage": "canonical",
-    "activation": "active",
-    "since": "2026-12-08T04:20:34Z",
+    "canonical": false,
+    "stage": "replaced",
+    "activation": "superseded",
+    "since": "2026-12-08T18:28:12Z",
     "foundation_updated": false
-   },
-   "built_at": "2026-12-08 13:43 UTC"
+   }
   },
   {
    "registration_id": 901,
@@ -857,7 +933,7 @@
     "since": "2026-12-06T17:14:35Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1071,
@@ -929,7 +1005,77 @@
     "since": "2026-12-07T20:38:31Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
+  },
+  {
+   "registration_id": 1442,
+   "intent": "INVOICE_LEDGER_RECONCILE",
+   "class": "judgment",
+   "description": "Query supplies invoices, purchase orders and receipts and asks whether they reconcile: three-way match on line items, quantities, tax and totals, and which entries do not tie out. Example: \"Three-way match invoice INV-8841 against PO-2231 and the goods receipt, and list the mismatched lines.\" \u2192 INVOICE_LEDGER_RECONCILE_GENERAL. Not: \"Does PO-2231 exist with the approved amount and budget?\" (the purchase order on its own) \u2192 PURCHASE_ORDER_VERIFY_GENERAL.",
+   "keccak256": "3a6a5ebbfdf245c460c7692c455651e0f1bb694d35488ab2a02ab7ed6ce74b9b",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/3a6a5ebbfdf245c460c7692c455651e0f1bb694d35488ab2a02ab7ed6ce74b9b.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_invoice_ledger_reconcile_3a6a5ebb/runnable",
+   "registered_at": "2026-12-15T22:38:25Z",
+   "promoted_at": "2026-12-16T04:05:29Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for INVOICE_LEDGER_RECONCILE at 15 of 21 pairs, beating the foundation (its own score, no adapter) at 12 of 21 (margin 2 pairs, corpus a4061b871e9f)",
+   "win_rate": 0.7142857142857143,
+   "pairs": 21,
+   "wins": 15,
+   "wilson95": [
+    0.5,
+    0.862
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.5714285714285714,
+    "pairs": 21
+   },
+   "incumbent": null,
+   "seed_epoch": 197,
+   "corpus_version": "a4061b871e9ffb55e78d1e3fb918679ce8d71cffd3d54a01becb9551776fc280",
+   "sample_root": "2c3cb008d053ec572b42fe67fab54858b80f0799f579a0095ed02c25626753a6",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R9-RE1259-INVOICE_LEDGER_RECONCILE.safetensors",
+    "bytes": 6317088,
+    "sha256": "99ea87c411d887436713f1fae6b3f965a04f33dd782044e779a89f63e77260a4",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "INVOICE_LEDGER_RECONCILE",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "stablecoin"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "INVOICE_LEDGER_RECONCILE is not in any mission list. Closest fit: payment, rate and ledger checks for on-chain money",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-16T04:05:29Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 948,
@@ -1009,7 +1155,7 @@
     "since": "2026-12-06T10:44:26Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 951,
@@ -1089,7 +1235,7 @@
     "since": "2026-12-06T10:14:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1044,
@@ -1160,7 +1306,7 @@
     "since": "2026-12-07T16:31:12Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1204,
@@ -1230,7 +1376,7 @@
     "since": "2026-12-08T10:12:59Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1020,
@@ -1300,7 +1446,7 @@
     "since": "2026-12-07T06:50:11Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1052,
@@ -1370,7 +1516,7 @@
     "since": "2026-12-07T18:01:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1012,
@@ -1442,7 +1588,7 @@
     "since": "2026-12-07T04:14:27Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1049,
@@ -1513,7 +1659,77 @@
     "since": "2026-12-07T17:18:05Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
+  },
+  {
+   "registration_id": 1429,
+   "intent": "REGRESSION_VERIFY",
+   "class": "judgment",
+   "description": "Query asks for an automated test suite to be run against a build, service or API and for the resulting pass/fail set, to confirm previously working behaviour still works. Example: \"Run the end-to-end suite against build 4412 of the checkout API and report which tests fail versus the last green run.\" \u2192 REGRESSION_VERIFY_GENERAL. Not: \"Does this patch build and fix the defect?\" (verifying one specific patch) \u2192 CODE_PATCH_VERIFY_GENERAL. Not: \"Did the service meet its uptime target last month?\" (an SLA threshold) \u2192 SLA_COMPLIANCE_GENERAL.",
+   "keccak256": "30d62aa32c3a59019dc210db9649be8c6716e1c87904253f55b123b8f2a50d07",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/30d62aa32c3a59019dc210db9649be8c6716e1c87904253f55b123b8f2a50d07.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_regression_verify_30d62aa3/runnable",
+   "registered_at": "2026-12-15T22:32:01Z",
+   "promoted_at": "2026-12-16T00:51:15Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for REGRESSION_VERIFY at 21 of 22 pairs, beating the foundation (its own score, no adapter) at 16 of 22 (margin 2 pairs, corpus 8bf8032ac4fa)",
+   "win_rate": 0.9545454545454546,
+   "pairs": 22,
+   "wins": 21,
+   "wilson95": [
+    0.782,
+    0.992
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.7272727272727273,
+    "pairs": 22
+   },
+   "incumbent": null,
+   "seed_epoch": 197,
+   "corpus_version": "8bf8032ac4fa0bd2032af82a655e6fcae7a374c4c549c37525ac0f365983cc99",
+   "sample_root": "56c5c2b8f440af24d9834936cf0a3a37b1941e7184c4d36d9c05ec95d07b7904",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R9-RE1256-REGRESSION_VERIFY.safetensors",
+    "bytes": 6317080,
+    "sha256": "9d3e53e295ac713bc413fbfeea5cf157796e38726327808ef0f78bb02b959812",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "REGRESSION_VERIFY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "model-economy"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists REGRESSION_VERIFY",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-16T00:51:15Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1102,
@@ -1584,7 +1800,7 @@
     "since": "2026-12-08T03:27:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1059,
@@ -1656,7 +1872,7 @@
     "since": "2026-12-07T18:41:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1034,
@@ -1728,7 +1944,78 @@
     "since": "2026-12-07T15:00:29Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
+  },
+  {
+   "registration_id": 1431,
+   "intent": "SERVER_UPTIME_MONITOR",
+   "class": "judgment",
+   "description": "Monitors synthetic HTTP/HTTPS endpoint availability, handshake latency, and uptime status from multiple edge regions.",
+   "keccak256": "8a2568d704578d42ca395152f5db7f89512416f18b99e474c4429dfa42bc0c74",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/8a2568d704578d42ca395152f5db7f89512416f18b99e474c4429dfa42bc0c74.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_server_uptime_monitor_8a2568d7/runnable",
+   "registered_at": "2026-12-15T22:32:01Z",
+   "promoted_at": "2026-12-16T01:09:21Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for SERVER_UPTIME_MONITOR at 23 of 26 pairs, beating the foundation (its own score, no adapter) at 18 of 26 (margin 2 pairs, corpus beb262bf0e19)",
+   "win_rate": 0.8846153846153846,
+   "pairs": 26,
+   "wins": 23,
+   "wilson95": [
+    0.71,
+    0.96
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.6923076923076923,
+    "pairs": 26
+   },
+   "incumbent": null,
+   "seed_epoch": 197,
+   "corpus_version": "beb262bf0e19e7e87f1cb6bcaaef4c037b550ac666a57d998783159f1b868309",
+   "sample_root": "a28cddd39e79cfc48600613ef0323a16517673509a71e15bb5e03f4f02afc6ea",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R9-RE1258-SERVER_UPTIME_MONITOR.safetensors",
+    "bytes": 6317080,
+    "sha256": "e66ecd97c152f68324fd719425f942536fdafc759dabf9f38e221329521904d7",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "SERVER_UPTIME_MONITOR",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "consumer-automation",
+    "mining-and-power"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists SERVER_UPTIME_MONITOR",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-16T01:09:21Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1011,
@@ -1799,7 +2086,7 @@
     "since": "2026-12-07T04:45:38Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 939,
@@ -1877,7 +2164,7 @@
     "since": "2026-12-06T13:31:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1021,
@@ -1951,7 +2238,7 @@
     "since": "2026-12-07T07:01:20Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1010,
@@ -2021,7 +2308,7 @@
     "since": "2026-12-07T04:34:11Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 943,
@@ -2100,7 +2387,7 @@
     "since": "2026-12-06T13:08:58Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1088,
@@ -2170,7 +2457,7 @@
     "since": "2026-12-08T00:33:23Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1070,
@@ -2241,7 +2528,7 @@
     "since": "2026-12-07T20:38:39Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1014,
@@ -2311,7 +2598,7 @@
     "since": "2026-12-07T03:57:09Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 954,
@@ -2392,7 +2679,7 @@
     "since": "2026-12-06T10:10:16Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1110,
@@ -2462,7 +2749,7 @@
     "since": "2026-12-08T04:41:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1089,
@@ -2533,7 +2820,79 @@
     "since": "2026-12-08T00:47:59Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
+  },
+  {
+   "registration_id": 1432,
+   "intent": "VENDOR_VERIFY",
+   "class": "judgment",
+   "description": "Query names a supplier and asks whether it checks out for onboarding or payment: tax identifiers, registration, banking details, certifications and sanctions clearance, as one combined verdict. Example: \"Verify vendor Acme Ltd before onboarding: tax ID, bank account ownership, ISO certification and sanctions clearance.\" \u2192 VENDOR_VERIFY_GENERAL. Not: \"Does this name hit the OFAC list?\" (a sanctions screen alone) \u2192 SANCTIONS_SCREENING_MATCH_GENERAL. Not: \"Is this PO approved and in budget?\" (a purchase order record) \u2192 PURCHASE_ORDER_VERIFY_GENERAL.",
+   "keccak256": "61306983e2b4565fdbdbc0d84008ed53f6279dfd1bb18ccfd8f0f037ea7dba61",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/61306983e2b4565fdbdbc0d84008ed53f6279dfd1bb18ccfd8f0f037ea7dba61.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_vendor_verify_61306983/runnable",
+   "registered_at": "2026-12-15T22:32:01Z",
+   "promoted_at": "2026-12-16T01:18:17Z",
+   "decision": "won",
+   "reason": "promoted: won the competition for VENDOR_VERIFY at 25 of 30 pairs vs the incumbent (registration 1112) at 19 of 30 (margin 2 pairs, corpus 2642db6d3098)",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "wins": 25,
+   "wilson95": [
+    0.664,
+    0.927
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "incumbent",
+   "foundation_baseline": null,
+   "incumbent": {
+    "registration_id": "1112",
+    "win_rate": 0.6333333333333333,
+    "pairs": 30,
+    "ours": false
+   },
+   "seed_epoch": 197,
+   "corpus_version": "2642db6d30985eb7f4a3ce810953635ba0480a2efdc9fd73a35126ec4316893a",
+   "sample_root": "02e20c1f7be83a0fdafbc686a4d1b30988452e6f778203561e900bf31911669d",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R9-RE1263-VENDOR_VERIFY.safetensors",
+    "bytes": 6317072,
+    "sha256": "1c3ac110691fc968be0b2c2b37f7f2727ff27b263bf0cb9420f22dd23458d96a",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "VENDOR_VERIFY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "personal-agent"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists VENDOR_VERIFY",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-16T01:18:17Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 1103,
@@ -2605,7 +2964,78 @@
     "since": "2026-12-08T03:43:31Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
+  },
+  {
+   "registration_id": 1439,
+   "intent": "VULNERABILITY_TRIAGE",
+   "class": "judgment",
+   "description": "Query supplies a set of already-detected vulnerabilities or CVEs and asks how to rank or prioritise them, by CVSS, known exploitation in the wild, and how critical the affected asset is. Example: \"Rank these 12 findings on an internet-facing payments service by exploitability and business impact.\" \u2192 VULNERABILITY_TRIAGE_GENERAL. Not: \"What is the CVSS score and affected version range of CVE-2024-3094?\" (a single record lookup, nothing to rank) \u2192 CVE_LOOKUP_CVSS. Not: \"Scan this repo and tell me what is vulnerable.\" (finding the issues in the first place) \u2192 SECURITY_REVIEW_GENERAL.",
+   "keccak256": "bd292b05d2ab8a3dbf3c2a6b6df0c89db5c620fb4b64855001f170b07e68231e",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/bd292b05d2ab8a3dbf3c2a6b6df0c89db5c620fb4b64855001f170b07e68231e.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_vulnerability_triage_bd292b05/runnable",
+   "registered_at": "2026-12-15T22:38:25Z",
+   "promoted_at": "2026-12-16T03:59:38Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for VULNERABILITY_TRIAGE at 18 of 27 pairs, beating the foundation (its own score, no adapter) at 11 of 27 (margin 2 pairs, corpus 1a72f03bfce5)",
+   "win_rate": 0.6666666666666666,
+   "pairs": 27,
+   "wins": 18,
+   "wilson95": [
+    0.478,
+    0.814
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.4074074074074074,
+    "pairs": 27
+   },
+   "incumbent": null,
+   "seed_epoch": 197,
+   "corpus_version": "1a72f03bfce5e401f88d71f97b8f6eeeb6c9976b5607cffec738317362fb4316",
+   "sample_root": "f7e75771324d676d91c1b5c91a11db3a4196141c55b161956ba1e849f204a01a",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R9-RE1268-VULNERABILITY_TRIAGE.safetensors",
+    "bytes": 6317080,
+    "sha256": "823e8cf1d138254c60625353119e7322e7916b121cbb659e35fe87a9048d2aff",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "VULNERABILITY_TRIAGE",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "model-economy",
+    "web3-defi"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists VULNERABILITY_TRIAGE",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-16T03:59:38Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 965,
@@ -2682,7 +3112,7 @@
     "since": "2026-12-06T19:53:10Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 981,
@@ -2754,7 +3184,7 @@
     "since": "2026-12-07T05:16:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 980,
@@ -2824,7 +3254,7 @@
     "since": "2026-12-06T22:10:00Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   },
   {
    "registration_id": 964,
@@ -2903,7 +3333,7 @@
     "since": "2026-12-06T19:47:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-08 13:43 UTC"
+   "built_at": "2026-12-16 05:59 UTC"
   }
  ]
 }

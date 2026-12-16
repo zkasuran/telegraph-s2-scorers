@@ -1,6 +1,6 @@
 # MINING_HASHPRICE_VERIFY_GENERAL
 
-Numbers as of 2026-12-08 13:45 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Numbers as of 2026-12-08 13:45 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 271 |
 | Rejected | 2 |
 | Provenance | 271 attested (a source URL is recorded) and 2 unverified |
-| Pool today | 497 eligible rows from 5 contributors, the node reports a minimum of 3 |
+| Pool today | 550 eligible rows from 5 contributors, the node reports a minimum of 3 |
 | Active snapshot | 550 rows |
 | Missions | [Mining and Power](../missions/mining-and-power.md) (listed by the official mission map) |
 | Anchor row of the submission item | `5a8726eabc39c9433ac78d6bb148fa8eeea97f79229dbfb9592cf0db2459b3ae` (eligible, uploaded 2026-11-01) |

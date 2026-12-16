@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/190
 
-Numbers as of 2026-12-08 13:45 UTC. 21 Intents with rows from wallet `0xDB6c...7777` serve this mission: 16 listed by the official mission map and 5 matched by us as the closest fit. Together they hold 3,628 rows, 2,535 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-08 16:14 UTC. 21 Intents with rows from wallet `0xDB6c...7777` serve this mission: 16 listed by the official mission map and 5 matched by us as the closest fit. Together they hold 3,628 rows, 2,535 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -21,7 +21,7 @@ Numbers as of 2026-12-08 13:45 UTC. 21 Intents with rows from wallet `0xDB6c...7
 | [MACRO_ECONOMIC_INDICATOR_GENERAL](../intents/MACRO_ECONOMIC_INDICATOR_GENERAL.md) | 2 | 2 | 0 | 8 |
 | [ASSET_RESERVE_ATTESTATION_GENERAL](../intents/ASSET_RESERVE_ATTESTATION_GENERAL.md) | 1 | 1 | 0 | 5 |
 | [CRYPTO_YIELD_RATE_GENERAL](../intents/CRYPTO_YIELD_RATE_GENERAL.md) | 1 | 1 | 0 | 5 |
-| [GAS_PRICE_GENERAL](../intents/GAS_PRICE_GENERAL.md) | 1 | 1 | 0 | 8 |
+| [GAS_PRICE_GENERAL](../intents/GAS_PRICE_GENERAL.md) | 1 | 1 | 0 | 9 |
 | [REGULATORY_FILING_MONITOR_GENERAL](../intents/REGULATORY_FILING_MONITOR_GENERAL.md) | 1 | 1 | 0 | 5 |
 | [VESSEL_TELEMETRY_VERIFY_GENERAL](../intents/VESSEL_TELEMETRY_VERIFY_GENERAL.md) | 1 | 1 | 0 | 5 |
 

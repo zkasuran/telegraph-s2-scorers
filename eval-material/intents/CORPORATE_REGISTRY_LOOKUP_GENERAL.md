@@ -1,6 +1,6 @@
 # CORPORATE_REGISTRY_LOOKUP_GENERAL
 
-Numbers as of 2026-12-08 13:45 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Numbers as of 2026-12-08 13:45 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 612 |
 | Quarantine | 227 |
 | Provenance | 839 attested (a source URL is recorded) |
-| Pool today | 1,068 eligible rows from 9 contributors, the node reports a minimum of 3 |
+| Pool today | 1,224 eligible rows from 9 contributors, the node reports a minimum of 3 |
 | Active snapshot | 1,224 rows |
 | Missions | [Asset Management](../missions/asset-management.md), [Commodities](../missions/commodities.md), [Institutional Markets](../missions/institutional-markets.md), [Legal](../missions/legal.md), [Mining and Power](../missions/mining-and-power.md), [Stablecoin](../missions/stablecoin.md) (listed by the official mission map) |
 | Anchor row of the submission item | `b1d2855e9218fc381288365906de4387e0745bd83c1f60d2b7496394fef8f5b5` (eligible, uploaded 2026-11-01) |

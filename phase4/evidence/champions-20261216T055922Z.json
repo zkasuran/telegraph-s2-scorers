@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 13:43 UTC",
- "canonical_total": 51,
+ "generated_at": "2026-12-16 05:59 UTC",
+ "canonical_total": 61,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 39,
-  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 11,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 43,
+  "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 17,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
  },
  "champions": [
@@ -17,13 +17,22 @@
    "updated_at": "2026-12-08T09:16:52Z"
   },
   {
-   "family": "API_HEALTH_CHECK",
-   "registration_id": 885,
-   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
-   "wasm_hash": "06ab6b758a2ee951fbe2989710557675e96631338a33b0625b3465b913f0da7c",
-   "win_rate": 0.9,
+   "family": "AIR_QUALITY_INDEX",
+   "registration_id": 1133,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "edb4501adcc01505f0ededad6aa10db806964da65998f1993f830736325afe2b",
+   "win_rate": 0.8,
    "pairs": 30,
-   "updated_at": "2026-12-06T16:26:49Z"
+   "updated_at": "2026-12-08T18:17:09Z"
+  },
+  {
+   "family": "API_HEALTH_CHECK",
+   "registration_id": 1428,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "17f5356203594ca39a92345cc7a242f17e7d348adbba4317cea920b23efe0939",
+   "win_rate": 0.8695652173913043,
+   "pairs": 23,
+   "updated_at": "2026-12-10T16:42:27Z"
   },
   {
    "family": "CODE_GENERATION",
@@ -51,6 +60,15 @@
    "win_rate": 0.8888888888888888,
    "pairs": 27,
    "updated_at": "2026-12-07T15:42:03Z"
+  },
+  {
+   "family": "CORPORATE_REGISTRY_LOOKUP",
+   "registration_id": 1434,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "ac2752d69e8e6c939501a20b4d732ee582f6146c5685e2e00b637d19f6382b22",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "updated_at": "2026-12-16T01:34:29Z"
   },
   {
    "family": "CROSS_CHAIN_STATE_VERIFY",
@@ -87,6 +105,24 @@
    "win_rate": null,
    "pairs": null,
    "updated_at": "2026-11-19T22:10:52Z"
+  },
+  {
+   "family": "CUSTOMER_TICKET_RESOLUTION",
+   "registration_id": 1255,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "863487366f91f87c4afae7b3bceab9b47fc6f3a758192aa978cc7cf3b8182427",
+   "win_rate": 1,
+   "pairs": 30,
+   "updated_at": "2026-12-08T21:54:36Z"
+  },
+  {
+   "family": "CVE_LOOKUP",
+   "registration_id": 1424,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "2183f385879b74bd750bc59c47fc45f6125b948397ccb71d40c62c3782a65b98",
+   "win_rate": 0.9444444444444444,
+   "pairs": 18,
+   "updated_at": "2026-12-10T13:22:47Z"
   },
   {
    "family": "DNS_RECORD_LOOKUP",
@@ -144,12 +180,12 @@
   },
   {
    "family": "GRAMMAR_SPELL_CHECK",
-   "registration_id": 1109,
-   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
-   "wasm_hash": "9cf364502892a7a2992c4ad0d71426043d559523b41ac2b97aa9464a26c5dec5",
-   "win_rate": 0.625,
+   "registration_id": 1134,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "91a717aca488ed5213b7bc1abfcf96917d84b8a9abb970b4eebe54e53a1a025a",
+   "win_rate": 0.875,
    "pairs": 16,
-   "updated_at": "2026-12-08T04:20:34Z"
+   "updated_at": "2026-12-08T18:28:12Z"
   },
   {
    "family": "GRID_POWER_PRICE",
@@ -168,6 +204,15 @@
    "win_rate": 0.7083333333333334,
    "pairs": 24,
    "updated_at": "2026-12-07T20:38:31Z"
+  },
+  {
+   "family": "INVOICE_LEDGER_RECONCILE",
+   "registration_id": 1442,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "3a6a5ebbfdf245c460c7692c455651e0f1bb694d35488ab2a02ab7ed6ce74b9b",
+   "win_rate": 0.7142857142857143,
+   "pairs": 21,
+   "updated_at": "2026-12-16T04:05:29Z"
   },
   {
    "family": "LIQUIDITY_DEPTH_VERIFY",
@@ -251,6 +296,24 @@
    "updated_at": "2026-12-07T17:18:05Z"
   },
   {
+   "family": "QUESTION_ANSWERING",
+   "registration_id": 1286,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "c1239aa782dd14a0b48dab18a0c50a27d81fa8eecb9ddc602676ed0340f1725a",
+   "win_rate": 0.9,
+   "pairs": 30,
+   "updated_at": "2026-12-09T07:04:24Z"
+  },
+  {
+   "family": "REGRESSION_VERIFY",
+   "registration_id": 1429,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "30d62aa32c3a59019dc210db9649be8c6716e1c87904253f55b123b8f2a50d07",
+   "win_rate": 0.9545454545454546,
+   "pairs": 22,
+   "updated_at": "2026-12-16T00:51:15Z"
+  },
+  {
    "family": "ROUTE_ETA",
    "registration_id": 1102,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -276,6 +339,24 @@
    "win_rate": 0.8666666666666667,
    "pairs": 30,
    "updated_at": "2026-12-07T15:00:29Z"
+  },
+  {
+   "family": "SENTIMENT_ANALYSIS",
+   "registration_id": 1298,
+   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+   "wasm_hash": "954cc5d84e31c3e50ff91c7a82fcb6f970de0cceeb868c6306f5e5c281b692fa",
+   "win_rate": 0.9666666666666667,
+   "pairs": 30,
+   "updated_at": "2026-12-09T08:42:27Z"
+  },
+  {
+   "family": "SERVER_UPTIME_MONITOR",
+   "registration_id": 1431,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "8a2568d704578d42ca395152f5db7f89512416f18b99e474c4429dfa42bc0c74",
+   "win_rate": 0.8846153846153846,
+   "pairs": 26,
+   "updated_at": "2026-12-16T01:09:21Z"
   },
   {
    "family": "SLA_COMPLIANCE",
@@ -405,12 +486,12 @@
   },
   {
    "family": "VENDOR_VERIFY",
-   "registration_id": 1112,
-   "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
-   "wasm_hash": "ac7242b7832e7014fad1faafdb6b83734faab050ccb4b8faaac0a0d985bf467d",
-   "win_rate": 0.5666666666666667,
+   "registration_id": 1432,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "61306983e2b4565fdbdbc0d84008ed53f6279dfd1bb18ccfd8f0f037ea7dba61",
+   "win_rate": 0.8333333333333334,
    "pairs": 30,
-   "updated_at": "2026-12-08T04:59:34Z"
+   "updated_at": "2026-12-16T01:18:17Z"
   },
   {
    "family": "VESSEL_TELEMETRY_VERIFY",
@@ -420,6 +501,15 @@
    "win_rate": 0.9375,
    "pairs": 16,
    "updated_at": "2026-12-08T03:43:31Z"
+  },
+  {
+   "family": "VULNERABILITY_TRIAGE",
+   "registration_id": 1439,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "bd292b05d2ab8a3dbf3c2a6b6df0c89db5c620fb4b64855001f170b07e68231e",
+   "win_rate": 0.6666666666666666,
+   "pairs": 27,
+   "updated_at": "2026-12-16T03:59:38Z"
   },
   {
    "family": "WALLET_BALANCE_CHECK",

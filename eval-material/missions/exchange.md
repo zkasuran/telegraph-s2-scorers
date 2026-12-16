@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/189
 
-Numbers as of 2026-12-08 13:45 UTC. 11 Intents with rows from wallet `0xDB6c...7777` serve this mission: 11 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,718 rows, 2,581 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-08 16:14 UTC. 11 Intents with rows from wallet `0xDB6c...7777` serve this mission: 11 listed by the official mission map and 0 matched by us as the closest fit. Together they hold 3,718 rows, 2,581 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -18,4 +18,4 @@ Numbers as of 2026-12-08 13:45 UTC. 11 Intents with rows from wallet `0xDB6c...7
 | [LIQUIDITY_DEPTH_VERIFY_GENERAL](../intents/LIQUIDITY_DEPTH_VERIFY_GENERAL.md) | 19 | 19 | 0 | 11 |
 | [CROSS_CHAIN_STATE_VERIFY_GENERAL](../intents/CROSS_CHAIN_STATE_VERIFY_GENERAL.md) | 2 | 2 | 0 | 4 |
 | [ASSET_RESERVE_ATTESTATION_GENERAL](../intents/ASSET_RESERVE_ATTESTATION_GENERAL.md) | 1 | 1 | 0 | 5 |
-| [TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL](../intents/TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL.md) | 1 | 1 | 0 | 8 |
+| [TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL](../intents/TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL.md) | 1 | 1 | 0 | 9 |

@@ -1,6 +1,6 @@
 # ONCHAIN_TX_LOOKUP_GENERAL
 
-Numbers as of 2026-12-08 13:45 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Numbers as of 2026-12-08 13:45 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 480 |
 | Quarantine | 121 |
 | Provenance | 600 attested (a source URL is recorded) and 1 unverified |
-| Pool today | 804 eligible rows from 11 contributors, the node reports a minimum of 3 |
+| Pool today | 960 eligible rows from 11 contributors, the node reports a minimum of 3 |
 | Active snapshot | 960 rows |
 | Missions | [Web3 Native and DeFi](../missions/web3-defi.md) (our closest match: on-chain data and execution for traders and agents) |
 | Anchor row of the submission item | `8e7bfe55bfd97bd9dc4b05885a5b759fbb142151e58654fb7e9d8633859e87d8` (eligible, uploaded 2026-11-01) |

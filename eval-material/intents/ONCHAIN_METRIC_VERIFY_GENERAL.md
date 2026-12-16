@@ -1,6 +1,6 @@
 # ONCHAIN_METRIC_VERIFY_GENERAL
 
-Numbers as of 2026-12-08 13:45 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Numbers as of 2026-12-08 13:45 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 258 |
 | Quarantine | 253 |
 | Provenance | 510 attested (a source URL is recorded) and 1 unverified |
-| Pool today | 407 eligible rows from 8 contributors, the node reports a minimum of 3 |
+| Pool today | 516 eligible rows from 8 contributors, the node reports a minimum of 3 |
 | Active snapshot | 516 rows |
 | Missions | [Asset Management](../missions/asset-management.md), [Exchange](../missions/exchange.md), [Stablecoin](../missions/stablecoin.md), [Web3 Native and DeFi](../missions/web3-defi.md) (listed by the official mission map) |
 | Anchor row of the submission item | `0bedd8aca9cdd39ee6494fc24bf333eb149c12a5b489c245cb009bdaa8111683` (eligible, uploaded 2026-11-01) |
