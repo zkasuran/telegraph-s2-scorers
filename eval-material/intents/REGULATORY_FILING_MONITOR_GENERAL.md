@@ -1,14 +1,14 @@
 # REGULATORY_FILING_MONITOR_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
 | Rows signed by the wallet | 1 (2026-11-13) |
 | Eligible | 1 |
 | Provenance | 1 unverified |
-| Pool today | 63 eligible rows from 5 contributors, the node reports a minimum of 3 |
-| Active snapshot | 63 rows |
+| Pool today | 209 eligible rows from 8 contributors, the node reports a minimum of 3 |
+| Active snapshot | 209 rows |
 | Missions | [Asset Management](../missions/asset-management.md), [Institutional Markets](../missions/institutional-markets.md), [Legal](../missions/legal.md), [Mining and Power](../missions/mining-and-power.md), [Stablecoin](../missions/stablecoin.md) (listed by the official mission map) |
 | Anchor row of the submission item | `628b364fa15e31a1363bd1b4d0d31ce1288c15cba302f1d5cbcd90ff4a246c63` (eligible, uploaded 2026-11-13) |
 

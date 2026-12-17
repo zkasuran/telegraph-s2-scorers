@@ -1,6 +1,6 @@
 # FX_NOW_CAD
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Rejected | 1 |
 | Superseded | 1 |
 | Provenance | 3 unverified |
-| Pool today | 13 eligible rows from 8 contributors, the node reports a minimum of 3 |
-| Active snapshot | 13 rows |
+| Pool today | 15 eligible rows from 9 contributors, the node reports a minimum of 3 |
+| Active snapshot | 15 rows |
 | Missions | [Stablecoin](../missions/stablecoin.md) (our closest match: payment, rate and ledger checks for on-chain money) |
 | Anchor row of the submission item | `2ab508f465a7cdc51fdbb2b47c565ae8cece428a5ae4a93a11fc7a0945b79ad8` (eligible, uploaded 2026-11-01) |
 

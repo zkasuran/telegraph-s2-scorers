@@ -1,6 +1,6 @@
 # REGRESSION_VERIFY_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@ Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 199 |
 | Quarantine | 321 |
 | Provenance | 520 attested (a source URL is recorded) |
-| Pool today | 246 eligible rows from 3 contributors, the node reports a minimum of 3 |
-| Active snapshot | 246 rows |
+| Pool today | 256 eligible rows from 4 contributors, the node reports a minimum of 3 |
+| Active snapshot | 256 rows |
 | Missions | [Model Economy](../missions/model-economy.md) (listed by the official mission map) |
 | Anchor row of the submission item | `5c53f81d075268b29692e3db022142d37f4be18c8518af701d18a92b736c1439` (eligible, uploaded 2026-11-11) |
 

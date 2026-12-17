@@ -1,14 +1,14 @@
 # TOKEN_HOLDER_COUNT_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
 | Rows signed by the wallet | 2 (2026-11-03) |
 | Rejected | 2 |
 | Provenance | 2 unverified |
-| Pool today | 222 eligible rows from 5 contributors, the node reports a minimum of 3 |
-| Active snapshot | 222 rows |
+| Pool today | 382 eligible rows from 6 contributors, the node reports a minimum of 3 |
+| Active snapshot | 382 rows |
 | Missions | [Web3 Native and DeFi](../missions/web3-defi.md) (our closest match: on-chain data and execution for traders and agents) |
 | Anchor row of the submission item | none: this wallet has no eligible row for the Intent, so no item is submitted for it |
 

@@ -1,6 +1,6 @@
 # PURCHASE_ORDER_VERIFY_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@ Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 191 |
 | Quarantine | 179 |
 | Provenance | 370 attested (a source URL is recorded) |
-| Pool today | 211 eligible rows from 3 contributors, the node reports a minimum of 3 |
-| Active snapshot | 211 rows |
+| Pool today | 217 eligible rows from 4 contributors, the node reports a minimum of 3 |
+| Active snapshot | 217 rows |
 | Missions | [Personal Agent](../missions/personal-agent.md) (our closest match: a general answer an assistant can buy) |
 | Anchor row of the submission item | `72a6ca70b4b11d59c20445f54003001afeb7f61c1b8997af7b6b31fffc09620b` (eligible, uploaded 2026-11-13) |
 

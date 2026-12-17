@@ -1,6 +1,6 @@
 # WEATHER_FORECAST_VERIFY_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@ Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 156 |
 | Rejected | 3 |
 | Provenance | 159 attested (a source URL is recorded) |
-| Pool today | 1,066 eligible rows from 10 contributors, the node reports a minimum of 3 |
-| Active snapshot | 1,066 rows |
+| Pool today | 1,532 eligible rows from 12 contributors, the node reports a minimum of 3 |
+| Active snapshot | 1,532 rows |
 | Missions | [Autonomous Systems](../missions/autonomous-systems.md), [Commodities](../missions/commodities.md), [Conflict Intelligence](../missions/conflict-intelligence.md), [Consumer Platform](../missions/consumer-platform.md), [Mining and Power](../missions/mining-and-power.md), [Resources and Agriculture](../missions/resources-and-agriculture.md) (listed by the official mission map) |
 | Anchor row of the submission item | `3a3da379a8d992d05127c39cee5819031e83cafef8aa4245eda56f12735c1703` (eligible, uploaded 2026-11-01) |
 

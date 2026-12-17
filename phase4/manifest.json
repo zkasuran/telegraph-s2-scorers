@@ -1,12 +1,12 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-16 05:59 UTC",
- "stamp": "20261216T055922Z",
+ "generated_at": "2026-12-17 07:15 UTC",
+ "stamp": "20261217T071525Z",
  "phase": 4,
  "snapshot": {
-  "champions_total": 61,
-  "ours": 45,
+  "champions_total": 68,
+  "ours": 52,
   "held_now": [
    889,
    901,
@@ -50,10 +50,17 @@
    1432,
    1434,
    1439,
-   1442
+   1442,
+   1445,
+   1452,
+   1453,
+   1470,
+   1476,
+   1478,
+   1480
   ],
   "next": 17,
-  "file": "phase4/evidence/champions-20261216T055922Z.json"
+  "file": "phase4/evidence/champions-20261217T071525Z.json"
  },
  "also_in_main_packet": [],
  "scorers": [
@@ -125,7 +132,7 @@
     "since": "2026-12-08T09:16:52Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 885,
@@ -280,7 +287,7 @@
     "since": "2026-12-06T16:35:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1434,
@@ -352,7 +359,7 @@
     "since": "2026-12-16T01:34:29Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1022,
@@ -424,7 +431,7 @@
     "since": "2026-12-07T08:40:18Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1041,
@@ -495,7 +502,7 @@
     "since": "2026-12-07T16:16:42Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1023,
@@ -565,7 +572,7 @@
     "since": "2026-12-07T07:17:14Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 947,
@@ -643,7 +650,7 @@
     "since": "2026-12-06T11:04:47Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1062,
@@ -714,7 +721,7 @@
     "since": "2026-12-07T19:00:34Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1200,
@@ -784,7 +791,7 @@
     "since": "2026-12-08T09:37:27Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1109,
@@ -933,7 +940,7 @@
     "since": "2026-12-06T17:14:35Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1071,
@@ -1005,7 +1012,7 @@
     "since": "2026-12-07T20:38:31Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1442,
@@ -1075,7 +1082,7 @@
     "since": "2026-12-16T04:05:29Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 948,
@@ -1155,7 +1162,7 @@
     "since": "2026-12-06T10:44:26Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 951,
@@ -1235,7 +1242,7 @@
     "since": "2026-12-06T10:14:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1044,
@@ -1306,7 +1313,7 @@
     "since": "2026-12-07T16:31:12Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1204,
@@ -1376,7 +1383,7 @@
     "since": "2026-12-08T10:12:59Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1020,
@@ -1446,7 +1453,7 @@
     "since": "2026-12-07T06:50:11Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1052,
@@ -1516,7 +1523,7 @@
     "since": "2026-12-07T18:01:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1012,
@@ -1588,7 +1595,77 @@
     "since": "2026-12-07T04:14:27Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
+  },
+  {
+   "registration_id": 1476,
+   "intent": "PLAGIARISM_DETECTION",
+   "class": "judgment",
+   "description": "Detects verbatim text duplication, disguised paraphrasing, and uncredited citations across corpus databases.",
+   "keccak256": "7a1656a87f4e5c29631895b875c48f8daa8c6c8e705dc187aa9380e8a4d53e3d",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/7a1656a87f4e5c29631895b875c48f8daa8c6c8e705dc187aa9380e8a4d53e3d.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_plagiarism_detection_7a1656a8/runnable",
+   "registered_at": "2026-12-16T05:08:53Z",
+   "promoted_at": "2026-12-16T10:27:56Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for PLAGIARISM_DETECTION at 17 of 25 pairs, beating the foundation (its own score, no adapter) at 11 of 25 (margin 2 pairs, corpus f1f95d23adfe)",
+   "win_rate": 0.68,
+   "pairs": 25,
+   "wins": 17,
+   "wilson95": [
+    0.484,
+    0.828
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.44,
+    "pairs": 25
+   },
+   "incumbent": null,
+   "seed_epoch": 200,
+   "corpus_version": "f1f95d23adfe4d5ef8c47fde3d286228d1be34b912546e36f3839a701d94aef8",
+   "sample_root": "e5f1a8fa4e9137be42054a2903d43f0b6973f9e4bf72cb8c49cb8fb2be7219bd",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "A1604-bag2-PLAGIARISM_DETECTION.safetensors",
+    "bytes": 6317000,
+    "sha256": "3a8f0c03913431b5b532a47e1a45958b78cafc69262b6d6c95e61b6e4cdec356",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "PLAGIARISM_DETECTION",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "consumer-platform"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "PLAGIARISM_DETECTION is not in any mission list. Closest fit: checking what is real before a platform acts on it",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-16T10:27:56Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1049,
@@ -1659,7 +1736,77 @@
     "since": "2026-12-07T17:18:05Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
+  },
+  {
+   "registration_id": 1480,
+   "intent": "PURCHASE_ORDER_VERIFY",
+   "class": "judgment",
+   "description": "Query names a purchase order and asks whether it exists in the ERP with the stated vendor, amounts, approvals and budget allocation. Example: \"Does PO-2231 exist for vendor Acme at $42,000, approved, and within the Q3 budget line?\" \u2192 PURCHASE_ORDER_VERIFY_GENERAL. Not: \"Do the invoice, the PO and the goods receipt all tie out?\" (a multi-document reconciliation) \u2192 INVOICE_LEDGER_RECONCILE_GENERAL. Not: \"Is Acme a legitimate supplier to onboard?\" (vendor due diligence) \u2192 VENDOR_VERIFY_GENERAL.",
+   "keccak256": "91600426f64f8be97db802259160379029a4c2617af2549af716bb9935ec114c",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/91600426f64f8be97db802259160379029a4c2617af2549af716bb9935ec114c.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_purchase_order_verify_91600426/runnable",
+   "registered_at": "2026-12-16T05:08:53Z",
+   "promoted_at": "2026-12-16T13:10:19Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for PURCHASE_ORDER_VERIFY at 21 of 21 pairs, beating the foundation (its own score, no adapter) at 18 of 21 (margin 2 pairs, corpus 1778d658d86a)",
+   "win_rate": 1,
+   "pairs": 21,
+   "wins": 21,
+   "wilson95": [
+    0.845,
+    1.0
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.8571428571428571,
+    "pairs": 21
+   },
+   "incumbent": null,
+   "seed_epoch": 200,
+   "corpus_version": "1778d658d86a8e83ba56426a7465b8b6a9a600aaff736bd56364d80a57dd32e7",
+   "sample_root": "b60fd93e65a4dd1a025b7bb85642bb45ab4603f0ec9c6d555bdec180385697c3",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "A1604-bag2-PURCHASE_ORDER_VERIFY.safetensors",
+    "bytes": 6317000,
+    "sha256": "91b9f5260ce2bd8a462bdbbbaa91d84ef8f04f9250162d067e781a5fb7511c3d",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "PURCHASE_ORDER_VERIFY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "personal-agent"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "no mission lists these intents. Closest fit: a general answer an assistant can buy",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-16T13:10:19Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1429,
@@ -1729,7 +1876,219 @@
     "since": "2026-12-16T00:51:15Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
+  },
+  {
+   "registration_id": 1445,
+   "intent": "REGULATORY_FILING_MONITOR",
+   "class": "judgment",
+   "description": "Query names an issuer, ticker or regulator and asks whether a specific statutory filing has appeared, or for what it contains: 10-K, 10-Q, 8-K, exchange disclosures. Example: \"Has Tesla filed its latest 10-Q on SEC EDGAR, on what date was it accepted, and what did it disclose about margins?\" \u2192 REGULATORY_FILING_MONITOR_GENERAL. Not: \"What is Tesla's P/E ratio?\" (market data, not the filing) \u2192 FINANCIAL_DATA_GENERAL. Not: \"Is Tesla Inc registered and who are its directors?\" (a company register record) \u2192 CORPORATE_REGISTRY_LOOKUP_GENERAL.",
+   "keccak256": "3643fe932c17f6491ba110bfa87405f7c08b0eebe1052aa6087785f446bacee3",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/3643fe932c17f6491ba110bfa87405f7c08b0eebe1052aa6087785f446bacee3.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_regulatory_filing_monitor_3643fe93/runnable",
+   "registered_at": "2026-12-15T22:38:25Z",
+   "promoted_at": "2026-12-17T06:37:24Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for REGULATORY_FILING_MONITOR at 25 of 26 pairs, beating the foundation (its own score, no adapter) at 23 of 26 (margin 2 pairs, corpus cef83666ee56)",
+   "win_rate": 0.9615384615384616,
+   "pairs": 26,
+   "wins": 25,
+   "wilson95": [
+    0.811,
+    0.993
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.8846153846153846,
+    "pairs": 26
+   },
+   "incumbent": null,
+   "seed_epoch": 207,
+   "corpus_version": "cef83666ee5691fb235fb47f8c77fbfae5d42e43e8aba8b651441d05fdbc1dee",
+   "sample_root": "cf8a644a999bb1081846bc8df67dec6f7ccba2e5e68b124b117a07321feb34f0",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R9-RE1271-REGULATORY_FILING_MONITOR.safetensors",
+    "bytes": 6317088,
+    "sha256": "f8641cac8d53ae596c30f4626dea452d6ab5406a4d29360643790ec4b225c904",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "REGULATORY_FILING_MONITOR",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "asset-management",
+    "institutional-markets",
+    "legal"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists REGULATORY_FILING_MONITOR",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-17T06:37:24Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-17 07:15 UTC"
+  },
+  {
+   "registration_id": 1478,
+   "intent": "RESEARCH_QUERY",
+   "class": "judgment",
+   "description": "Query asks a research question and expects an answer supported by citations to sources. Example: \"What does the evidence say about the health effects of intermittent fasting? Cite your sources.\" \u2192 RESEARCH_QUERY_GENERAL. Not: \"Summarize everything known about intermittent fasting across all major studies.\" (wants a broad multi-source synthesis, not a cited answer to one question) \u2192 RESEARCH_SYNTHESIS_GENERAL.",
+   "keccak256": "66aad2f3c0c946e78b6216df43dbac5e8eeb55bbbe3ed2f1c444400f6c41f147",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/66aad2f3c0c946e78b6216df43dbac5e8eeb55bbbe3ed2f1c444400f6c41f147.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_research_query_66aad2f3/runnable",
+   "registered_at": "2026-12-16T05:08:53Z",
+   "promoted_at": "2026-12-16T13:15:46Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for RESEARCH_QUERY at 25 of 30 pairs, beating the foundation (its own score, no adapter) at 22 of 30 (margin 2 pairs, corpus 7ea9e829b5c6)",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "wins": 25,
+   "wilson95": [
+    0.664,
+    0.927
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.7333333333333333,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 200,
+   "corpus_version": "7ea9e829b5c6daab1a81d3070de22c2be6ffe4cda4821916204ab2016d86f8fa",
+   "sample_root": "fd7e4def9f78e01d5ba7dfb7cca7180e66866fdf858f1c585b1b0b563fc72ffd",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "A1604-bag2-RESEARCH_QUERY.safetensors",
+    "bytes": 6316992,
+    "sha256": "8dfa62e9ebe7fb94cc64b48a6de90d60d7f152f9a0c61e7552c90d5775ee0f3e",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "RESEARCH_QUERY",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "model-economy"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists RESEARCH_QUERY",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-16T13:15:46Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-17 07:15 UTC"
+  },
+  {
+   "registration_id": 1452,
+   "intent": "RESEARCH_SYNTHESIS",
+   "class": "judgment",
+   "description": "Query asks to gather findings across multiple sources and synthesise them into a combined answer or summary, rather than returning a single fact or a list of links. Example: \"Summarize what the latest studies say about coffee's effect on longevity, across multiple sources.\" \u2192 RESEARCH_SYNTHESIS_GENERAL. Not: \"What's one study that looked at coffee and longevity?\" (wants a single source/fact, not a synthesis) \u2192 RESEARCH_QUERY_GENERAL or WEB_SEARCH_GENERAL.",
+   "keccak256": "92c225a2af12c5bc4961587499a4f55672768ba41aa362329efd83b67761a06f",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/92c225a2af12c5bc4961587499a4f55672768ba41aa362329efd83b67761a06f.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_research_synthesis_92c225a2/runnable",
+   "registered_at": "2026-12-15T22:44:49Z",
+   "promoted_at": "2026-12-16T10:34:27Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for RESEARCH_SYNTHESIS at 24 of 24 pairs, beating the foundation (its own score, no adapter) at 22 of 24 (margin 2 pairs, corpus 9f39c095eddc)",
+   "win_rate": 1,
+   "pairs": 24,
+   "wins": 24,
+   "wilson95": [
+    0.862,
+    1.0
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.9166666666666666,
+    "pairs": 24
+   },
+   "incumbent": null,
+   "seed_epoch": 198,
+   "corpus_version": "9f39c095eddc4e06f7bd348314f40a38156c08822367a4b17103aeb2b1178607",
+   "sample_root": "fcb07f3382814ce69f4974f79c4d4ec7169dceeeb7c0ad4c8bccdffc6c51e3cf",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R9B-nm1-RESEARCH_SYNTHESIS.safetensors",
+    "bytes": 6317000,
+    "sha256": "3c788d8f166bc18aabb8da9c277a038153f5d63ec8aad07ac8371ead446a4ccd",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "RESEARCH_SYNTHESIS",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "personal-agent"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "RESEARCH_SYNTHESIS is not in any mission list. Closest fit: answers an assistant buys to finish a task",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-16T10:34:27Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1102,
@@ -1800,7 +2159,79 @@
     "since": "2026-12-08T03:27:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
+  },
+  {
+   "registration_id": 1453,
+   "intent": "SANCTIONS_SCREENING_MATCH",
+   "class": "judgment",
+   "description": "Query supplies a person, company or wallet and asks whether it appears on OFAC, EU, UN or other consolidated sanctions lists, including near-matches on spelling or transliteration. Example: \"Screen 'Ivan Petrov, DOB 1974, Cyprus' against the OFAC SDN and EU consolidated lists and report matches with confidence.\" \u2192 SANCTIONS_SCREENING_MATCH_GENERAL. Not: \"Should we onboard this supplier?\" (a full vendor check of tax IDs, banking and certifications, of which sanctions is one part) \u2192 VENDOR_VERIFY_GENERAL.",
+   "keccak256": "231a33efd5b496e05f6fa40970ea7c2cd7a6eb9239d1be4b9cf4f628cc3f074b",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/231a33efd5b496e05f6fa40970ea7c2cd7a6eb9239d1be4b9cf4f628cc3f074b.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_sanctions_screening_match_231a33ef/runnable",
+   "registered_at": "2026-12-15T22:44:49Z",
+   "promoted_at": "2026-12-16T07:34:06Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for SANCTIONS_SCREENING_MATCH at 22 of 29 pairs, beating the foundation (its own score, no adapter) at 17 of 29 (margin 2 pairs, corpus 802b8d708c42)",
+   "win_rate": 0.7586206896551724,
+   "pairs": 29,
+   "wins": 22,
+   "wilson95": [
+    0.579,
+    0.878
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.5862068965517241,
+    "pairs": 29
+   },
+   "incumbent": null,
+   "seed_epoch": 198,
+   "corpus_version": "802b8d708c421574b52a56cf806ce057dfeb7fc48ea75f246df6ef3410065fa8",
+   "sample_root": "5bc259a6e6bbc7d97f3f5b91deea13e50898c78b1c55fa73a19647b310fe1869",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R9B-nm1-SANCTIONS_SCREENING_MATCH.safetensors",
+    "bytes": 6317000,
+    "sha256": "bce93814ad9b6db2520f780b5c82cc7758f166e61effc63db3ff0da8083914d1",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "SANCTIONS_SCREENING_MATCH",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "commodities",
+    "conflict-intelligence",
+    "exchange"
+   ],
+   "missions_kind": "listed",
+   "missions_why": "the mission map lists SANCTIONS_SCREENING_MATCH",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-16T07:34:06Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1059,
@@ -1872,7 +2303,7 @@
     "since": "2026-12-07T18:41:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1034,
@@ -1944,7 +2375,7 @@
     "since": "2026-12-07T15:00:29Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1431,
@@ -2015,7 +2446,7 @@
     "since": "2026-12-16T01:09:21Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1011,
@@ -2086,7 +2517,7 @@
     "since": "2026-12-07T04:45:38Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 939,
@@ -2164,7 +2595,7 @@
     "since": "2026-12-06T13:31:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1021,
@@ -2238,7 +2669,77 @@
     "since": "2026-12-07T07:01:20Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
+  },
+  {
+   "registration_id": 1470,
+   "intent": "SPORTS_SCORE",
+   "class": "judgment",
+   "description": "Query names a specific sports fixture, team or competition and asks for the current or most recent score. Distinct from asking who ultimately won a finished event, which is GAME_RESULT_GENERAL. Example: \"What's the current score in the Lakers vs Celtics game right now?\" \u2192 SPORTS_SCORE_GENERAL. Not: \"Who won the Lakers vs Celtics game last night?\" (event already concluded, asks for final outcome) \u2192 GAME_RESULT_GENERAL.",
+   "keccak256": "112384a49cd18b0c26d24af334b19d6fae2b105a0d321769aaca70ea08a42024",
+   "wasm_url": "https://tga1.zkasuran.dev/_pkg/112384a49cd18b0c26d24af334b19d6fae2b105a0d321769aaca70ea08a42024.safetensors",
+   "runnable_url": "https://tga1.zkasuran.dev/_s2o_sports_score_112384a4/runnable",
+   "registered_at": "2026-12-16T00:14:25Z",
+   "promoted_at": "2026-12-17T06:36:37Z",
+   "decision": "first_canonical",
+   "reason": "promoted: first Canonical for SPORTS_SCORE at 27 of 30 pairs, beating the foundation (its own score, no adapter) at 23 of 30 (margin 2 pairs, corpus 25d6f9e849b2)",
+   "win_rate": 0.9,
+   "pairs": 30,
+   "wins": 27,
+   "wilson95": [
+    0.744,
+    0.965
+   ],
+   "min_win_rate": 0,
+   "replacement_margin": null,
+   "replacement_margin_pairs": 2,
+   "opponent": "foundation",
+   "foundation_baseline": {
+    "win_rate": 0.7666666666666667,
+    "pairs": 30
+   },
+   "incumbent": null,
+   "seed_epoch": 207,
+   "corpus_version": "25d6f9e849b23b1fe3eeb28826ddb919b01530e9bb25745487b8b79e92b8f102",
+   "sample_root": "5ad1840c808a2e7c44fe476f7c111342d419c19b17edf07131a3db9a14eb0ecd",
+   "foundation_hash": "ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726",
+   "engine_hash": "7927d9c857e575ac21b3f2a7b6d5b2fa0d1af8f2c8dd68ef75078ff56ef9a5e8",
+   "package": {
+    "file": "R10-nm3-SPORTS_SCORE.safetensors",
+    "bytes": 6316992,
+    "sha256": "f14b44fede5876b3c6ace4236ffbae2932ccacfa8a166cd8d5272f8f7a4d002f",
+    "header": {
+     "abi": "lora-v2",
+     "rank": "8",
+     "alpha": "16.0",
+     "max_tokens": "512",
+     "foundation_version": "minicheck-deberta-v3-large",
+     "target_modules": "[\"attn.key\", \"attn.out\", \"attn.query\", \"attn.value\"]",
+     "intent": "SPORTS_SCORE",
+     "class": "judgment"
+    }
+   },
+   "lineage": {
+    "adapter": null,
+    "kind": null,
+    "chain": [],
+    "taint_rows_this_family": null,
+    "run": {}
+   },
+   "missions": [
+    "web3-defi"
+   ],
+   "missions_kind": "closest",
+   "missions_why": "SPORTS_SCORE is not in any mission list. Closest fit: outcomes that settle conditional contracts",
+   "ledger_keccak_matches": true,
+   "status_now": {
+    "canonical": true,
+    "stage": "canonical",
+    "activation": "active",
+    "since": "2026-12-17T06:36:37Z",
+    "foundation_updated": false
+   },
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1010,
@@ -2308,7 +2809,7 @@
     "since": "2026-12-07T04:34:11Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 943,
@@ -2387,7 +2888,7 @@
     "since": "2026-12-06T13:08:58Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1088,
@@ -2457,7 +2958,7 @@
     "since": "2026-12-08T00:33:23Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1070,
@@ -2528,7 +3029,7 @@
     "since": "2026-12-07T20:38:39Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1014,
@@ -2598,7 +3099,7 @@
     "since": "2026-12-07T03:57:09Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 954,
@@ -2679,7 +3180,7 @@
     "since": "2026-12-06T10:10:16Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1110,
@@ -2749,7 +3250,7 @@
     "since": "2026-12-08T04:41:56Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1089,
@@ -2820,7 +3321,7 @@
     "since": "2026-12-08T00:47:59Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1432,
@@ -2892,7 +3393,7 @@
     "since": "2026-12-16T01:18:17Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1103,
@@ -2964,7 +3465,7 @@
     "since": "2026-12-08T03:43:31Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 1439,
@@ -3035,7 +3536,7 @@
     "since": "2026-12-16T03:59:38Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 965,
@@ -3112,7 +3613,7 @@
     "since": "2026-12-06T19:53:10Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 981,
@@ -3184,7 +3685,7 @@
     "since": "2026-12-07T05:16:30Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 980,
@@ -3254,7 +3755,7 @@
     "since": "2026-12-06T22:10:00Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   },
   {
    "registration_id": 964,
@@ -3333,7 +3834,7 @@
     "since": "2026-12-06T19:47:19Z",
     "foundation_updated": false
    },
-   "built_at": "2026-12-16 05:59 UTC"
+   "built_at": "2026-12-17 07:15 UTC"
   }
  ]
 }

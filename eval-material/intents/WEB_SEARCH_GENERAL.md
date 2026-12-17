@@ -1,6 +1,6 @@
 # WEB_SEARCH_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@ Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 190 |
 | Rejected | 3 |
 | Provenance | 193 attested (a source URL is recorded) |
-| Pool today | 481 eligible rows from 6 contributors, the node reports a minimum of 3 |
-| Active snapshot | 481 rows |
+| Pool today | 559 eligible rows from 7 contributors, the node reports a minimum of 3 |
+| Active snapshot | 559 rows |
 | Missions | [Asset Management](../missions/asset-management.md), [Commodities](../missions/commodities.md), [Conflict Intelligence](../missions/conflict-intelligence.md), [Consumer Platform](../missions/consumer-platform.md), [Legal](../missions/legal.md), [Mining and Power](../missions/mining-and-power.md), [Personal Agent](../missions/personal-agent.md) (listed by the official mission map) |
 | Anchor row of the submission item | `b7eab262622eb713fd5bb90a9dd5b82d651cf61263142a900dafa17c5cb1b658` (eligible, uploaded 2026-11-02) |
 

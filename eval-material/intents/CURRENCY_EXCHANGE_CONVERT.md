@@ -1,14 +1,14 @@
 # CURRENCY_EXCHANGE_CONVERT
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
 | Rows signed by the wallet | 1 (2026-11-01) |
 | Eligible | 1 |
 | Provenance | 1 unverified |
-| Pool today | 68 eligible rows from 6 contributors, the node reports a minimum of 3 |
-| Active snapshot | 68 rows |
+| Pool today | 70 eligible rows from 7 contributors, the node reports a minimum of 3 |
+| Active snapshot | 70 rows |
 | Missions | [Stablecoin](../missions/stablecoin.md) (our closest match: payment, rate and ledger checks for on-chain money) |
 | Anchor row of the submission item | `348b901304ced5d16d655fdd448e8d59b4b7d2f55739335cbc650c266f95c45a` (eligible, uploaded 2026-11-01) |
 

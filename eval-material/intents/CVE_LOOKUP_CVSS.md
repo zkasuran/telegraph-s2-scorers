@@ -1,14 +1,14 @@
 # CVE_LOOKUP_CVSS
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
 | Rows signed by the wallet | 1 (2026-11-01) |
 | Eligible | 1 |
 | Provenance | 1 unverified |
-| Pool today | 73 eligible rows from 11 contributors, the node reports a minimum of 3 |
-| Active snapshot | 73 rows |
+| Pool today | 97 eligible rows from 13 contributors, the node reports a minimum of 3 |
+| Active snapshot | 97 rows |
 | Missions | [Model Economy](../missions/model-economy.md) (our closest match: supply-chain and code checks priced per request) |
 | Anchor row of the submission item | `cc805c4a9b51f3ec2f3adb5782965fb69550853ac2ec9b19bd5927a5fd7947c3` (eligible, uploaded 2026-11-01) |
 

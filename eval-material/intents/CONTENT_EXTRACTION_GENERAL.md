@@ -1,6 +1,6 @@
 # CONTENT_EXTRACTION_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Quarantine | 155 |
 | Superseded | 91 |
 | Provenance | 445 attested (a source URL is recorded) |
-| Pool today | 230 eligible rows from 3 contributors, the node reports a minimum of 3 |
-| Active snapshot | 230 rows |
+| Pool today | 236 eligible rows from 4 contributors, the node reports a minimum of 3 |
+| Active snapshot | 236 rows |
 | Missions | [Legal](../missions/legal.md), [Personal Agent](../missions/personal-agent.md) (listed by the official mission map) |
 | Anchor row of the submission item | `4b0f70d406ad7047ac948f5b954c3855d0bd1b99c601ab5bbd713f7b8e510eb7` (eligible, uploaded 2026-11-01) |
 

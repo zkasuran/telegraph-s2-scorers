@@ -1,6 +1,6 @@
 # SPORTS_SCORE_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@ Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 1 |
 | Rejected | 2 |
 | Provenance | 3 unverified |
-| Pool today | 246 eligible rows from 3 contributors, the node reports a minimum of 3 |
-| Active snapshot | 246 rows |
+| Pool today | 406 eligible rows from 4 contributors, the node reports a minimum of 3 |
+| Active snapshot | 406 rows |
 | Missions | [Web3 Native and DeFi](../missions/web3-defi.md) (our closest match: outcomes that settle conditional contracts) |
 | Anchor row of the submission item | `3b7138782623dca8063713e8c8d5c13f8cca5114ba888d21adfcf7a84ac17bcb` (eligible, uploaded 2026-11-19) |
 

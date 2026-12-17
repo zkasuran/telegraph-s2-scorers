@@ -1,6 +1,6 @@
 # SENSOR_TELEMETRY_VERIFY_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Quarantine | 390 |
 | Rejected | 1 |
 | Provenance | 590 attested (a source URL is recorded) |
-| Pool today | 354 eligible rows from 3 contributors, the node reports a minimum of 3 |
-| Active snapshot | 354 rows |
+| Pool today | 364 eligible rows from 4 contributors, the node reports a minimum of 3 |
+| Active snapshot | 364 rows |
 | Missions | [Autonomous Systems](../missions/autonomous-systems.md), [Consumer Platform](../missions/consumer-platform.md), [Mining and Power](../missions/mining-and-power.md), [Resources and Agriculture](../missions/resources-and-agriculture.md) (listed by the official mission map) |
 | Anchor row of the submission item | `d37f3cfe38e87fbe4ce453831967c652deea1bc7d21efc58aa24b42934f7a848` (eligible, uploaded 2026-11-14) |
 

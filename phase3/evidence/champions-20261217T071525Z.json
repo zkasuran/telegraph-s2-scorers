@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16 05:59 UTC",
- "canonical_total": 61,
+ "generated_at": "2026-12-17 07:15 UTC",
+ "canonical_total": 68,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 43,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 50,
   "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 17,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
  },
@@ -287,6 +287,15 @@
    "updated_at": "2026-12-07T04:14:27Z"
   },
   {
+   "family": "PLAGIARISM_DETECTION",
+   "registration_id": 1476,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "7a1656a87f4e5c29631895b875c48f8daa8c6c8e705dc187aa9380e8a4d53e3d",
+   "win_rate": 0.68,
+   "pairs": 25,
+   "updated_at": "2026-12-16T10:27:56Z"
+  },
+  {
    "family": "PRODUCT_AUTHENTICITY",
    "registration_id": 1049,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -294,6 +303,15 @@
    "win_rate": 0.9333333333333333,
    "pairs": 30,
    "updated_at": "2026-12-07T17:18:05Z"
+  },
+  {
+   "family": "PURCHASE_ORDER_VERIFY",
+   "registration_id": 1480,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "91600426f64f8be97db802259160379029a4c2617af2549af716bb9935ec114c",
+   "win_rate": 1,
+   "pairs": 21,
+   "updated_at": "2026-12-16T13:10:19Z"
   },
   {
    "family": "QUESTION_ANSWERING",
@@ -314,6 +332,33 @@
    "updated_at": "2026-12-16T00:51:15Z"
   },
   {
+   "family": "REGULATORY_FILING_MONITOR",
+   "registration_id": 1445,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "3643fe932c17f6491ba110bfa87405f7c08b0eebe1052aa6087785f446bacee3",
+   "win_rate": 0.9615384615384616,
+   "pairs": 26,
+   "updated_at": "2026-12-17T06:37:24Z"
+  },
+  {
+   "family": "RESEARCH_QUERY",
+   "registration_id": 1478,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "66aad2f3c0c946e78b6216df43dbac5e8eeb55bbbe3ed2f1c444400f6c41f147",
+   "win_rate": 0.8333333333333334,
+   "pairs": 30,
+   "updated_at": "2026-12-16T13:15:46Z"
+  },
+  {
+   "family": "RESEARCH_SYNTHESIS",
+   "registration_id": 1452,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "92c225a2af12c5bc4961587499a4f55672768ba41aa362329efd83b67761a06f",
+   "win_rate": 1,
+   "pairs": 24,
+   "updated_at": "2026-12-16T10:34:27Z"
+  },
+  {
    "family": "ROUTE_ETA",
    "registration_id": 1102,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -321,6 +366,15 @@
    "win_rate": 0.6551724137931034,
    "pairs": 29,
    "updated_at": "2026-12-08T03:27:19Z"
+  },
+  {
+   "family": "SANCTIONS_SCREENING_MATCH",
+   "registration_id": 1453,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "231a33efd5b496e05f6fa40970ea7c2cd7a6eb9239d1be4b9cf4f628cc3f074b",
+   "win_rate": 0.7586206896551724,
+   "pairs": 29,
+   "updated_at": "2026-12-16T07:34:06Z"
   },
   {
    "family": "SECURITY_REVIEW",
@@ -384,6 +438,15 @@
    "win_rate": 0.7916666666666666,
    "pairs": 24,
    "updated_at": "2026-12-07T07:01:20Z"
+  },
+  {
+   "family": "SPORTS_SCORE",
+   "registration_id": 1470,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "112384a49cd18b0c26d24af334b19d6fae2b105a0d321769aaca70ea08a42024",
+   "win_rate": 0.9,
+   "pairs": 30,
+   "updated_at": "2026-12-17T06:36:37Z"
   },
   {
    "family": "SSL_VERIFICATION",

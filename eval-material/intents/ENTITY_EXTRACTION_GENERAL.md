@@ -1,6 +1,6 @@
 # ENTITY_EXTRACTION_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@ Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 142 |
 | Superseded | 22 |
 | Provenance | 164 attested (a source URL is recorded) |
-| Pool today | 142 eligible rows from 1 contributor, the node reports a minimum of 3 |
-| Active snapshot | 142 rows |
+| Pool today | 167 eligible rows from 3 contributors, the node reports a minimum of 3 |
+| Active snapshot | 167 rows |
 | Missions | [Asset Management](../missions/asset-management.md) (listed by the official mission map) |
 | Anchor row of the submission item | `3651f64b9ddefe80fb0ff136d00068b76a7f9d83210546661d1c2efa8bf21fb3` (eligible, uploaded 2026-11-01) |
 

@@ -1,6 +1,6 @@
 # RESEARCH_SYNTHESIS_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Quarantine | 247 |
 | Rejected | 4 |
 | Provenance | 450 attested (a source URL is recorded) |
-| Pool today | 230 eligible rows from 3 contributors, the node reports a minimum of 3 |
-| Active snapshot | 230 rows |
+| Pool today | 244 eligible rows from 4 contributors, the node reports a minimum of 3 |
+| Active snapshot | 244 rows |
 | Missions | [Personal Agent](../missions/personal-agent.md) (our closest match: answers an assistant buys to finish a task) |
 | Anchor row of the submission item | `4f565d30d049c870b22d2fbf558da3dd5a6ab339a133c0106a952e979a677fc5` (eligible, uploaded 2026-11-01) |
 

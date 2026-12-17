@@ -1,14 +1,14 @@
 # EVENT_OUTCOME_RESOLUTION_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
 | Rows signed by the wallet | 180 (2026-11-02) |
 | Eligible | 180 |
 | Provenance | 180 attested (a source URL is recorded) |
-| Pool today | 1,063 eligible rows from 9 contributors, the node reports a minimum of 3 |
-| Active snapshot | 1,063 rows |
+| Pool today | 1,217 eligible rows from 10 contributors, the node reports a minimum of 3 |
+| Active snapshot | 1,217 rows |
 | Missions | [Asset Management](../missions/asset-management.md), [Conflict Intelligence](../missions/conflict-intelligence.md), [Resources and Agriculture](../missions/resources-and-agriculture.md), [Web3 Native and DeFi](../missions/web3-defi.md) (listed by the official mission map) |
 | Anchor row of the submission item | `7d670ea657d9d7180d297a090cdc673349fe8b92e176e03b418c76232c9b5023` (eligible, uploaded 2026-11-02) |
 

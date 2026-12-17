@@ -1,6 +1,6 @@
 # DOCUMENT_AUTHENTICITY_GENERAL
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
@@ -8,8 +8,8 @@ Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7
 | Eligible | 159 |
 | Quarantine | 541 |
 | Provenance | 700 attested (a source URL is recorded) |
-| Pool today | 201 eligible rows from 3 contributors, the node reports a minimum of 3 |
-| Active snapshot | 201 rows |
+| Pool today | 207 eligible rows from 4 contributors, the node reports a minimum of 3 |
+| Active snapshot | 207 rows |
 | Missions | [Autonomous Systems](../missions/autonomous-systems.md), [Commodities](../missions/commodities.md), [Institutional Markets](../missions/institutional-markets.md), [Legal](../missions/legal.md), [Resources and Agriculture](../missions/resources-and-agriculture.md), [Stablecoin](../missions/stablecoin.md) (listed by the official mission map) |
 | Anchor row of the submission item | `d1625eb0e48e8539495b10cd4a5fafa03906ea17ccc73ea2b79457405456aaa1` (eligible, uploaded 2026-11-13) |
 

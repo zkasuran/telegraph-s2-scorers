@@ -1,12 +1,12 @@
 # Phase 4: every scorer this wallet won on the node's later foundation model
 
-Written 2026-12-16 05:59 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
+Written 2026-12-17 07:15 UTC. Phase 1 and phase 2 are in the main [README](README.md) and phase 3 is in [PHASE3.md](PHASE3.md).
 This page is phase 4: every scorer this wallet won after the node changed its foundation model again on 2026-12-04 at 20:17:06 UTC. That model is MiniCheck DeBERTa v3 large, full fine-tune with reference (hash ec915083...). Each new win is added here when the node decides it.
 
 ## The result in three lines
 
-- This wallet won **45 scorers** in this phase. **43** are canonical today: this wallet holds 43 of the 61 canonical scorers on the node and the next wallet holds 17. Counted from the node's own list at the time above.
-- Every one of the 45 was promoted by the node on its hidden sample, with a result of at least 59% on 12 to 30 pairs. The node's record for each is in its folder.
+- This wallet won **52 scorers** in this phase. **50** are canonical today: this wallet holds 50 of the 68 canonical scorers on the node and the next wallet holds 17. Counted from the node's own list at the time above.
+- Every one of the 52 was promoted by the node on its hidden sample, with a result of at least 59% on 12 to 30 pairs. The node's record for each is in its folder.
 - None of them shows rows of our own uploads in its lineage by our check, which found such rows elsewhere on 2 December. [INTEGRITY.md](phase4/INTEGRITY.md) has the numbers, what changed and what the check cannot show.
 
 ## Check it
@@ -21,7 +21,7 @@ python3 verify_phase4.py --dominance     # canonical scorers per wallet, from th
 
 Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The scripts treat a result that changed as a failure and a scorer that was replaced since as a note.
 
-## The 45 scorers
+## The 52 scorers
 
 | Intent | Registration | Node result | Compared with | Adapter | Our rows in its lineage | Status today |
 |---|---|---|---|---|---|---|
@@ -46,15 +46,22 @@ Python 3.8 or newer. No key, no wallet, no package. Every check is a read. The s
 | [MINING_HASHPRICE_VERIFY](phase4/scorers/MINING_HASHPRICE_VERIFY-1020) | 1020 | 20 of 30 = 66.67% | first Canonical, foundation alone at 60.00% | ? | n/a | canonical |
 | [NEWS_SEARCH](phase4/scorers/NEWS_SEARCH-1052) | 1052 | 27 of 30 = 90.00% | first Canonical, foundation alone at 80.00% | ? | n/a | canonical |
 | [ONCHAIN_METRIC_VERIFY](phase4/scorers/ONCHAIN_METRIC_VERIFY-1012) | 1012 | 19 of 25 = 76.00% | first Canonical, foundation alone at 56.00% | ? | n/a | canonical |
+| [PLAGIARISM_DETECTION](phase4/scorers/PLAGIARISM_DETECTION-1476) | 1476 | 17 of 25 = 68.00% | first Canonical, foundation alone at 44.00% | ? | n/a | canonical |
 | [PRODUCT_AUTHENTICITY](phase4/scorers/PRODUCT_AUTHENTICITY-1049) | 1049 | 28 of 30 = 93.33% | first Canonical, foundation alone at 70.00% | ? | n/a | canonical |
+| [PURCHASE_ORDER_VERIFY](phase4/scorers/PURCHASE_ORDER_VERIFY-1480) | 1480 | 21 of 21 = 100.00% | first Canonical, foundation alone at 85.71% | ? | n/a | canonical |
 | [REGRESSION_VERIFY](phase4/scorers/REGRESSION_VERIFY-1429) | 1429 | 21 of 22 = 95.45% | first Canonical, foundation alone at 72.73% | ? | n/a | canonical |
+| [REGULATORY_FILING_MONITOR](phase4/scorers/REGULATORY_FILING_MONITOR-1445) | 1445 | 25 of 26 = 96.15% | first Canonical, foundation alone at 88.46% | ? | n/a | canonical |
+| [RESEARCH_QUERY](phase4/scorers/RESEARCH_QUERY-1478) | 1478 | 25 of 30 = 83.33% | first Canonical, foundation alone at 73.33% | ? | n/a | canonical |
+| [RESEARCH_SYNTHESIS](phase4/scorers/RESEARCH_SYNTHESIS-1452) | 1452 | 24 of 24 = 100.00% | first Canonical, foundation alone at 91.67% | ? | n/a | canonical |
 | [ROUTE_ETA](phase4/scorers/ROUTE_ETA-1102) | 1102 | 19 of 29 = 65.52% | first Canonical, foundation alone at 48.28% | ? | n/a | canonical |
+| [SANCTIONS_SCREENING_MATCH](phase4/scorers/SANCTIONS_SCREENING_MATCH-1453) | 1453 | 22 of 29 = 75.86% | first Canonical, foundation alone at 58.62% | ? | n/a | canonical |
 | [SECURITY_REVIEW](phase4/scorers/SECURITY_REVIEW-1059) | 1059 | 20 of 28 = 71.43% | first Canonical, foundation alone at 53.57% | ? | n/a | canonical |
 | [SENSOR_TELEMETRY_VERIFY](phase4/scorers/SENSOR_TELEMETRY_VERIFY-1034) | 1034 | 26 of 30 = 86.67% | first Canonical, foundation alone at 60.00% | ? | n/a | canonical |
 | [SERVER_UPTIME_MONITOR](phase4/scorers/SERVER_UPTIME_MONITOR-1431) | 1431 | 23 of 26 = 88.46% | first Canonical, foundation alone at 69.23% | ? | n/a | canonical |
 | [SLA_COMPLIANCE](phase4/scorers/SLA_COMPLIANCE-1011) | 1011 | 20 of 24 = 83.33% | first Canonical, foundation alone at 70.83% | ? | n/a | canonical |
 | [SMART_CONTRACT_AUDIT](phase4/scorers/SMART_CONTRACT_AUDIT-939) | 939 | 27 of 29 = 93.10% | first Canonical, foundation alone at 79.31% | synth-g1a | 0 | canonical |
 | [SOCIAL_BOT_DETECTION](phase4/scorers/SOCIAL_BOT_DETECTION-1021) | 1021 | 19 of 24 = 79.17% | incumbent 873 at 58.33% (other wallet) | ? | n/a | canonical |
+| [SPORTS_SCORE](phase4/scorers/SPORTS_SCORE-1470) | 1470 | 27 of 30 = 90.00% | first Canonical, foundation alone at 76.67% | ? | n/a | canonical |
 | [STORM_ALERT](phase4/scorers/STORM_ALERT-1010) | 1010 | 25 of 30 = 83.33% | first Canonical, foundation alone at 60.00% | ? | n/a | canonical |
 | [TASK_EXECUTION_QUALITY](phase4/scorers/TASK_EXECUTION_QUALITY-943) | 943 | 29 of 30 = 96.67% | first Canonical, foundation alone at 83.33% | synth-g1a | 0 | canonical |
 | [TOKEN_HOLDER_COUNT](phase4/scorers/TOKEN_HOLDER_COUNT-1088) | 1088 | 22 of 22 = 100.00% | first Canonical, foundation alone at 90.91% | ? | n/a | canonical |

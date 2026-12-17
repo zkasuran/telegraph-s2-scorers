@@ -1,14 +1,14 @@
 # SSL_VERIFICATION_CERT
 
-Numbers as of 2026-12-08 16:14 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
 | Rows signed by the wallet | 1 (2026-11-01) |
 | Eligible | 1 |
 | Provenance | 1 unverified |
-| Pool today | 7 eligible rows from 4 contributors, the node reports a minimum of 3 |
-| Active snapshot | 7 rows |
+| Pool today | 9 eligible rows from 5 contributors, the node reports a minimum of 3 |
+| Active snapshot | 9 rows |
 | Missions | [Model Economy](../missions/model-economy.md) (our closest match: supply-chain and code checks priced per request) |
 | Anchor row of the submission item | `2f03a57aac3d201b862c698e82021dacfdb1421b3459452584ad6c241ab99c70` (eligible, uploaded 2026-11-01) |
 
