@@ -2,7 +2,7 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/202
 
-Numbers as of 2026-12-17 06:16 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 9 listed by the official mission map and 7 matched by us as the closest fit. Together they hold 3,848 rows, 3,110 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-18 00:16 UTC. 16 Intents with rows from wallet `0xDB6c...7777` serve this mission: 9 listed by the official mission map and 7 matched by us as the closest fit. Together they hold 3,848 rows, 3,115 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
@@ -22,7 +22,7 @@ Numbers as of 2026-12-17 06:16 UTC. 16 Intents with rows from wallet `0xDB6c...7
 
 | Intent | Rows | Eligible | Waiting under a limit | Pool contributors |
 |---|---|---|---|---|
-| [ONCHAIN_TX_LOOKUP_GENERAL](../intents/ONCHAIN_TX_LOOKUP_GENERAL.md) | 601 | 509 | 92 | 12 |
+| [ONCHAIN_TX_LOOKUP_GENERAL](../intents/ONCHAIN_TX_LOOKUP_GENERAL.md) | 601 | 514 | 87 | 12 |
 | [OPTIMAL_EXECUTION_ROUTE_GENERAL](../intents/OPTIMAL_EXECUTION_ROUTE_GENERAL.md) | 353 | 163 | 190 | 8 |
 | [GAME_RESULT_GENERAL](../intents/GAME_RESULT_GENERAL.md) | 181 | 181 | 0 | 4 |
 | [SPORTS_SCORE_GENERAL](../intents/SPORTS_SCORE_GENERAL.md) | 3 | 1 | 0 | 4 |

@@ -1,15 +1,15 @@
 {
  "node": "https://devnode.telegraphprotocol.com",
  "wallet": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
- "generated_at": "2026-12-17 07:15 UTC",
- "stamp": "20261217T071525Z",
+ "generated_at": "2026-12-18 01:08 UTC",
+ "stamp": "20261218T010829Z",
  "phase": 3,
  "snapshot": {
-  "champions_total": 68,
+  "champions_total": 75,
   "ours": 58,
   "held_now": [],
   "next": 17,
-  "file": "phase3/evidence/champions-20261217T071525Z.json"
+  "file": "phase3/evidence/champions-20261218T010829Z.json"
  },
  "also_in_main_packet": [
   326

@@ -1,14 +1,14 @@
 # ACADEMIC_SEARCH_GENERAL
 
-Numbers as of 2026-12-17 06:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
+Numbers as of 2026-12-18 00:16 UTC. Wallet `0xDB6c6340342e71A63cD11Ebac2185204b7777777` signed the rows below. The node never returns row content, so this page lists counts, states and identities.
 
 | | |
 |---|---|
 | Rows signed by the wallet | 150 (2026-11-02) |
 | Eligible | 150 |
 | Provenance | 150 attested (a source URL is recorded) |
-| Pool today | 295 eligible rows from 7 contributors, the node reports a minimum of 3 |
-| Active snapshot | 295 rows |
+| Pool today | 380 eligible rows from 8 contributors, the node reports a minimum of 3 |
+| Active snapshot | 380 rows |
 | Missions | [Personal Agent](../missions/personal-agent.md) (our closest match: answers an assistant buys to finish a task) |
 | Anchor row of the submission item | `38672f7679466625fe85ad0e4b3043935be4b7b23854d1f2ded7ce0cce0df346` (eligible, uploaded 2026-11-02) |
 

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17 07:15 UTC",
- "canonical_total": 68,
+ "generated_at": "2026-12-18 01:08 UTC",
+ "canonical_total": 75,
  "by_wallet": {
-  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 50,
+  "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287": 57,
   "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53": 17,
   "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e": 1
  },
@@ -35,6 +35,15 @@
    "updated_at": "2026-12-10T16:42:27Z"
   },
   {
+   "family": "B2B_IDENTITY_ENRICHMENT",
+   "registration_id": 1491,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "4f322ae38ae17331bb1ec50d0cb445fd8738e7ae98ed32170d181e068a93f9f7",
+   "win_rate": 0.7916666666666666,
+   "pairs": 24,
+   "updated_at": "2026-12-17T13:42:17Z"
+  },
+  {
    "family": "CODE_GENERATION",
    "registration_id": 1206,
    "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
@@ -42,6 +51,15 @@
    "win_rate": 0.6818181818181818,
    "pairs": 22,
    "updated_at": "2026-12-08T10:32:10Z"
+  },
+  {
+   "family": "CODE_REVIEW",
+   "registration_id": 1512,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "f8f5594686df5bffd773259cabed570f91025ab7172569e26bdab837ebb2d33e",
+   "win_rate": 0.9655172413793104,
+   "pairs": 29,
+   "updated_at": "2026-12-17T19:37:38Z"
   },
   {
    "family": "CONTENT_EXTRACTION",
@@ -134,6 +152,15 @@
    "updated_at": "2026-12-07T07:17:14Z"
   },
   {
+   "family": "DOCUMENT_AUTHENTICITY",
+   "registration_id": 1528,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "7c8600c496c892913c89f4cb46bb2a0d9c4cf907453ece4a3a2eab50a645d1d9",
+   "win_rate": 0.8148148148148148,
+   "pairs": 27,
+   "updated_at": "2026-12-18T00:56:25Z"
+  },
+  {
    "family": "EMAIL_SECURITY",
    "registration_id": 947,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -215,6 +242,15 @@
    "updated_at": "2026-12-16T04:05:29Z"
   },
   {
+   "family": "IP_GEOLOCATION",
+   "registration_id": 1501,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "3dab4eba0026906c3821ed12de8eaae663857d17ff9d5d06bae4950b578bad6f",
+   "win_rate": 0.8695652173913043,
+   "pairs": 23,
+   "updated_at": "2026-12-17T16:28:57Z"
+  },
+  {
    "family": "LIQUIDITY_DEPTH_VERIFY",
    "registration_id": 948,
    "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
@@ -222,6 +258,15 @@
    "win_rate": 0.7666666666666667,
    "pairs": 30,
    "updated_at": "2026-12-06T10:44:26Z"
+  },
+  {
+   "family": "LIVE_PORT_CONGESTION",
+   "registration_id": 1487,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "7a4c71f978af49b3ab05dfe666a434ccf4c4bb1b662934886800da30e3dfeccb",
+   "win_rate": 1,
+   "pairs": 23,
+   "updated_at": "2026-12-17T13:13:37Z"
   },
   {
    "family": "LLM_OUTPUT_EVALUATION",
@@ -249,6 +294,15 @@
    "win_rate": 0.9565217391304348,
    "pairs": 23,
    "updated_at": "2026-12-08T10:12:59Z"
+  },
+  {
+   "family": "MEDIA_FORENSIC_VERIFY",
+   "registration_id": 1486,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "45fc4454d945cc874560eb1dbee2eb53c4621a1b433597d545d00fb5f0ef094b",
+   "win_rate": 0.72,
+   "pairs": 25,
+   "updated_at": "2026-12-17T13:10:06Z"
   },
   {
    "family": "MINING_HASHPRICE_VERIFY",
@@ -582,6 +636,15 @@
    "win_rate": 0.84,
    "pairs": 25,
    "updated_at": "2026-12-06T19:53:10Z"
+  },
+  {
+   "family": "WAREHOUSE_INVENTORY",
+   "registration_id": 1484,
+   "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+   "wasm_hash": "4d26ab234a2d63c68484dfc5d68a504cc0d3efcd6400cd8ebdd0488a57044d3b",
+   "win_rate": 0.8095238095238095,
+   "pairs": 21,
+   "updated_at": "2026-12-17T12:39:25Z"
   },
   {
    "family": "WASH_TRADING_DETECTION",

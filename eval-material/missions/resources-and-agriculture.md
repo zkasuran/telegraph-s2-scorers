@@ -2,14 +2,14 @@
 
 Mission thread: https://github.com/telegraphprotocol/bounties/issues/194
 
-Numbers as of 2026-12-17 06:16 UTC. 13 Intents with rows from wallet `0xDB6c...7777` serve this mission: 12 listed by the official mission map and 1 matched by us as the closest fit. Together they hold 3,091 rows, 1,456 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
+Numbers as of 2026-12-18 00:16 UTC. 13 Intents with rows from wallet `0xDB6c...7777` serve this mission: 12 listed by the official mission map and 1 matched by us as the closest fit. Together they hold 3,091 rows, 1,497 eligible. An Intent can serve several missions, so a row can appear on more than one mission page.
 
 ## Intents the mission lists
 
 | Intent | Rows | Eligible | Waiting under a limit | Pool contributors |
 |---|---|---|---|---|
 | [DOCUMENT_AUTHENTICITY_GENERAL](../intents/DOCUMENT_AUTHENTICITY_GENERAL.md) | 700 | 159 | 541 | 4 |
-| [SENSOR_TELEMETRY_VERIFY_GENERAL](../intents/SENSOR_TELEMETRY_VERIFY_GENERAL.md) | 590 | 199 | 390 | 4 |
+| [SENSOR_TELEMETRY_VERIFY_GENERAL](../intents/SENSOR_TELEMETRY_VERIFY_GENERAL.md) | 590 | 240 | 349 | 5 |
 | [SHIP_RATE_ETA_GENERAL](../intents/SHIP_RATE_ETA_GENERAL.md) | 564 | 199 | 262 | 2 |
 | [ROUTE_ETA_GENERAL](../intents/ROUTE_ETA_GENERAL.md) | 513 | 180 | 333 | 3 |
 | [SATELLITE_IMAGERY_ANALYSIS_GENERAL](../intents/SATELLITE_IMAGERY_ANALYSIS_GENERAL.md) | 197 | 197 | 0 | 3 |

@@ -10,7 +10,7 @@ Check it: `python3 verify_phase4.py --id 1453` from the repository root. Add `--
 - Result: 22 of 29 pairs = 75.86% on the node's hidden sample (95% interval 58% to 88%).
 - First Canonical for this Intent. The baseline is the foundation model scoring on its own, with no adapter: it reached 58.62% on 29 pairs. This scorer reached 75.86% on 29 pairs. The node needs a margin of 2 pairs over that baseline.
 - Sample: seed epoch 198, corpus 802b8d708c42, sample root 5bc259a6e6bb.
-- Registered 2026-12-15. Canonical and active since 2026-12-16 (07:34:06 UTC). Status when this folder was written (2026-12-17 07:15 UTC): canonical and active.
+- Registered 2026-12-15. Canonical and active since 2026-12-16 (07:34:06 UTC). Status when this folder was written (2026-12-18 01:08 UTC): canonical and active.
 - The node's own record: https://devnode.telegraphprotocol.com/api/wasm/1453 (saved beside this file as `node-record.json`).
 
 ## The package
